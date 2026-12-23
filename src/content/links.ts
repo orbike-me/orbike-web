@@ -9,8 +9,8 @@ export const CHANNELS: Channel[] = [
 ];
 /** Who designed the project, shown in the footer. */
 export const DESIGNER = { name: "Visaroy™", url: "https://visaroy.com" };
-/** List of tasks for newcomers on GitHub. An empty string hides the button; fill it in when the repositories are public. */
-export const OPEN_TASKS: string = "";
+/** List of tasks for newcomers on GitHub. An empty string hides the button. */
+export const OPEN_TASKS: string = "https://github.com/search?q=org%3Aorbike-me+label%3A%22good+first+issue%22+state%3Aopen&type=issues";
 /** Files of the 1:10 model for 3D printing. */
 export const PRINT_MODEL = "https://github.com/orbike-me/orbike-3d-print";
 /** Clickable app prototype. An empty string hides the button and the picture. */
