@@ -6,9 +6,11 @@ The workflow **New films** (`.github/workflows/films.yml`) looks for new or chan
 
 Only films of versions accepted for publication are taken from Google Drive. The limit is `LAST_VERSION` in `scripts/films.ts`. Films of newer versions wait, and the run log says so. Raise the number after a version is accepted. Files put in `films/` by hand are not held back.
 
+The Drive folder is a second safeguard: it is public and holds accepted films only. Working files stay in the private project folder, which this workflow cannot read.
+
 ## Where the films come from
 
-1. **Google Drive:** the folders `v5`, `v6` and so on in the project folder. Needs the secrets `GOOGLE_API_KEY` and `DRIVE_FOLDER_ID`.
+1. **Google Drive:** the folders `v5`, `v6` and so on in the public folder for accepted films. Copy a film there only after it is accepted. Needs the secrets `GOOGLE_API_KEY` and `DRIVE_FOLDER_ID`.
 2. **The folder `films/` in this repository.** Needs no key. The workflow removes the file from there once the film is on the site.
 
 File names: `orbike-v6-name.mp4` or `orbike-film-v6-name.mp4`. Names with `film-1`, `proba`, `test`, `draft`, `robocza` or `czesc` are working material and are skipped.

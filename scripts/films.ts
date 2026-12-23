@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
-// Keeps the films on the site in step with the project. Sources: the version folders (v5, v6, ...) in the "orbike" folder
-// on Google Drive (needs GOOGLE_API_KEY and DRIVE_FOLDER_ID) and films/ in this repository. Usage: node scripts/films.ts [plan|sync]. See docs/FILMS.md.
+// Keeps the films on the site in step with the project. Sources: the version folders (v5, v6, ...) in the public folder
+// for accepted films on Google Drive (needs GOOGLE_API_KEY and DRIVE_FOLDER_ID) and films/ in this repository. Usage: node scripts/films.ts [plan|sync]. See docs/FILMS.md.
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { appendFileSync, existsSync, mkdtempSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -74,7 +74,7 @@ const children = async (id: string, type: string): Promise<DriveFile[]> => {
 
 async function fromDrive(): Promise<Item[]> {
   const folders = (await children(DRIVE_FOLDER_ID!, "= 'application/vnd.google-apps.folder'")).filter((f) => /^v\d+$/.test(f.name));
-  if (!folders.length) throw new Error("No version folders on Drive. Is the orbike folder still shared by link?");
+  if (!folders.length) throw new Error("No version folders on Drive. Is the folder for accepted films still shared by link?");
   const waiting = folders.filter((f) => Number(f.name.slice(1)) > LAST_VERSION).map((f) => f.name);
   if (waiting.length) console.log(`::notice::Waiting for acceptance, so skipped: ${waiting.join(", ")}`);
   const lists = await Promise.all(folders.filter((f) => accepted(Number(f.name.slice(1)))).map(async (folder) => (await children(folder.id, "contains 'video/'")).flatMap((f): Item[] => {
