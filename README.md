@@ -45,6 +45,5 @@ Copyright (C) 2026 [Visaroy](https://visaroy.com). Details: [NOTICE.md](NOTICE.m
 
 - **Code:** [GPL-3.0](LICENSE), version 3 only.
 - **Content** (texts in `src/content/`, everything in `public/media/` and `public/discord/`, `docs/`): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit it as "Orbike by Visaroy, https://orbike.me".
-- **Name and logo:** the name Orbike and the logo files (`public/logo.svg`, icons, `public/og.jpg`) are not covered by these licenses. You may use them to refer to the project, not to name your own.
 
 Designed by [Visaroy™](https://visaroy.com). This project is generated and assisted by AI.

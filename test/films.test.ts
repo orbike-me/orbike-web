@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
 import assert from "node:assert/strict";
-import { existsSync, readFileSync, statSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { test } from "node:test";
 import { accepted, changes, describe, parseName, place, type Item } from "../scripts/films.ts";
 import { news } from "../scripts/discord.ts";
@@ -90,4 +90,8 @@ test("captions do not say what anyone can see", () => {
 test("a renamed film is not announced again", () => {
   const items = en.films.items.map((f) => (f.md5 ? { ...f, file: `${f.file}-old`, source: "v1/old" } : f));
   assert.equal(news(en, { ...en, films: { ...en.films, items } }).length, 0);
+});
+test("no comments on what the licences do or do not cover", () => {
+  for (const f of ["README.md", "NOTICE.md", ...["docs", "src/content"].flatMap((d) => readdirSync(d).filter((n) => /\.(md|ts)$/.test(n)).map((n) => `${d}/${n}`))])
+    assert.doesNotMatch(readFileSync(f, "utf8"), /(not|n't) (be )?(covered|licensed|protected)|(do|does) not cover the name|trademark/i, f);
 });
