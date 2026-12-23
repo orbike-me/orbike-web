@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Cloudflare Pages sends static files whole (200) even when the browser asks for a part. Without partial answers (206)
 // films cannot be scrubbed and Safari may refuse to play them. public/_routes.json limits this function to /media/*.mp4.
 interface Context { request: Request; env: { ASSETS: { fetch(request: Request): Promise<Response> } } }

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 import { IBM_Plex_Sans, Saira } from "next/font/google";
 import "@/app/globals.css";
 

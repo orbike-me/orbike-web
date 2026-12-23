@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only AND CC-BY-SA-4.0
 import FILMS from "./films.json" with { type: "json" };
 import type { Dict } from "./types";
 

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Posts what is new on the site to Discord: films, versions, reports and photos added since the commit in the tag "announced".
 // Usage: node scripts/discord.ts <folder with the earlier src/content>. Needs DISCORD_WEBHOOK_URL.
 import { pathToFileURL } from "node:url";

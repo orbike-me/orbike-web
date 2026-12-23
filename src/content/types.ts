@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 export interface Version { id: string; date: string; title: string; text: string; facts: [string, string][]; image?: string; alt?: string }
 export interface Film { file: string; title: string; text: string; source?: string; md5?: string; main?: boolean }
 export interface Photo { file: string; w: number; h: number; alt: string }

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // Keeps the films on the site in step with the project. Sources: the version folders (v5, v6, ...) in the "orbike" folder
 // on Google Drive (needs GOOGLE_API_KEY and DRIVE_FOLDER_ID) and films/ in this repository. Usage: node scripts/films.ts [plan|sync]. See docs/FILMS.md.
 import { execFileSync } from "node:child_process";

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 /** The address of the site. .github/workflows/deploy-cloudflare.yml checks the same address after every deployment. */
 export const SITE_URL = "https://orbike.me";
 /** true lets search engines show the site; false asks them to stay out. */

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 import type { Metadata, Viewport } from "next";
 import { getDict } from "@/content";
 import { CHANNELS } from "@/content/links";

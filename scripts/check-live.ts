@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // After a deployment: is the page up and can every film be played? Usage: node scripts/check-live.ts <address>
 import { readFileSync } from "node:fs";
 import type { Film } from "../src/content/types.ts";

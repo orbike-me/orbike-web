@@ -1,3 +1,5 @@
+/* SPDX-FileCopyrightText: 2026 Visaroy */
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* Colour has a meaning here: ice = light on the spheres, orange = parts that lean, paper = drawings and numbers, black = renders. */
 :root {
   --night: #050709; --deck: #0e1317; --line: #27323a; --ink: #eef6f9; --dim: #a3b4bd; --ice: #b5efff;

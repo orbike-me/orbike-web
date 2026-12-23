@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 import type { MetadataRoute } from "next";
 import { PUBLISHED, SITE_URL } from "@/i18n/config";
 

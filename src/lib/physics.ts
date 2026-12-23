@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 // The same maths as the LED controller (orbike-sterownik/core/orbike_led.hpp) and report R09.
 // Axes: x forward, y left, z up. delta > 0 steers left, phi > 0 leans right, alpha > 0 rolls forward. Radians, SI units.
 export type Vec3 = [number, number, number];

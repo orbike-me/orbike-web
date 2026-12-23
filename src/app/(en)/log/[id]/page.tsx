@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 import type { Metadata } from "next";
 import Linked from "@/components/Linked";
 import { Footer, Header } from "@/components/Shell";

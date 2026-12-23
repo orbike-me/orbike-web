@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 /** Text with links written as [text](url). */
 export default function Linked({ text }: { text: string }) {
   return text.split(/(\[[^\]]+\]\([^)]+\))/).map((part, i) => {

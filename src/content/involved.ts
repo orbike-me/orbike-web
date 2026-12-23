@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only AND CC-BY-SA-4.0
 import { OPEN_TASKS, PRINT_MODEL } from "./links.ts";
 
 export interface Role { title: string; text: string; ask: string; link: { label: string; url: string } }

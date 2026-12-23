@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { SPHERE_RADIUS, COM_HEIGHT, SHAFT_HEIGHT, balancedSteer, sideForce, camLift, comAngle, geodesic, orientation, rollRate, turnRadius } from "../src/lib/physics.ts";

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only
 export interface Channel { name: string; url: string; note: { en: string; pl: string } }
 /** Project channels. Add a social profile here and it appears in "Join in" and in the footer. */
 export const CHANNELS: Channel[] = [

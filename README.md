@@ -2,7 +2,7 @@
 
 # Orbike website
 
-[![Build and deploy](https://github.com/orbike-me/orbike-web/actions/workflows/deploy-cloudflare.yml/badge.svg)](https://github.com/orbike-me/orbike-web/actions/workflows/deploy-cloudflare.yml) ![Next.js](https://img.shields.io/badge/Next.js-16-000) ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6) [![Code: GPL-3.0-or-later](https://img.shields.io/badge/code-GPL--3.0--or--later-b5efff)](LICENSE) [![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC_BY--SA_4.0-ee7a14)](LICENSES/CC-BY-SA-4.0.txt)
+[![Build and deploy](https://github.com/orbike-me/orbike-web/actions/workflows/deploy-cloudflare.yml/badge.svg)](https://github.com/orbike-me/orbike-web/actions/workflows/deploy-cloudflare.yml) ![Next.js](https://img.shields.io/badge/Next.js-16-000) ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6) [![Code: GPL-3.0](https://img.shields.io/badge/code-GPL--3.0-b5efff)](LICENSE) [![Content: CC BY-SA 4.0](https://img.shields.io/badge/content-CC_BY--SA_4.0-ee7a14)](LICENSES/CC-BY-SA-4.0.txt)
 
 The source of [orbike.me](https://orbike.me), the website of Orbike: a one-person pedal vehicle with electric assist. The rider leans like on a bike, while four wheels stay flat on the road, hidden under two spheres covered in LEDs. Orbike is at the model stage; there is no physical prototype yet.
 
@@ -39,8 +39,10 @@ Ideas, corrections and pull requests are welcome. Ask on [Discord](https://disco
 
 ## License
 
-- **Code:** [GPL-3.0-or-later](LICENSE).
-- **Content** (texts in `src/content/`, everything in `public/media/`, `docs/`): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit it as "Orbike, orbike.me".
+Copyright (C) 2026 [Visaroy](https://visaroy.com). Details: [NOTICE.md](NOTICE.md).
+
+- **Code:** [GPL-3.0](LICENSE), version 3 only.
+- **Content** (texts in `src/content/`, everything in `public/media/` and `public/discord/`, `docs/`): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit it as "Orbike by Visaroy, https://orbike.me".
 - **Name and logo:** the name Orbike and the logo files (`public/logo.svg`, icons, `public/og.jpg`) are not covered by these licenses. You may use them to refer to the project, not to name your own.
 
 Designed by [Visaroy™](https://visaroy.com). This project is generated and assisted by AI.

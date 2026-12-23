@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Visaroy
+// SPDX-License-Identifier: GPL-3.0-only AND CC-BY-SA-4.0
 /** Build log. Each entry gets a permanent page /log/<id>/. Links are written as [text](url). Entries go live only after they are approved. */
 export type Block = { h: string } | { p: string } | { list: [string, string][] };
 export interface LogEntry { id: number; date: string; title: string; summary: string; image?: { file: string; w: number; h: number; alt: string; caption: string }; body: Block[]; sign: string }
