@@ -31,6 +31,6 @@ Title, description, and the second to take the still picture from. Without a des
 
 ## Discord
 
-After a successful deployment `scripts/discord.ts` posts new films, versions, reports and photos. It needs the secret `DISCORD_WEBHOOK_URL`. The git tag `announced` marks what has been posted. If the tag is missing, the first run only creates it and posts nothing. To post something else: Actions › Post to Discord › Run workflow. With `message_id` it edits an earlier post instead of sending a new one.
+After a successful deployment `scripts/discord.ts` posts new films, versions, reports and photos. It needs the secret `DISCORD_WEBHOOK_URL`. The git tag `announced` marks what has been posted. If the tag is missing, the first run only creates it and posts nothing. To post something else: Actions › Post to Discord › Run workflow. With `message_id` it edits an earlier post instead of sending a new one. With an empty message it only checks the webhook and posts nothing.
 
 Pictures and GIFs for the welcome channel are in `public/discord/` (`https://orbike.me/discord/...`). Discord shows them from the link, so do not delete or rename them.

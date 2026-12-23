@@ -1,12 +1,12 @@
 # Posts one message to Discord by hand (Actions › Post to Discord › Run workflow). News from the site is posted by "Build and deploy".
+# With an empty message it posts nothing and only checks that the webhook works, and with message_id that the message can still be edited.
 # Needs the secret DISCORD_WEBHOOK_URL. Without message_id every run sends a new message, so do not re-run a finished one.
 name: Post to Discord
 on:
   workflow_dispatch:
     inputs:
       message:
-        description: Text in English, up to 2000 characters. <link> hides the preview.
-        required: true
+        description: Text in English, up to 2000 characters. <link> hides the preview. Leave empty to only check the webhook.
         type: string
       message_id:
         description: Id of an earlier message from this webhook, to replace its text instead of sending a new one.
@@ -23,6 +23,12 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: |
           [[ "$MESSAGE_ID" =~ ^[0-9]*$ ]] || { echo "message_id must be a number"; exit 1; }
+          set -o pipefail
+          if [ -z "$MESSAGE" ]; then
+            curl -sS --fail "$DISCORD_WEBHOOK_URL" | jq -r '"Webhook works: \(.name), id \(.id), channel \(.channel_id)"'
+            if [ -n "$MESSAGE_ID" ]; then curl -sS --fail "$DISCORD_WEBHOOK_URL/messages/$MESSAGE_ID" | jq -r '"Message \(.id) can be edited, \(.content | length) characters"'; fi
+            exit 0
+          fi
           if [ -n "$MESSAGE_ID" ]; then method=PATCH url="$DISCORD_WEBHOOK_URL/messages/$MESSAGE_ID"; else method=POST url="$DISCORD_WEBHOOK_URL?wait=true"; fi
           jq -n --arg text "$MESSAGE" --arg id "$MESSAGE_ID" '{allowed_mentions: {parse: []}, content: $text} + (if $id == "" then {username: "Orbike"} else {} end)' > body.json
           curl -sS --fail-with-body -X "$method" -H "Content-Type: application/json" -d @body.json "$url" > answer.json || { cat answer.json; exit 1; }
