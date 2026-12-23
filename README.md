@@ -37,6 +37,8 @@ More: [adding content](docs/CONTENT.md), [films and Discord posts](docs/FILMS.md
 
 Ideas, corrections and pull requests are welcome. Ask on [Discord](https://discord.gg/kVjJN4uqZz) or open an issue. The rules for contributing and the code of conduct are shared by all [Orbike repositories](https://github.com/orbike-me).
 
+**No technical skills?** [Put yourself on an Orbike](https://orbike.me/make-a-film/): make a short AI film with your own photo, our pictures and your own scene, then [send us the link](https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml). How we handle films from fans: [docs/COMMUNITY-FILMS.md](docs/COMMUNITY-FILMS.md).
+
 ## License
 
 Copyright (C) 2026 [Visaroy](https://visaroy.com). Details: [NOTICE.md](NOTICE.md).
