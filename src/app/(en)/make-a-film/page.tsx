@@ -51,7 +51,7 @@ export default function Page() {
 
         <section id="share" className="join">
           <div><h2>{t.share.title}</h2><p>{t.share.text}</p><p>{t.share.after}</p></div>
-          <ul>{[t.share.discord, t.share.form].map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.title}</b>{c.text}</a></li>)}</ul>
+          <ul>{[t.share.discord, t.share.channel, t.share.form].map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.title}</b>{c.text}</a></li>)}</ul>
         </section>
 
         <section id="rules" className="light">

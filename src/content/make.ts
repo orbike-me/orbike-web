@@ -90,7 +90,8 @@ export const make = {
     title: "Show us your film",
     text: "Publish it on your own YouTube or any public page with #Orbike, and say that it was made with AI. Then send us the link, not the file.",
     form: { url: FORM, title: "GitHub form", text: "Four short questions, needs a free GitHub account" },
-    discord: { url: DISCORD, title: "Discord", text: "Paste the link in #your-films and say which name to show" },
+    discord: { url: DISCORD, title: "Discord", text: "Join our server, paste the link in #your-films and say which name to show" },
+    channel: { url: "https://discord.com/channels/1574349623152222309/1585247930217136210", title: "#your-films", text: "Straight to the channel, if you are on our server already" },
     after: "We watch every film before we show it. Approved ones go to this page, to Discord and, if they are on YouTube, to a playlist on our channel.",
   },
   rules: {
