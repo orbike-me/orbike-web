@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects
+/en/*   /:splat   301
+/index.html  /  301

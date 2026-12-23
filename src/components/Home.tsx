@@ -1,0 +1,125 @@
+import { getDict } from "@/content";
+import { APP_DEMO, CHANNELS } from "@/content/links";
+import { jsonLd } from "@/lib/seo";
+import FilmCard from "./FilmCard";
+import Gallery from "./Gallery";
+import HeroFilm from "./HeroFilm";
+import LeanLab from "./LeanLab";
+import Linked from "./Linked";
+import { Footer, Header } from "./Shell";
+
+const FULL_LOAD = 1752; // N, the widest bar in the wheel-load chart (inner + outer)
+
+export default function Home({ locale }: { locale: string }) {
+  const t = getDict(locale);
+  const hero = t.films.items.find((f) => f.title.startsWith("Light on the spheres")) ?? t.films.items[0]; // the newest version comes first
+  const lang = locale === "pl" ? "pl" : "en";
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(locale)) }} />
+      <a className="skip" href="#main">{t.skip}</a>
+      <Header locale={locale} />
+      <main id="main">
+        <section className="hero">
+          <HeroFilm file={hero.file} alt={t.hero.videoAlt} pause={t.hero.pause} play={t.hero.play} />
+          <div className="hero-text">
+            <h1>{t.hero.title}</h1>
+            <p>{t.hero.text}</p>
+            <p className="go"><a className="btn" href="#lab">{t.hero.lab}</a><a className="btn ghost" href="#films">{t.hero.films}</a></p>
+            <p className="status">{t.hero.status}</p>
+          </div>
+        </section>
+
+        <section id="lab" className="dark">
+          <div className="head"><h2>{t.lab.title}</h2><p>{t.lab.text}</p></div>
+          <LeanLab t={t.lab} locale={locale} />
+        </section>
+
+        <section id="how" className="light">
+          <div className="head"><h2>{t.how.title}</h2></div>
+          <div className="points">
+            {t.how.points.map((p) => <div key={p.title}><h3>{p.title}</h3><p>{p.text}</p></div>)}
+          </div>
+          <div className="numbers">
+            <div className="loads">
+              <h3>{t.how.loads.title}</h3>
+              <p>{t.how.loads.text}</p>
+              {t.how.loads.rows.map((r) => (
+                <div key={r.name} className={r.note ? "row bad" : "row"}>
+                  <b>{r.name}</b>
+                  <div className="bars">
+                    {r.inner > 0 && <span className="inner" style={{ width: `${(r.inner / FULL_LOAD) * 100}%` }} />}
+                    <span className="outer" style={{ width: `${(r.outer / FULL_LOAD) * 100}%` }} />
+                  </div>
+                  <p><i className="inner" />{t.how.loads.inner} <b>{String(r.inner).replace("-", "−")}</b><i className="outer" />{t.how.loads.outer} <b>{r.outer}</b>{r.note && <strong>{r.note}</strong>}</p>
+                </div>
+              ))}
+              <small>{t.how.loads.source}</small>
+            </div>
+            <div className="specs">
+              <h3>{t.how.specsTitle}</h3>
+              <dl>{t.how.specs.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+              <small><Linked text={t.how.specsNote} /></small>
+            </div>
+          </div>
+        </section>
+
+        <section id="versions" className="dark">
+          <div className="head"><h2>{t.versions.title}</h2><p>{t.versions.text}</p></div>
+          <ol className="versions">
+            {t.versions.items.map((v) => (
+              <li key={v.id} className={v.image ? "" : "next"}>
+                <div className="pic">
+                  {v.image ? <img src={`/media/${v.image}.webp`} alt={v.alt} width={1600} height={900} loading="lazy" decoding="async" /> : <p>{t.versions.next}</p>}
+                </div>
+                <div className="about">
+                  <span className="tag">{v.id}</span>
+                  <h3>{v.title}</h3>
+                  <time>{v.date}</time>
+                  <p>{v.text}</p>
+                  {v.facts.length > 0 && <dl>{v.facts.map(([k, n]) => <div key={k}><dt>{k}</dt><dd>{n}</dd></div>)}</dl>}
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="films" className="dark">
+          <div className="head"><h2>{t.films.title}</h2><p>{t.films.text}</p></div>
+          <div className="films">{t.films.items.map((f) => <FilmCard key={f.file} film={f} play={t.films.play} />)}</div>
+          <p className="soon">{t.films.next}</p>
+        </section>
+
+        <section id="photos" className="light">
+          <div className="head"><h2>{t.photos.title}</h2></div>
+          <Gallery t={t.photos} />
+        </section>
+
+        <section id="app" className="dark app">
+          <div>
+            <h2>{t.app.title}</h2>
+            <p>{t.app.text}</p>
+            <dl>{t.app.points.map((p) => <div key={p.title}><dt>{p.title}</dt><dd>{p.text}</dd></div>)}</dl>
+            {APP_DEMO && <a className="btn" href={APP_DEMO}>{t.app.open}</a>}
+          </div>
+          {APP_DEMO && <a href={APP_DEMO} aria-label={t.app.open}><img src="/media/app-demo.webp" alt={t.app.alt} width={1600} height={1081} loading="lazy" decoding="async" /></a>}
+        </section>
+
+        <section id="reports" className="light">
+          <div className="head"><h2>{t.reports.title}</h2><p>{t.reports.text}</p></div>
+          <ol className="reports">
+            {t.reports.items.map((r) => (
+              <li key={r.id}><span>{r.id}</span><div><h3>{r.title}</h3><p>{r.text}</p></div><time>{r.date}</time></li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="join" className="join">
+          <div><h2>{t.join.title}</h2><p>{t.join.text}</p>{t.join.more && <p><a className="btn" href="/get-involved/">{t.join.more}</a></p>}</div>
+          <ul>{CHANNELS.map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.name}</b>{c.note[lang]}</a></li>)}</ul>
+        </section>
+      </main>
+      <Footer locale={locale} />
+    </>
+  );
+}

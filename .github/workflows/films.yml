@@ -1,0 +1,50 @@
+# Looks for new and changed films every two hours and puts them on the site. See docs/FILMS.md.
+# Optional secrets GOOGLE_API_KEY and DRIVE_FOLDER_ID: let it read the version folders on Google Drive. Without them only films/ is checked.
+name: New films
+on:
+  schedule:
+    - cron: "41 */2 * * *" # GitHub may start it late
+  push:
+    branches: [main]
+    paths: ["films/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write # starts the deployment: a push made by a workflow does not start other workflows
+concurrency:
+  group: films
+env:
+  GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+  DRIVE_FOLDER_ID: ${{ secrets.DRIVE_FOLDER_ID }}
+jobs:
+  films:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - name: Look for changes
+        id: plan
+        run: node scripts/films.ts plan
+      - name: Convert and add
+        if: steps.plan.outputs.changed == 'true'
+        run: |
+          command -v ffmpeg > /dev/null || { sudo apt-get update -q && sudo apt-get install -yq --no-install-recommends ffmpeg; }
+          node scripts/films.ts sync
+          node --test test/*.test.ts
+      - name: Save and deploy
+        if: steps.plan.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A films public/media src/content/films.json
+          git commit -m "🎬 feat(film): nowe filmy z projektu"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy-cloudflare.yml --ref main

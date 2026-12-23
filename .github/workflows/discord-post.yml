@@ -1,0 +1,29 @@
+# Posts one message to Discord by hand (Actions › Post to Discord › Run workflow). News from the site is posted by "Build and deploy".
+# Needs the secret DISCORD_WEBHOOK_URL. Without message_id every run sends a new message, so do not re-run a finished one.
+name: Post to Discord
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: Text in English, up to 2000 characters. <link> hides the preview.
+        required: true
+        type: string
+      message_id:
+        description: Id of an earlier message from this webhook, to replace its text instead of sending a new one.
+        type: string
+permissions: {}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          MESSAGE: ${{ inputs.message }}
+          MESSAGE_ID: ${{ inputs.message_id }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          [[ "$MESSAGE_ID" =~ ^[0-9]*$ ]] || { echo "message_id must be a number"; exit 1; }
+          if [ -n "$MESSAGE_ID" ]; then method=PATCH url="$DISCORD_WEBHOOK_URL/messages/$MESSAGE_ID"; else method=POST url="$DISCORD_WEBHOOK_URL?wait=true"; fi
+          jq -n --arg text "$MESSAGE" --arg id "$MESSAGE_ID" '{allowed_mentions: {parse: []}, content: $text} + (if $id == "" then {username: "Orbike"} else {} end)' > body.json
+          curl -sS --fail-with-body -X "$method" -H "Content-Type: application/json" -d @body.json "$url" > answer.json || { cat answer.json; exit 1; }
+          jq -r '"Done: message \(.id) in channel \(.channel_id), \(.content | length) characters, edited: \(.edited_timestamp)"' answer.json

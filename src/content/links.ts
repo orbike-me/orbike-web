@@ -1,0 +1,13 @@
+export interface Channel { name: string; url: string; note: { en: string; pl: string } }
+/** Project channels. Add a social profile here and it appears in "Join in" and in the footer. */
+export const CHANNELS: Channel[] = [
+  { name: "Discord", url: "https://discord.gg/kVjJN4uqZz", note: { en: "Questions, ideas and work in progress", pl: "Pytania, pomysły i bieżące prace" } },
+  { name: "Google Chat", url: "https://chat.google.com/room/AAQALi-BVnc?cls=0", note: { en: "Project room, needs a Google account", pl: "Pokój projektu, wymaga konta Google" } },
+  { name: "GitHub", url: "https://github.com/orbike-me", note: { en: "Source code and documentation", pl: "Kod źródłowy i dokumentacja" } },
+];
+/** Who designed the project, shown in the footer. */
+export const DESIGNER = { name: "Visaroy™", url: "https://visaroy.com" };
+/** List of tasks for newcomers on GitHub. An empty string hides the button; fill it in when the repositories are public. */
+export const OPEN_TASKS: string = "";
+/** Clickable app prototype. An empty string hides the button and the picture. */
+export const APP_DEMO: string = "/demo/app/";

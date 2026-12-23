@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, Helvetica, Arial, sans-serif" text-anchor="middle">
+<rect width="1600" height="1120" fill="#11151b"/>
+<text x="800" y="44" font-size="28" font-weight="700" fill="#fff">Seat support on the lower frame: turning on a shaft, lifted by a cam</text>
+<text x="267" y="90" font-size="25" font-weight="600" fill="#eef3f7">Lean 0°</text>
+<path d="M210.5 201.9A415.0 415.0 0 0 1 493.0 265.0" fill="none" stroke="#2fc9de" stroke-width="2.5" stroke-dasharray="8 7"/>
+<rect x="187" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<rect x="307" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<path d="M35 613H499" stroke="#646c75" stroke-width="2.5"/>
+<path d="M207 576H327M267 576V543.0" stroke="#8a94a3" stroke-width="10" stroke-linecap="round"/>
+<path d="M267.0 531.0L267.0 198.0" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<path d="M267 613L267.0 198.0" stroke="#2fc9de" stroke-width="2"/>
+<path d="M211.0 255.0L323.0 255.0" stroke="#eaeff6" stroke-width="12" stroke-linecap="round"/>
+<circle cx="267.0" cy="198.0" r="13.5" fill="#ff4d5e" stroke="#fff" stroke-width="2.5"/>
+<circle cx="267" cy="543.0" r="8" fill="#fff"/><circle cx="267" cy="613" r="7" fill="#2fc9de"/>
+<text x="291" y="180" font-size="19" fill="#ff8a94" text-anchor="start">centre of mass</text>
+<text x="335" y="262" font-size="19" fill="#dfe5ea" text-anchor="start">seat</text>
+<text x="26" y="545.0" font-size="19" fill="#dfe5ea" text-anchor="start">shaft, 14 cm</text><path d="M143 539.0L254 543.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="267" y="643" font-size="19" fill="#2fc9de">virtual pivot on the road</text>
+<rect x="27" y="689" width="480" height="364" rx="14" fill="#1b2027"/>
+<text x="267" y="729" font-size="20" fill="#ffb26b">roller at the lowest point of the cam</text>
+<path d="M173.6 884.7 L180.0 884.7 L186.2 884.8 L192.2 885.0 L197.9 885.4 L203.4 885.8 L208.7 886.4 L213.8 886.9 L218.7 887.5 L223.4 888.2 L228.0 888.8 L232.4 889.4 L236.6 890.0 L240.7 890.5 L244.7 891.0 L248.6 891.5 L252.4 891.8 L256.1 892.1 L259.8 892.3 L263.4 892.5 L267.0 892.5 L270.6 892.5 L274.2 892.3 L277.9 892.1 L281.6 891.8 L285.4 891.5 L289.3 891.0 L293.3 890.5 L297.4 890.0 L301.6 889.4 L306.0 888.8 L310.6 888.2 L315.3 887.5 L320.2 886.9 L325.3 886.4 L330.6 885.8 L336.1 885.4 L341.8 885.0 L347.8 884.8 L354.0 884.7 L360.4 884.7 L320 1022 L214 1022Z" fill="#46515d"/>
+<path d="M200.5 916.7 L203.3 914.4 L206.2 912.3 L209.1 910.2 L212.2 908.2 L215.2 906.4 L218.4 904.6 L221.6 903.0 L224.9 901.4 L228.2 900.0 L231.6 898.7 L235.0 897.6 L238.5 896.5 L242.0 895.6 L245.5 894.8 L249.0 894.1 L252.6 893.5 L256.2 893.1 L259.8 892.8 L263.4 892.6 L267.0 892.5 L270.6 892.6 L274.2 892.8 L277.8 893.1 L281.4 893.5 L285.0 894.1 L288.5 894.8 L292.0 895.6 L295.5 896.5 L299.0 897.6 L302.4 898.7 L305.8 900.0 L309.1 901.4 L312.4 903.0 L315.6 904.6 L318.8 906.4 L321.8 908.2 L324.9 910.2 L327.8 912.3 L330.7 914.4 L333.5 916.7" fill="none" stroke="#cfd6dd" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M138.9 843.3 L146.8 842.1 L154.5 841.1 L162.0 840.3 L169.3 839.6 L176.4 839.1 L183.4 838.7 L190.1 838.4 L196.7 838.2 L203.2 838.1 L209.5 838.0 L215.7 838.0 L221.7 838.1 L227.6 838.1 L233.5 838.2 L239.2 838.3 L244.8 838.3 L250.4 838.4 L256.0 838.5 L261.5 838.5 L267.0 838.5 L272.5 838.5 L278.0 838.5 L283.6 838.4 L289.2 838.3 L294.8 838.3 L300.5 838.2 L306.4 838.1 L312.3 838.1 L318.3 838.0 L324.5 838.0 L330.8 838.1 L337.3 838.2 L343.9 838.4 L350.6 838.7 L357.6 839.1 L364.7 839.6 L372.0 840.3 L379.5 841.1 L387.2 842.1 L395.1 843.3" fill="none" stroke="#6f7c8b" stroke-width="10"/>
+<path d="M267.0 984.0L267.0 793.5" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<circle cx="267.0" cy="868.5" r="23.5" fill="#eaeff6" stroke="#ff9430" stroke-width="3"/><circle cx="267" cy="996" r="14.5" fill="#fff" stroke="#11151b" stroke-width="2.5"/>
+<text x="800" y="90" font-size="25" font-weight="600" fill="#eef3f7">Lean 20°</text>
+<path d="M743.5 201.9A415.0 415.0 0 0 1 1026.0 265.0" fill="none" stroke="#2fc9de" stroke-width="2.5" stroke-dasharray="8 7"/>
+<rect x="720" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<rect x="840" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<path d="M568 613H1032" stroke="#646c75" stroke-width="2.5"/>
+<path d="M740 576H860M800 576V543.0" stroke="#8a94a3" stroke-width="10" stroke-linecap="round"/>
+<path d="M804.1 531.7L919.2 215.5" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<path d="M800 613L919.2 215.5" stroke="#2fc9de" stroke-width="2"/>
+<path d="M847.1 249.9L952.3 288.2" stroke="#eaeff6" stroke-width="12" stroke-linecap="round"/>
+<circle cx="919.2" cy="215.5" r="13.5" fill="#ff4d5e" stroke="#fff" stroke-width="2.5"/>
+<circle cx="800" cy="543.0" r="8" fill="#fff"/><circle cx="800" cy="613" r="7" fill="#2fc9de"/>
+<text x="800" y="643" font-size="19" fill="#2fc9de">distance to the centre of mass: 830 mm, unchanged</text>
+<rect x="560" y="689" width="480" height="364" rx="14" fill="#1b2027"/>
+<text x="800" y="729" font-size="20" fill="#ffb26b">the cam lifts the seat by 7.1 mm</text>
+<path d="M706.6 884.7 L713.0 884.7 L719.2 884.8 L725.2 885.0 L730.9 885.4 L736.4 885.8 L741.7 886.4 L746.8 886.9 L751.7 887.5 L756.4 888.2 L761.0 888.8 L765.4 889.4 L769.6 890.0 L773.7 890.5 L777.7 891.0 L781.6 891.5 L785.4 891.8 L789.1 892.1 L792.8 892.3 L796.4 892.5 L800.0 892.5 L803.6 892.5 L807.2 892.3 L810.9 892.1 L814.6 891.8 L818.4 891.5 L822.3 891.0 L826.3 890.5 L830.4 890.0 L834.6 889.4 L839.0 888.8 L843.6 888.2 L848.3 887.5 L853.2 886.9 L858.3 886.4 L863.6 885.8 L869.1 885.4 L874.8 885.0 L880.8 884.8 L887.0 884.7 L893.4 884.7 L853 1022 L747 1022Z" fill="#46515d"/>
+<path d="M733.5 916.7 L736.3 914.4 L739.2 912.3 L742.1 910.2 L745.2 908.2 L748.2 906.4 L751.4 904.6 L754.6 903.0 L757.9 901.4 L761.2 900.0 L764.6 898.7 L768.0 897.6 L771.5 896.5 L775.0 895.6 L778.5 894.8 L782.0 894.1 L785.6 893.5 L789.2 893.1 L792.8 892.8 L796.4 892.6 L800.0 892.5 L803.6 892.6 L807.2 892.8 L810.8 893.1 L814.4 893.5 L818.0 894.1 L821.5 894.8 L825.0 895.6 L828.5 896.5 L832.0 897.6 L835.4 898.7 L838.8 900.0 L842.1 901.4 L845.4 903.0 L848.6 904.6 L851.8 906.4 L854.8 908.2 L857.9 910.2 L860.8 912.3 L863.7 914.4 L866.5 916.7" fill="none" stroke="#cfd6dd" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M671.9 843.3 L679.8 842.1 L687.5 841.1 L695.0 840.3 L702.3 839.6 L709.4 839.1 L716.4 838.7 L723.1 838.4 L729.7 838.2 L736.2 838.1 L742.5 838.0 L748.7 838.0 L754.7 838.1 L760.6 838.1 L766.5 838.2 L772.2 838.3 L777.8 838.3 L783.4 838.4 L789.0 838.5 L794.5 838.5 L800.0 838.5 L805.5 838.5 L811.0 838.5 L816.6 838.4 L822.2 838.3 L827.8 838.3 L833.5 838.2 L839.4 838.1 L845.3 838.1 L851.3 838.0 L857.5 838.0 L863.8 838.1 L870.3 838.2 L876.9 838.4 L883.6 838.7 L890.6 839.1 L897.7 839.6 L905.0 840.3 L912.5 841.1 L920.2 842.1 L928.1 843.3" fill="none" stroke="#6f7c8b" stroke-width="10"/>
+<path d="M804.1 984.7L872.9 795.8" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<circle cx="847.2" cy="866.2" r="23.5" fill="#eaeff6" stroke="#ff9430" stroke-width="3"/><circle cx="800" cy="996" r="14.5" fill="#fff" stroke="#11151b" stroke-width="2.5"/>
+<text x="1333" y="90" font-size="25" font-weight="600" fill="#eef3f7">Lean 35°</text>
+<path d="M1276.5 201.9A415.0 415.0 0 0 1 1559.0 265.0" fill="none" stroke="#2fc9de" stroke-width="2.5" stroke-dasharray="8 7"/>
+<rect x="1253" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<rect x="1373" y="435" width="40" height="178" rx="13" fill="#2b323a" stroke="#5c6670" stroke-width="1.5"/>
+<path d="M1101 613H1565" stroke="#646c75" stroke-width="2.5"/>
+<path d="M1273 576H1393M1333 576V543.0" stroke="#8a94a3" stroke-width="10" stroke-linecap="round"/>
+<path d="M1339.9 533.2L1537.0 251.6" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<path d="M1333 613L1537.0 251.6" stroke="#2fc9de" stroke-width="2"/>
+<path d="M1458.5 266.2L1550.2 330.4" stroke="#eaeff6" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1537.0" cy="251.6" r="13.5" fill="#ff4d5e" stroke="#fff" stroke-width="2.5"/>
+<circle cx="1333" cy="543.0" r="8" fill="#fff"/><circle cx="1333" cy="613" r="7" fill="#2fc9de"/>
+<text x="1333" y="643" font-size="19" fill="#2fc9de">distance to the centre of mass: 830 mm, unchanged</text>
+<rect x="1093" y="689" width="480" height="364" rx="14" fill="#1b2027"/>
+<text x="1333" y="729" font-size="20" fill="#ffb26b">the cam lifts the seat by 21.4 mm</text>
+<path d="M1239.6 884.7 L1246.0 884.7 L1252.2 884.8 L1258.2 885.0 L1263.9 885.4 L1269.4 885.8 L1274.7 886.4 L1279.8 886.9 L1284.7 887.5 L1289.4 888.2 L1294.0 888.8 L1298.4 889.4 L1302.6 890.0 L1306.7 890.5 L1310.7 891.0 L1314.6 891.5 L1318.4 891.8 L1322.1 892.1 L1325.8 892.3 L1329.4 892.5 L1333.0 892.5 L1336.6 892.5 L1340.2 892.3 L1343.9 892.1 L1347.6 891.8 L1351.4 891.5 L1355.3 891.0 L1359.3 890.5 L1363.4 890.0 L1367.6 889.4 L1372.0 888.8 L1376.6 888.2 L1381.3 887.5 L1386.2 886.9 L1391.3 886.4 L1396.6 885.8 L1402.1 885.4 L1407.8 885.0 L1413.8 884.8 L1420.0 884.7 L1426.4 884.7 L1386 1022 L1280 1022Z" fill="#46515d"/>
+<path d="M1266.5 916.7 L1269.3 914.4 L1272.2 912.3 L1275.1 910.2 L1278.2 908.2 L1281.2 906.4 L1284.4 904.6 L1287.6 903.0 L1290.9 901.4 L1294.2 900.0 L1297.6 898.7 L1301.0 897.6 L1304.5 896.5 L1308.0 895.6 L1311.5 894.8 L1315.0 894.1 L1318.6 893.5 L1322.2 893.1 L1325.8 892.8 L1329.4 892.6 L1333.0 892.5 L1336.6 892.6 L1340.2 892.8 L1343.8 893.1 L1347.4 893.5 L1351.0 894.1 L1354.5 894.8 L1358.0 895.6 L1361.5 896.5 L1365.0 897.6 L1368.4 898.7 L1371.8 900.0 L1375.1 901.4 L1378.4 903.0 L1381.6 904.6 L1384.8 906.4 L1387.8 908.2 L1390.9 910.2 L1393.8 912.3 L1396.7 914.4 L1399.5 916.7" fill="none" stroke="#cfd6dd" stroke-width="1.8" stroke-dasharray="6 5"/>
+<path d="M1204.9 843.3 L1212.8 842.1 L1220.5 841.1 L1228.0 840.3 L1235.3 839.6 L1242.4 839.1 L1249.4 838.7 L1256.1 838.4 L1262.7 838.2 L1269.2 838.1 L1275.5 838.0 L1281.7 838.0 L1287.7 838.1 L1293.6 838.1 L1299.5 838.2 L1305.2 838.3 L1310.8 838.3 L1316.4 838.4 L1322.0 838.5 L1327.5 838.5 L1333.0 838.5 L1338.5 838.5 L1344.0 838.5 L1349.6 838.4 L1355.2 838.3 L1360.8 838.3 L1366.5 838.2 L1372.4 838.1 L1378.3 838.1 L1384.3 838.0 L1390.5 838.0 L1396.8 838.1 L1403.3 838.2 L1409.9 838.4 L1416.6 838.7 L1423.6 839.1 L1430.7 839.6 L1438.0 840.3 L1445.5 841.1 L1453.2 842.1 L1461.1 843.3" fill="none" stroke="#6f7c8b" stroke-width="10"/>
+<path d="M1339.9 986.2L1467.6 803.8" stroke="#ff9430" stroke-width="8" stroke-linecap="round"/>
+<circle cx="1424.6" cy="865.2" r="23.5" fill="#eaeff6" stroke="#ff9430" stroke-width="3"/><circle cx="1333" cy="996" r="14.5" fill="#fff" stroke="#11151b" stroke-width="2.5"/>
+<text x="800" y="1092" font-size="18.5" fill="#98a1ab">Top: rear view, to scale. Bottom: the cam close up, three times larger. Dashed line at the bottom: the path without the lift.</text></svg>

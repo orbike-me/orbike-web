@@ -1,0 +1,61 @@
+# Tests and builds the static site, then deploys it to Cloudflare Pages.
+#  - push to main  → production
+#  - pull request  → preview URL in the job summary
+# Needs secrets CLOUDFLARE_API_TOKEN (Account › Cloudflare Pages › Edit) and CLOUDFLARE_ACCOUNT_ID, see docs/HOSTING.md.
+# Without them the job only tests and builds. With DISCORD_WEBHOOK_URL it also posts what is new to Discord.
+name: Build and deploy
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write # moves the tag "announced", which marks what Discord already knows
+concurrency:
+  group: cloudflare-${{ github.ref }}
+  cancel-in-progress: true
+env:
+  PROJECT_NAME: orbike
+  HAS_SECRETS: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+  DISCORD_WEBHOOK_URL: ${{ github.ref == 'refs/heads/main' && secrets.DISCORD_WEBHOOK_URL || '' }}
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run lint
+      - run: npm run build
+      - name: Deploy
+        id: deploy
+        if: env.HAS_SECRETS == 'true'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          preCommands: npx wrangler pages project create ${{ env.PROJECT_NAME }} --production-branch=main || true
+          command: pages deploy out --project-name=${{ env.PROJECT_NAME }} --branch=${{ github.head_ref || github.ref_name }}
+      - name: Summary
+        if: env.HAS_SECRETS == 'true'
+        run: echo "Deployment ${{ steps.deploy.outputs.deployment-url }}" >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the live site and every film
+        if: env.HAS_SECRETS == 'true'
+        run: node scripts/check-live.ts ${{ github.ref == 'refs/heads/main' && 'https://orbike.me' || steps.deploy.outputs.deployment-url }}
+      - name: Post news to Discord
+        if: env.HAS_SECRETS == 'true' && env.DISCORD_WEBHOOK_URL != ''
+        run: |
+          before=""
+          if git rev-parse -q --verify refs/tags/announced > /dev/null; then
+            before=.announced && mkdir -p $before
+            for f in en.ts films.json types.ts; do git show announced:src/content/$f > $before/$f; done
+          fi
+          node scripts/discord.ts $before
+          git tag -f announced && git push -f origin refs/tags/announced
