@@ -50,10 +50,10 @@ export default function Home({ locale }: { locale: string }) {
               {t.how.loads.rows.map((r) => (
                 <div key={r.name} className={r.note ? "row bad" : "row"}>
                   <b>{r.name}</b>
-                  <div className="bars">
-                    {r.inner > 0 && <span className="inner" style={{ width: `${(r.inner / FULL_LOAD) * 100}%` }} />}
-                    <span className="outer" style={{ width: `${(r.outer / FULL_LOAD) * 100}%` }} />
-                  </div>
+                  <svg className="bars" aria-hidden="true">
+                    {r.inner > 0 && <rect className="inner" width={`${(r.inner / FULL_LOAD) * 100}%`} height="34" />}
+                    <rect className="outer" x={`${(Math.max(r.inner, 0) / FULL_LOAD) * 100}%`} width={`${(r.outer / FULL_LOAD) * 100}%`} height="34" />
+                  </svg>
                   <p><i className="inner" />{t.how.loads.inner} <b>{String(r.inner).replace("-", "−")}</b><i className="outer" />{t.how.loads.outer} <b>{r.outer}</b>{r.note && <strong>{r.note}</strong>}</p>
                 </div>
               ))}

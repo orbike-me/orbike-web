@@ -9,3 +9,11 @@ GitHub Actions builds the site and sends it to Cloudflare Pages. Without the sec
 5. **Search engines:** `PUBLISHED` in `src/i18n/config.ts`. `false` asks them to stay out.
 
 **Films:** Cloudflare Pages does not send parts of a file, and without that films cannot be rewound and Safari may refuse to play them. The function `functions/media/[file].ts` does it. It is limited to `/media/*.mp4` in `public/_routes.json`, and every request for a film counts towards the daily limit of function calls.
+
+## Security headers
+
+`public/_headers` holds the fixed headers. `scripts/csp.ts` runs after the build and adds a Content-Security-Policy to every page: only files from this site and the hashes of the scripts Next.js puts into that page. Do not use inline `style` attributes, the build stops on them. A new outside source, such as an embedded player, has to be added in that script. The app prototype has a looser rule for styles and Google Fonts.
+
+HSTS (`Strict-Transport-Security`) grows in steps: one week from 23 December 2026, then one month, then one year. `includeSubDomains` and `preload` are left out on purpose: preload is hard to undo.
+
+Check: https://developer.mozilla.org/en-US/observatory/analyze?host=orbike.me

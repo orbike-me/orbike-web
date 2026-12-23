@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
   images: { unoptimized: true },
   reactStrictMode: true,
   poweredByHeader: false,
+  experimental: { globalNotFound: true }, // src/app/global-not-found.tsx: the built-in page needs inline styles, which the security policy blocks
 };
 
 export default nextConfig;

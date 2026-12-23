@@ -9,7 +9,7 @@
   "description": "Website of Orbike, a leaning pedal vehicle on four hidden wheels",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && node scripts/csp.ts",
     "start": "npx serve out",
     "lint": "next typegen && tsc --noEmit",
     "test": "node --test test/*.test.ts"
