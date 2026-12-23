@@ -3,7 +3,7 @@
 export interface Version { id: string; date: string; title: string; text: string; facts: [string, string][]; image?: string; alt?: string }
 export interface Film { file: string; title: string; text: string; source?: string; md5?: string; main?: boolean }
 export interface Photo { file: string; w: number; h: number; alt: string }
-export interface Report { id: string; date: string; title: string; text: string }
+export interface Report { id: string; date: string; title: string; text: string; file?: string } // file: the full report in orbike-me/docs
 export interface Dict {
   meta: { title: string; description: string; ogAlt: string };
   skip: string;

@@ -80,5 +80,5 @@ test("a new version makes one Discord post with its films and pictures", () => {
   const before = { ...en, versions: { ...en.versions, items: en.versions.items.slice(0, -1) }, films: { ...en.films, items: without(en.films.items) }, photos: { ...en.photos, items: without(en.photos.items) } };
   const posts = news(en, before);
   assert.equal(posts.length, 1);
-  assert.match(posts[0].description, /\d+ films and \d+ pictures/);
+  assert.match(posts[0].description, /\d+ films? and \d+ pictures/);
 });

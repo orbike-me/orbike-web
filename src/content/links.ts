@@ -18,3 +18,5 @@ export const OPEN_TASKS: string = "https://github.com/search?q=org%3Aorbike-me+l
 export const PRINT_MODEL = "https://github.com/orbike-me/orbike-3d-print";
 /** Clickable app prototype. An empty string hides the button and the picture. */
 export const APP_DEMO: string = "/demo/app/";
+/** Folder with the full reports. */
+export const REPORTS = "https://github.com/orbike-me/docs/blob/main/reports/";

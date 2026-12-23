@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
 import { getDict } from "@/content";
-import { APP_DEMO, CHANNELS, YOUTUBE } from "@/content/links";
+import { APP_DEMO, CHANNELS, REPORTS, YOUTUBE } from "@/content/links";
 import { make } from "@/content/make";
 import { jsonLd } from "@/lib/seo";
 import FilmCard from "./FilmCard";
@@ -122,7 +122,7 @@ export default function Home({ locale }: { locale: string }) {
           <div className="head"><h2>{t.reports.title}</h2><p>{t.reports.text}</p></div>
           <ol className="reports">
             {t.reports.items.map((r) => (
-              <li key={r.id}><span>{r.id}</span><div><h3>{r.title}</h3><p>{r.text}</p></div><time>{r.date}</time></li>
+              <li key={r.id}><span>{r.id}</span><div><h3>{r.file ? <a href={REPORTS + r.file}>{r.title}</a> : r.title}</h3><p>{r.text}</p></div><time>{r.date}</time></li>
             ))}
           </ol>
         </section>

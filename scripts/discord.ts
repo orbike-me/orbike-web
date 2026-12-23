@@ -17,7 +17,7 @@ export function news(now: Dict, before: Dict): Embed[] {
   const extra = (id: string) => {
     const films = now.films.items.filter((f) => f.file.startsWith(`film-${id}-`) && !old.some((o) => o.file === f.file)).length;
     const photos = now.photos.items.filter((p) => p.file.startsWith(`${id}-`)).length;
-    return fresh.includes(id) && films + photos ? `\n\nNew on the site: ${films} films and ${photos} pictures.` : "";
+    return fresh.includes(id) && films + photos ? `\n\nNew on the site: ${films} film${films === 1 ? "" : "s"} and ${photos} pictures.` : "";
   };
   return [
     ...now.versions.items.filter((v) => !before.versions.items.some((o) => o.id === v.id && o.title === v.title && o.image === v.image)).map((v) => embed(`Version ${v.id.slice(1)}: ${v.title}`, v.text + extra(v.id), "versions", v.image && `${v.image}.webp`)),

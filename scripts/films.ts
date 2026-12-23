@@ -11,7 +11,7 @@ import type { Film } from "../src/content/types.ts";
 
 const { GOOGLE_API_KEY, DRIVE_FOLDER_ID } = process.env;
 const FIRST_VERSION = 5; // older films were picked by hand
-const LAST_VERSION = 6; // the newest version accepted for publication; films of newer ones wait on Drive until this number goes up
+const LAST_VERSION = 7; // the newest version accepted for publication; films of newer ones wait on Drive until this number goes up
 const LIST = "src/content/films.json", MEDIA = "public/media", INBOX = "films";
 const MAX_BYTES = 24 * 1024 * 1024; // Cloudflare Pages accepts files up to 25 MiB
 const VIEWS: Record<string, string> = { "jazda-4-kamery": "A ride from four cameras", led: "Light on the spheres", "jazda-zakret": "Through the corner", "jazda-bok": "From the side", "jazda-tyl": "Chase camera", "jazda-gora": "From above" };

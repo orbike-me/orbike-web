@@ -9,6 +9,6 @@ Write everything in English: texts in `src/content/en.ts`, and also words on pic
 - **Numbers in the interactive drawing:** constants in `src/lib/physics.ts` (`COM_HEIGHT` and others). Check them with every new version.
 - **Build log:** an entry at the top of the list in `src/content/log.ts`, only after it is approved. Each entry has a permanent address, `/log/<number>/`. The Discord summary is sent by hand; the workflow does not announce it.
 - **Get involved:** roles, plan and the author's story in `src/content/involved.ts`. An empty author text hides the section.
-- **Report:** an entry in `reports.items` that states the conclusion.
+- **Report:** an entry in `reports.items` that states the conclusion. `file` is its name in `reports/` of orbike-me/docs and turns the title into a link.
 
 Publish a picture or a film of a person only with that person's consent.
