@@ -4,6 +4,7 @@ const HIGGSFIELD = "https://higgsfield.ai";
 const FORM = "https://github.com/orbike-me/orbike-web/issues/new?template=community-film.yml";
 const DISCORD = "https://discord.gg/kVjJN4uqZz";
 const YOUTUBE = "https://www.youtube.com/@rideorbike";
+const HIGGSFIELD_PROJECT = "https://higgsfield.ai/@prcznsk/projects/orbike";
 
 /** Films sent in by fans, newest first. Add one only after it is approved, see docs/COMMUNITY-FILMS.md. */
 export interface FanFilm { title: string; by: string; url: string; still?: string }
@@ -75,6 +76,7 @@ export const make = {
       { kind: "Video", title: "How to Use Seedance 2.0 in Higgsfield", url: "https://www.youtube.com/watch?v=ZH9x7gLC2Lw", text: "18 minutes on YouTube, by Toolysto. An independent channel; its description has a referral link." },
       { kind: "Videos", title: "Higgsfield on YouTube", url: "https://www.youtube.com/@HiggsfieldAI", text: "The official channel." },
       { kind: "Videos", title: "Orbike on YouTube", url: YOUTUBE, text: "Our own films. \"Into the City\" was made the same way: a photo, these pictures and a written scene." },
+      { kind: "Films and pictures", title: "Orbike on Higgsfield", url: HIGGSFIELD_PROJECT, text: "Our public project: our films, the pictures from the pack and the example from this page." },
     ],
   },
   fixes: {
