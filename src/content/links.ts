@@ -9,5 +9,7 @@ export const CHANNELS: Channel[] = [
 export const DESIGNER = { name: "Visaroy™", url: "https://visaroy.com" };
 /** List of tasks for newcomers on GitHub. An empty string hides the button; fill it in when the repositories are public. */
 export const OPEN_TASKS: string = "";
+/** Files of the 1:10 model for 3D printing. */
+export const PRINT_MODEL = "https://github.com/orbike-me/orbike-3d-print";
 /** Clickable app prototype. An empty string hides the button and the picture. */
 export const APP_DEMO: string = "/demo/app/";

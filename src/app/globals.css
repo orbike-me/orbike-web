@@ -234,6 +234,7 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .opening { padding-block: clamp(56px, 8vw, 110px); }
 .opening .head { max-width: 860px; margin-bottom: 0; }
 .opening .go { margin-top: 28px; }
+#model .go a { color: var(--graphite); font-weight: 600; }
 .roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 72px); }
 .roles li { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 26px 0 32px; border-top: 2px solid var(--graphite); }
 .roles h3 { font-size: 27px; }

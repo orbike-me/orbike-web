@@ -43,7 +43,7 @@ export default function Page() {
         </section>
 
         <section id="model" className="light">
-          <div className="head"><h2>{t.model.title}</h2><p>{t.model.text}</p></div>
+          <div className="head"><h2>{t.model.title}</h2><p>{t.model.text}</p><p className="go"><a href={t.model.link.url} rel="noopener">{t.model.link.label}</a></p></div>
         </section>
 
         <section id="log" className="dark">
