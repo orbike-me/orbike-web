@@ -26,4 +26,6 @@ test("other requests pass through and impossible ranges get 416", async () => {
   assert.equal((await ask({ Range: "bytes=0-1", "If-Range": '"old"' })).status, 200);
   assert.equal((await ask({ Range: "bytes=0-1" }, "HEAD")).status, 200);
   assert.equal((await ask({ Range: "bytes=0-1" }, "GET", 404)).status, 404);
+  assert.equal((await ask({}, "GET", 404)).headers.get("Cache-Control"), "no-store"); // a missing film must not stay in the cache
+  assert.match(plain.headers.get("Cache-Control")!, /max-age=604800/);
 });

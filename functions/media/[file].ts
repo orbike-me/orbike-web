@@ -8,7 +8,7 @@ export async function onRequest({ request, env }: Context): Promise<Response> {
   const asset = await env.ASSETS.fetch(request);
   const headers = new Headers(asset.headers);
   headers.set("Accept-Ranges", "bytes");
-  headers.set("Cache-Control", "public, max-age=604800"); // public/_headers does not apply to functions
+  headers.set("Cache-Control", asset.status >= 400 ? "no-store" : "public, max-age=604800"); // public/_headers does not apply to functions; a stored 404 would hide a new film for a week
   headers.set("X-Content-Type-Options", "nosniff");
   const whole = () => new Response(asset.body, { status: asset.status, headers });
   const range = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get("Range") ?? "");

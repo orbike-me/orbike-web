@@ -15,9 +15,11 @@ async function problems(): Promise<string[]> {
   if (!start?.ok) return [`${base}/ does not open`];
   const page = start.body.toString();
   const missing = ["Content-Security-Policy", "Strict-Transport-Security", "X-Frame-Options"].filter((h) => !start.headers.has(h)).map((h) => `${h} header is missing`);
+  const old = films.filter(({ file }) => !page.includes(`${file}.jpg`)).map(({ file }) => `${file} is not on the page`);
+  if (old.length) return [...missing, ...old]; // still the previous deployment: asking it for new files could store its 404
   const checks = await Promise.all(films.map(async ({ file }) => {
     const [film, still] = await Promise.all([get(`${base}/media/${file}.mp4`, { Range: "bytes=0-99" }), get(`${base}/media/${file}.jpg`)]);
-    return [!page.includes(`${file}.jpg`) && "is not on the page", (film.status !== 206 || film.body.length !== 100) && `film: ${film.status}`, !still.ok && `still: ${still.status}`].filter(Boolean).map((p) => `${file} ${p}`);
+    return [(film.status !== 206 || film.body.length !== 100) && `film: ${film.status}`, !still.ok && `still: ${still.status}`].filter(Boolean).map((p) => `${file} ${p}`);
   }));
   return [...missing, ...checks.flat()];
 }
