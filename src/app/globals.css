@@ -265,6 +265,50 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .entry .sign { margin-top: 44px; color: var(--slate); font-style: italic; }
 @media (max-width: 760px) { .roles, .plan li { grid-template-columns: minmax(0, 1fr); } }
 
+/* Make a film */
+.make { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 36px clamp(28px, 4vw, 64px); align-items: center; }
+.make .hero-film { position: relative; inset: auto; width: auto; margin: 0; }
+.make .hero-film video { aspect-ratio: 16 / 9; object-fit: contain; border: 1px solid var(--line); border-radius: 14px; mask-image: none; }
+.make .hero-film .round { right: 16px; bottom: 16px; }
+.steps { display: grid; gap: clamp(56px, 7vw, 96px); counter-reset: step; }
+.steps > li { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(28px, 4vw, 64px); align-items: start; counter-increment: step; }
+.steps > li > div:first-child::before { content: counter(step); display: block; font: 600 clamp(72px, 9vw, 128px)/.9 var(--display); font-stretch: 125%; }
+.steps h2 { margin-top: 16px; }
+.steps > li > div:first-child p { margin-top: 14px; max-width: 56ch; color: var(--slate); }
+.steps > li > div:first-child p a:not(.btn) { color: var(--graphite); font-weight: 600; }
+.steps .go { margin-top: 22px; align-items: center; }
+.light .btn { background: var(--graphite); border-color: var(--graphite); color: #fff; }
+.light .btn:hover { background: #000; }
+.example { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 18px; align-items: end; font-size: 15px; color: var(--slate); }
+.example img { border-radius: 10px; }
+.trial { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(28px, 4vw, 64px); align-items: center; }
+.trial .film { grid-column: auto; grid-row: auto; }
+.trial > div > p { margin-top: 14px; color: var(--dim); }
+.pack { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 14px; font-size: 15px; color: var(--slate); }
+.pack img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; margin-bottom: 8px; }
+.pack b { color: var(--graphite); }
+.builder { padding: clamp(18px, 2.4vw, 32px); border-radius: 18px; background: var(--sheet); }
+.builder label { display: block; margin: 22px 0 8px; font-weight: 600; }
+.builder textarea { display: block; width: 100%; padding: 14px 16px; font: 16px/1.5 var(--text); color: inherit; background: #fff; border: 1px solid #71808a; border-radius: 10px; resize: vertical; }
+.builder .go span { color: var(--slate); }
+.builder summary { margin-top: 18px; padding: 10px 0; cursor: pointer; font-weight: 600; }
+.builder pre { margin: 6px 0 0; max-height: 380px; overflow: auto; padding: 16px; border-radius: 10px; background: var(--paper); font: 14px/1.5 var(--text); white-space: pre-wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.chips button { min-height: 44px; padding: 8px 18px; border: 1px solid #71808a; border-radius: 22px; }
+.chips button[aria-pressed="true"] { background: var(--graphite); border-color: var(--graphite); color: #fff; }
+.rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 72px); }
+.rules li { padding: 18px 0; border-top: 1px solid var(--rule); }
+#your-films .head:last-child { margin-bottom: 0; }
+.invite { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 24px clamp(28px, 4vw, 64px); align-items: center; margin-top: clamp(44px, 6vw, 80px); }
+.invite img { border-radius: 14px; }
+.invite h3 { font-size: clamp(27px, 3vw, 40px); }
+.invite p { margin-top: 14px; color: var(--dim); }
+.invite p:last-child { margin-top: 24px; }
+@media (max-width: 860px) {
+  .make, .steps > li, .trial, .rules, .invite { grid-template-columns: minmax(0, 1fr); }
+  .pack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 footer { display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: center; padding: 40px var(--gutter) 48px; color: var(--dim); font-size: 15px; }
 footer .about { flex: 1 1 320px; display: grid; gap: 6px; }
 footer .about a { color: var(--ink); }

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import { getDict } from "@/content";
 import { APP_DEMO, CHANNELS } from "@/content/links";
+import { make } from "@/content/make";
 import { jsonLd } from "@/lib/seo";
 import FilmCard from "./FilmCard";
 import Gallery from "./Gallery";
@@ -90,6 +91,10 @@ export default function Home({ locale }: { locale: string }) {
           <div className="head"><h2>{t.films.title}</h2><p>{t.films.text}</p></div>
           <div className="films">{t.films.items.map((f) => <FilmCard key={f.file} film={f} play={t.films.play} />)}</div>
           <p className="soon">{t.films.next}</p>
+          <aside className="invite">
+            <a href="/make-a-film/" aria-hidden="true" tabIndex={-1}><img src="/media/make-a-film-test.jpg" alt="" width={1280} height={720} loading="lazy" decoding="async" /></a>
+            <div><h3>{make.invite.title}</h3><p>{make.invite.text}</p><p><a className="btn" href="/make-a-film/">{make.invite.button}</a></p></div>
+          </aside>
         </section>
 
         <section id="photos" className="light">

@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import { getDict } from "@/content";
 import { CHANNELS, DESIGNER } from "@/content/links";
+import { make } from "@/content/make";
 import { LOCALES, localePath } from "@/i18n/config";
 import Menu from "./Menu";
 
@@ -39,7 +40,7 @@ export function Footer({ locale }: { locale: string }) {
         <p>{t.footer.status}</p>
         <p>{t.footer.designedBy} <a href={DESIGNER.url} rel="noopener">{DESIGNER.name}</a>. {t.footer.ai}</p>
       </div>
-      <nav aria-label="Links">{CHANNELS.map((c) => <a key={c.url} href={c.url} rel="noopener">{c.name}</a>)}{languageLinks(locale)}</nav>
+      <nav aria-label="Links"><a href="/make-a-film/">{make.invite.button}</a>{CHANNELS.map((c) => <a key={c.url} href={c.url} rel="noopener">{c.name}</a>)}{languageLinks(locale)}</nav>
     </footer>
   );
 }

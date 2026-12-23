@@ -17,10 +17,12 @@ The words `<year>  <name of author>` near the end of that file are part of the l
 These are licensed under [Creative Commons Attribution-ShareAlike 4.0 International](LICENSES/CC-BY-SA-4.0.txt):
 
 - the texts of the page in `src/content/` (the code around them is GPL-3.0),
-- pictures and films in `public/media/` and `public/discord/`,
+- pictures and films in `public/media/`, `public/discord/` and `public/make-a-film/`,
 - the documentation in `docs/`.
 
 Credit them as "Orbike by Visaroy, https://orbike.me" and say what you changed.
+
+Extra permission for the pictures in `public/make-a-film/`: you may use them to make and publish your own films with an Orbike under any terms you like, as long as you mention orbike.me.
 
 ## Not covered: the name and the logo
 
