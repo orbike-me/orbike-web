@@ -52,10 +52,11 @@ jobs:
       - name: Post news to Discord
         if: env.HAS_SECRETS == 'true' && env.DISCORD_WEBHOOK_URL != ''
         run: |
-          before=""
           if git rev-parse -q --verify refs/tags/announced > /dev/null; then
-            before=.announced && mkdir -p $before
-            for f in en.ts films.json types.ts; do git show announced:src/content/$f > $before/$f; done
+            mkdir -p .announced
+            for f in en.ts films.json types.ts; do git show announced:src/content/$f > .announced/$f; done
+            node scripts/discord.ts .announced
+          else
+            echo "No tag yet: marking the current content as announced, posting nothing."
           fi
-          node scripts/discord.ts $before
           git tag -f announced && git push -f origin refs/tags/announced

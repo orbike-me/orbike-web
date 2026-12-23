@@ -1,5 +1,5 @@
 // Posts what is new on the site to Discord: films, versions, reports and photos added since the commit in the tag "announced".
-// Usage: node scripts/discord.ts <folder with the earlier src/content, or nothing for the first post>. Needs DISCORD_WEBHOOK_URL.
+// Usage: node scripts/discord.ts <folder with the earlier src/content>. Needs DISCORD_WEBHOOK_URL.
 import { pathToFileURL } from "node:url";
 import { resolve } from "node:path";
 import { SITE_URL } from "../src/i18n/config.ts";
@@ -8,8 +8,7 @@ import type { Dict } from "../src/content/types.ts";
 export interface Embed { title: string; description: string; url: string; color: number; image?: { url: string } }
 const embed = (title: string, description: string, anchor: string, image?: string): Embed => ({ title: title.slice(0, 250), description: description.slice(0, 2000), url: `${SITE_URL}/#${anchor}`, color: 0xb5efff, ...(image && { image: { url: `${SITE_URL}/media/${image}` } }) });
 
-export function news(now: Dict, before?: Dict): Embed[] {
-  if (!before) return [{ ...embed("Orbike has a website", now.hero.text, ""), url: SITE_URL, image: { url: `${SITE_URL}/og.jpg` } }];
+export function news(now: Dict, before: Dict): Embed[] {
   const old = before.films.items;
   const fresh = now.versions.items.filter((v) => !before.versions.items.some((o) => o.id === v.id)).map((v) => v.id); // their films and pictures share one post
   const inFresh = (file: string) => fresh.some((id) => file.startsWith(`${id}-`) || file.startsWith(`film-${id}-`));
@@ -28,7 +27,7 @@ export function news(now: Dict, before?: Dict): Embed[] {
 
 const load = async (folder: string): Promise<Dict> => ((await import(pathToFileURL(resolve(folder, "en.ts")).href)) as { en: Dict }).en;
 if (import.meta.main) {
-  const embeds = news(await load("src/content"), process.argv[2] ? await load(process.argv[2]) : undefined);
+  const embeds = news(await load("src/content"), await load(process.argv[2]));
   for (let i = 0; i < embeds.length; i += 10) { // Discord takes at most 10 per message
     const r = await fetch(`${process.env.DISCORD_WEBHOOK_URL}?wait=true`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ username: "Orbike", allowed_mentions: { parse: [] }, embeds: embeds.slice(i, i + 10) }) });
     if (!r.ok) throw new Error(`Discord answered ${r.status}: ${(await r.text()).slice(0, 300)}`);

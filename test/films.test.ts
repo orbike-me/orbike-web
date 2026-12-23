@@ -68,7 +68,6 @@ test("the site has one main film and it comes first", () => {
 
 test("Discord gets only what is new", () => {
   assert.equal(news(en, en).length, 0);
-  assert.equal(news(en).length, 1);
   const before = { ...en, films: { ...en.films, items: en.films.items.slice(1) }, reports: { ...en.reports, items: en.reports.items.slice(1) } };
   assert.deepEqual(news(en, before).map((e) => e.title), [`New film: ${en.films.items[0].title}`, `Report ${en.reports.items[0].id}: ${en.reports.items[0].title}`]);
 });
