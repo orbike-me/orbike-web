@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
 import { getDict } from "@/content";
-import { APP_DEMO, CHANNELS } from "@/content/links";
+import { APP_DEMO, CHANNELS, YOUTUBE } from "@/content/links";
 import { make } from "@/content/make";
 import { jsonLd } from "@/lib/seo";
 import FilmCard from "./FilmCard";
@@ -88,7 +88,13 @@ export default function Home({ locale }: { locale: string }) {
         </section>
 
         <section id="films" className="dark">
-          <div className="head"><h2>{t.films.title}</h2><p>{t.films.text}</p></div>
+          <div className="head">
+            <div className="titled">
+              <h2>{t.films.title}</h2>
+              <a className="youtube" href={YOUTUBE} rel="noopener"><svg viewBox="0 0 24 17" width="48" height="34" aria-hidden="true"><path fill="#f03" d="M23.498 2.641A3.016 3.016 0 0 0 21.376.505C19.505 0 12 0 12 0S4.495 0 2.623.505A3.017 3.017 0 0 0 .502 2.641C0 4.525 0 8.455 0 8.455s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 12.385 24 8.455 24 8.455s0-3.93-.502-5.814z" /><path fill="#fff" d="M9.545 12.023V4.887l6.273 3.568z" /></svg>{t.films.more}</a>
+            </div>
+            <p>{t.films.text}</p>
+          </div>
           <div className="films">{t.films.items.map((f) => <FilmCard key={f.file} film={f} play={t.films.play} />)}</div>
           <p className="soon">{t.films.next}</p>
           <aside className="invite">

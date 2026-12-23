@@ -86,6 +86,7 @@ export const en: Dict = {
     title: "Films",
     text: "The studio animations come from the model: lean, steering and the turning light all follow from the same route. Clips made with AI say so.",
     play: "Play",
+    more: "More on YouTube",
     items: FILMS,
     next: "Every new version of the model brings new films here.",
   },

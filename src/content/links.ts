@@ -1,10 +1,13 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
 export interface Channel { name: string; url: string; note: { en: string; pl: string } }
+/** The channel on YouTube, also linked next to the title of the films. */
+export const YOUTUBE = "https://www.youtube.com/@rideorbike";
 /** Project channels. Add a social profile here and it appears in "Join in" and in the footer. */
 export const CHANNELS: Channel[] = [
   { name: "Discord", url: "https://discord.gg/kVjJN4uqZz", note: { en: "Questions, ideas and work in progress", pl: "Pytania, pomysły i bieżące prace" } },
   { name: "Google Chat", url: "https://chat.google.com/room/AAQALi-BVnc?cls=0", note: { en: "Project room, needs a Google account", pl: "Pokój projektu, wymaga konta Google" } },
+  { name: "YouTube", url: YOUTUBE, note: { en: "Films, animations and short clips", pl: "Filmy, animacje i krótkie klipy" } },
   { name: "GitHub", url: "https://github.com/orbike-me", note: { en: "Source code and documentation", pl: "Kod źródłowy i dokumentacja" } },
 ];
 /** Who designed the project, shown in the footer. */

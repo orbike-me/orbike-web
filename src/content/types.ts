@@ -21,7 +21,7 @@ export interface Dict {
     specsTitle: string; specs: [string, string][]; specsNote: string;
   };
   versions: { title: string; text: string; items: Version[]; next: string };
-  films: { title: string; text: string; play: string; items: Film[]; next: string };
+  films: { title: string; text: string; play: string; more: string; items: Film[]; next: string };
   photos: { title: string; open: string; close: string; prev: string; nextPhoto: string; items: Photo[] };
   app: { title: string; text: string; points: { title: string; text: string }[]; open: string; alt: string };
   reports: { title: string; text: string; items: Report[] };

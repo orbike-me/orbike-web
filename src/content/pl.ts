@@ -84,6 +84,7 @@ export const pl: Dict = {
     title: "Filmy",
     text: "Animacje powstały z modelu: przechył, skręt i obrót świateł wynikają z tej samej trasy.",
     play: "Odtwórz",
+    more: "Więcej na YouTube",
     items: [
       { file: "film-v4-ride", title: "Jazda z czterech kamer, v4", text: "10 s, 54 m z prędkością 22 km/h i przechyłem do 27,5°" },
       { file: "film-v4-led", title: "Światło na kulach, v4", text: "10 s, jazda prosto, skręt, przechył i tryb toczącej się kuli" },
