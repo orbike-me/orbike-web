@@ -1,5 +1,7 @@
 # Adding content
 
+Do not describe what anyone can see: no names of cities or countries, no "generated with AI", no remarks about the format. Write "city" and "concept film". Say what the picture does not show, for example that nothing has been built yet.
+
 Write everything in English: texts in `src/content/en.ts`, and also words on pictures and in films.
 
 - **Photo:** a WebP file up to 1600 px wide in `public/media/`, and an entry in `photos.items` (name without the extension, size, description).

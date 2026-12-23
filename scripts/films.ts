@@ -42,7 +42,7 @@ export function describe(item: Item, seconds: number, old?: Film): { title: stri
   const lines = item.note.split("\n").map((l) => l.trim()).filter(Boolean);
   const still = Number(/^still (\d+(?:\.\d+)?)$/i.exec(lines.find((l) => /^still /i.test(l)) ?? "")?.[1] ?? (item.view === "led" ? 2.5 : seconds / 2));
   const [title, caption] = lines.filter((l) => !/^still /i.test(l));
-  if (/(?<!\p{L})\p{Ll}*[ąćęłńóśźż]/u.test(`${title} ${caption}`)) // names such as Wrocław are fine
+  if (/(?<!\p{L})\p{Ll}*[ąćęłńóśźż]/u.test(`${title} ${caption}`)) // names of people are fine
     throw new Error(`${item.source}: the description must be in English`);
   const length = `${Math.round(seconds)} s`;
   return {
@@ -102,7 +102,7 @@ async function add(item: Item, films: Film[]): Promise<Film[]> {
   const { title, text, still } = describe(item, seconds, old);
   const file = `film-v${item.version}-${item.view}-${item.md5.slice(0, 6)}`; // a new name for every cut, because browsers keep films for a week
   const out = join(MEDIA, `${file}.mp4`);
-  const encode = (...quality: string[]) => execFileSync("ffmpeg", ["-v", "error", "-y", "-i", input, "-map", "0:v:0", "-map", "0:a:0?", "-c:v", "libx264", "-preset", "slow", ...quality, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]);
+  const encode = (...quality: string[]) => execFileSync("ffmpeg", ["-v", "error", "-y", "-i", input, "-map", "0:v:0", "-map", "0:a:0?", "-map_metadata", "-1", "-c:v", "libx264", "-preset", "slow", ...quality, "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out]);
   encode("-crf", "25");
   if (statSync(out).size > MAX_BYTES) encode("-crf", "29", "-vf", "scale=-2:720");
   if (statSync(out).size > MAX_BYTES) throw new Error(`${item.source}: still over 24 MB after compression, send a shorter film`);

@@ -45,7 +45,7 @@ test("titles are in English and a new cut keeps its title", () => {
   assert.deepEqual(describe(item(), 14), { title: "Light on the spheres, v6", text: "14 s", still: 2.5 });
   assert.deepEqual(describe(item({ note: "Night ride\nwet streets\nstill 3" }), 8), { title: "Night ride, v6", text: "8 s, wet streets", still: 3 });
   assert.equal(describe(item(), 12, { file: "", title: "Kept", text: "10 s, kept" }).text, "12 s, kept");
-  assert.deepEqual(describe(item({ note: "Orbike v6: Night ride\nA rider in Wrocław." }), 8), { title: "Night ride, v6", text: "8 s. A rider in Wrocław.", still: 2.5 });
+  assert.deepEqual(describe(item({ note: "Orbike v6: Night ride\nA rider named Łukasz." }), 8), { title: "Night ride, v6", text: "8 s. A rider named Łukasz.", still: 2.5 });
   assert.throws(() => describe(item({ note: "Nocna jazda po mieście" }), 8));
 });
 
@@ -81,4 +81,13 @@ test("a new version makes one Discord post with its films and pictures", () => {
   const posts = news(en, before);
   assert.equal(posts.length, 1);
   assert.match(posts[0].description, /\d+ films? and \d+ pictures/);
+});
+test("captions do not say what anyone can see", () => {
+  const { films, photos, versions } = en;
+  for (const s of [...films.items.flatMap((f) => [f.file, f.title, f.text]), ...photos.items.map((p) => p.alt), ...versions.items.flatMap((v) => [v.title, v.alt ?? ""])])
+    assert.doesNotMatch(s, /koszalin|wroc[lł]aw|poland|generated|\bAI (concept )?film|made with AI|vertical (format|film|video)|for phones/i, s);
+});
+test("a renamed film is not announced again", () => {
+  const items = en.films.items.map((f) => (f.md5 ? { ...f, file: `${f.file}-old`, source: "v1/old" } : f));
+  assert.equal(news(en, { ...en, films: { ...en.films, items } }).length, 0);
 });

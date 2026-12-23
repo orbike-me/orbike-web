@@ -85,7 +85,7 @@ export const en: Dict = {
   },
   films: {
     title: "Films",
-    text: "The studio animations come from the model: lean, steering and the turning light all follow from the same route. Clips made with AI say so.",
+    text: "The studio animations come from the model: lean, steering and the turning light all follow from the same route. The concept films show the idea, no vehicle has been built yet.",
     play: "Play",
     more: "More on YouTube",
     items: FILMS,
@@ -98,8 +98,8 @@ export const en: Dict = {
     prev: "Previous",
     nextPhoto: "Next",
     items: [
-      { file: "v7-drive-xray", w: 1600, h: 1100, alt: "Version 7: the pedal drive with labels. A chain, two shafts and the hollow lean joint carry the pedal power to the rear wheels" },
-      { file: "v7-side", w: 1600, h: 900, alt: "Version 7 from the side, one foot on a pedal; the blue shafts of the drive run low between the spheres" },
+      { file: "v7-drive-xray", w: 1600, h: 1100, alt: "Version 7: a chain, two shafts and the hollow lean joint carry the pedal power to the rear wheels" },
+      { file: "v7-side", w: 1600, h: 900, alt: "Version 7 from the side; the blue shafts of the drive run low between the spheres" },
       { file: "v7-lean", w: 1600, h: 900, alt: "Version 7: the rider leans 20° and the wheels stay flat on the road" },
       { file: "v7-lean-rear", w: 1600, h: 900, alt: "Version 7: the same 20° of lean from behind" },
       { file: "v7-rear", w: 1600, h: 900, alt: "Version 7 from behind" },

@@ -45,9 +45,9 @@ export const SCENES = [
 export const buildPrompt = (scene: string) => PROMPT.replace("{scene}", () => scene.trim() || "[Write your own scene here]");
 
 export const make = {
-  meta: { title: "Put yourself on an Orbike: make your own AI film", description: "Add your photo, add our pictures and write your own scene. Three steps in Higgsfield, with a ready prompt, tutorials, costs and a place to send your film." },
+  meta: { title: "Put yourself on an Orbike: make your own film", description: "Add your photo, add our pictures and write your own scene. Three steps in Higgsfield, with a ready prompt, tutorials, costs and a place to send your film." },
   title: "Put yourself on an Orbike",
-  text: "Make a short AI film with your own photo, our pictures and your own story. It takes three steps in Higgsfield, an AI video tool. Send us the link and, once approved, your film appears here with your name.",
+  text: "Make a short film with your own photo, our pictures and your own story. It takes three steps in Higgsfield, an AI video tool. Send us the link and, once approved, your film appears here with your name.",
   start: "Start with step 1",
   send: "Send us your film",
   video: { file: "make-a-film", alt: "Animation of the three steps: add your photo, add our pictures, write your scene. Then publish the film with #Orbike.", pause: "Pause the animation", play: "Play the animation" },
@@ -56,7 +56,7 @@ export const make = {
     pictures: { title: "Add our pictures", text: "Download the pack, unpack it and add all five pictures after your photo, in the order of their numbers. The text in step 3 counts on that order.", button: "Download the pictures (zip, 1.4 MB)" },
     scene: { title: "Write your own scene", text: "Say where you are, what happens and what the camera does. We add the description of the Orbike around it. Copy the whole text into Higgsfield, set 7 seconds and 720p, and generate.", label: "Your scene", hint: "Start from an example:", copy: "Copy the whole prompt", copied: "Copied", failed: "Copying did not work. Select the text below and copy it.", full: "Show the whole prompt" },
   },
-  test: { title: "Our own test", text: "The example photo, the five pictures and the text for the coast at sunrise. This is the first try, unedited. It is not perfect: the front ball has a white lamp that should not be there.", film: { file: "make-a-film-test", title: "Coast at sunrise", text: "Made with AI, 7 seconds, Seedance 2.0 Fast, 17.5 credits" }, play: "Play" },
+  test: { title: "Our own test", text: "The example photo, the five pictures and the text for the coast at sunrise. This is the first try, unedited. It is not perfect: the front ball has a white lamp that should not be there.", film: { file: "make-a-film-test", title: "Coast at sunrise", text: "7 seconds, Seedance 2.0 Fast, 17.5 credits" }, play: "Play" },
   pack: [["2-front", "Front"], ["3-rear", "Rear, leaning"], ["4-top", "From above"], ["5-cockpit", "Cockpit"], ["6-riding-position", "Riding position"]] as const,
   cost: {
     title: "What it costs",
@@ -110,5 +110,5 @@ export const make = {
     ],
   },
   films: { title: "Your films", empty: "No films yet. The first one can be yours.", by: "by" },
-  invite: { title: "Put yourself on an Orbike", text: "Your photo, our pictures, your story: make your own AI film in three steps.", button: "Make your film" },
+  invite: { title: "Put yourself on an Orbike", text: "Your photo, our pictures, your story: make your own film in three steps.", button: "Make your film" },
 };

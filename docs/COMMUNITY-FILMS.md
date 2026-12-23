@@ -1,6 +1,6 @@
 # Films made by fans
 
-The page [orbike.me/make-a-film](https://orbike.me/make-a-film/) shows how to make an AI film with yourself on an Orbike and how to send it to us. All its texts, the prompt and the example scenes are in `src/content/make.ts`.
+The page [orbike.me/make-a-film](https://orbike.me/make-a-film/) shows how to make a film with yourself on an Orbike and how to send it to us. All its texts, the prompt and the example scenes are in `src/content/make.ts`.
 
 ## When a film arrives
 
