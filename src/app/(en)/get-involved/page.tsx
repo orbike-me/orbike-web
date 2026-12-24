@@ -45,7 +45,12 @@ export default function Page() {
         </section>
 
         <section id="model" className="light">
-          <div className="head"><h2>{t.model.title}</h2><p>{t.model.text}</p><p className="go"><a href={t.model.link.url} rel="noopener">{t.model.link.label}</a></p></div>
+          <div className="head"><h2>{t.model.title}</h2><p>{t.model.text}</p><p>{t.model.warning}</p>
+            <p className="go"><a className="btn" href={t.model.link.url} rel="noopener">{t.model.link.label}</a>{t.model.docs.map((d) => <a key={d.url} href={d.url} rel="noopener">{d.label}</a>)}</p></div>
+          <div className="prints">
+            {t.model.images.map((i) => <figure key={i.file}><img src={`/media/${i.file}.webp`} alt={i.alt} width={1400} height={948} loading="lazy" decoding="async" /><figcaption>{i.text}</figcaption></figure>)}
+          </div>
+          <div className="earlier"><h3>{t.model.earlier.title}</h3><p>{t.model.earlier.text}</p><a href={t.model.earlier.link.url} rel="noopener">{t.model.earlier.link.label}</a></div>
         </section>
 
         <section id="log" className="dark">

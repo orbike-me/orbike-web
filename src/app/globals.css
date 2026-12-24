@@ -240,7 +240,8 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .opening { padding-block: clamp(56px, 8vw, 110px); }
 .opening .head { max-width: 860px; margin-bottom: 0; }
 .opening .go { margin-top: 28px; }
-#model .go a { color: var(--graphite); font-weight: 600; }
+#model .go { align-items: center; }
+#model .go a:not(.btn), .earlier a { padding: 10px 0; color: var(--graphite); font-weight: 600; }
 .roles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 72px); }
 .roles li { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; padding: 26px 0 32px; border-top: 2px solid var(--graphite); }
 .roles h3 { font-size: 27px; }
@@ -255,7 +256,12 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .plan .done b { color: var(--ink); font-weight: 600; }
 .plan time { display: block; margin-top: 6px; color: var(--dim); font-size: 15px; }
 .plan img { margin-top: 18px; }
-#model .head { margin-bottom: 0; }
+.prints { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 20px; }
+.prints img { border-radius: 10px; }
+.prints figcaption { margin-top: 8px; font-size: 15px; color: var(--slate); }
+.earlier { margin-top: clamp(36px, 5vw, 64px); padding-top: 26px; border-top: 2px solid var(--graphite); }
+.earlier p { margin: 10px 0 6px; max-width: 62ch; color: var(--slate); }
+.earlier a { display: inline-block; }
 /* Build log entry */
 .entry { max-width: calc(780px + 2 * var(--gutter)); padding: clamp(48px, 7vw, 96px) var(--gutter); }
 .entry time { color: var(--slate); }
@@ -267,7 +273,7 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .entry figure { margin: 0 0 32px; }
 .entry figcaption { margin-top: 8px; color: var(--slate); font-size: 15px; }
 .entry .sign { margin-top: 44px; color: var(--slate); font-style: italic; }
-@media (max-width: 760px) { .roles, .plan li { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { .roles, .plan li, .prints { grid-template-columns: minmax(0, 1fr); } }
 
 /* Make a film */
 .make { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 36px clamp(28px, 4vw, 64px); align-items: center; }

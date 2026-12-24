@@ -67,7 +67,7 @@ export const en: Dict = {
       ["Wheelbase", "1.66 m"], ["Wheel diameter", "356 mm"], ["Lean", "up to 35°"], ["Turn radius", "4.1 m"],
       ["Motor", "250 W"], ["Assist", "up to 25 km/h"], ["LEDs", "3,924"], ["Drive ratio", "1 : 4.11"],
     ],
-    specsNote: "Dimensions and tests come from the 3D model, version 7.1. There is no physical prototype, and nobody has calculated the strength of the frame or the drive yet. The front tyres of version 6 did not have enough room, see [build log 1](/log/1/). In version 7.1 they clear the covers and the springs by at least 5 mm at full steering. You can [download the Blender model](https://github.com/orbike-me/docs/tree/main/model).",
+    specsNote: "Dimensions and tests come from the 3D model, version 7.1. There is no physical prototype, and nobody has calculated the strength of the frame or the drive yet. The front tyres of version 6 did not have enough room, see [build log 1](/log/1/). In version 7.1 they clear the covers and the springs by at least 5 mm at full steering. You can [download the Blender model](https://github.com/orbike-me/docs/tree/main/model) or [3D print a 1:10 model](/get-involved/#model), which nobody has tried yet.",
   },
   versions: {
     title: "From blocks to version 7",

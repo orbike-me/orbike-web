@@ -1,6 +1,6 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only AND CC-BY-SA-4.0
-import { OPEN_TASKS, PRINT_MODEL } from "./links.ts";
+import { OPEN_TASKS, PRINT_DOCS, PRINT_MODEL, PRINT_MODEL_V6 } from "./links.ts";
 
 export interface Role { title: string; text: string; ask: string; link: { label: string; url: string } }
 export interface Stage { title: string; text: string; result: string; next?: boolean }
@@ -19,7 +19,7 @@ export const involved = {
       { title: "Mechanics", text: "A seat that leans on a shaft and a cam, above four wheels that stay flat.", ask: "Where would the frame, the shaft or the cam fail first? How would you keep out water and dirt?", link: { label: "Discuss mechanics on Discord", url: DISCORD } },
       { title: "Electronics", text: "Three ESP32-S3 boards, a separate guard for ride permission, and 3,924 LEDs.", ask: "Can one board draw 1,965 LEDs 250 times a second? Which 12 V LEDs do not flicker on camera?", link: { label: "Read the ten questions on Discord", url: "https://discord.com/channels/1574349623152222309/1584984778430488658" } },
       { title: "Software", text: "Firmware for the boards, and a phone app with Bluetooth and NFC.", ask: "Try the app prototype and tell us what confuses you. Which Bluetooth library would you trust today?", link: { label: "Open the app prototype", url: "/demo/app/" } },
-      { title: "3D printing", text: "A 1:10 model with a leaning seat, working steering, and pedals that turn the rear wheels.", ask: "Nobody has printed the model yet. Would you like to be the first and tell us which parts do not fit?", link: { label: "Get the model on GitHub", url: PRINT_MODEL } },
+      { title: "3D printing", text: "A 1:10 model of version 7.1 with a leaning seat, working steering, and pedals that turn the rear wheels.", ask: "Nobody has printed the model yet. Would you like to be the first and tell us which parts do not fit?", link: { label: "Get the model on GitHub", url: PRINT_MODEL } },
     ] satisfies Role[],
   },
   plan: {
@@ -35,9 +35,16 @@ export const involved = {
     ] satisfies Stage[],
   },
   model: {
-    title: "A model you can print",
-    text: "We have a 1:10 model of version 6: 88 parts on seven plates, for a printer with a 175 × 175 × 165 mm bed. Every file slices without errors. Nobody has printed it yet, so expect mistakes and tell us about them.",
+    title: "Print Orbike 7.1 at 1:10",
+    text: "The seat leans, the handlebar steers the front wheels, and the pedals turn the rear wheels through a shaft inside the lean joint. It has 102 parts on eight plates, for a printer with a 175 × 175 × 165 mm bed, and takes about 54 hours and 366 g by the slicer's estimate.",
+    warning: "Nobody has printed it yet. On the computer nothing collides and every file slices, but the fits on real plastic are untested. Start with the three fit test files and tell us what happened.",
     link: { label: "Get the files on GitHub", url: PRINT_MODEL },
+    docs: [{ label: "Assembly guide", url: `${PRINT_DOCS}assembly.md` }, { label: "Parts list", url: `${PRINT_DOCS}parts.md` }, { label: "Report R21", url: `${PRINT_DOCS}R21-print-model-v7.1.md` }],
+    images: [
+      { file: "print-v7-model", alt: "Render of the printed model: a grey rider in a helmet above two black spheres with white dots", text: "The assembled model, a render" },
+      { file: "print-v7-drive", alt: "Render of the model cut open along the middle, with gears and shafts in orange running from the cranks to the rear axle", text: "The drive in orange, with the near halves of the spheres and body removed" },
+    ],
+    earlier: { title: "Earlier model: version 6", text: "88 parts on seven plates with a simpler drive: one shaft, no freewheel, and 1.43 wheel turns per pedal turn instead of 4.11. The pedals should need less force. Nobody has printed this one either.", link: { label: "Get version 6 on GitHub", url: PRINT_MODEL_V6 } },
   },
   log: { title: "Build log", text: "What changed, every two weeks, including what went wrong." },
   author: { title: "Who is behind Orbike", text: "" }, // hidden while empty; the text needs the author's approval
