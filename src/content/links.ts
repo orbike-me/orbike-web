@@ -15,9 +15,9 @@ export const DESIGNER = { name: "Visaroy™", url: "https://visaroy.com" };
 /** List of tasks for newcomers on GitHub. An empty string hides the button. */
 export const OPEN_TASKS: string = "https://github.com/search?q=org%3Aorbike-me+label%3A%22good+first+issue%22+state%3Aopen&type=issues";
 /** Files of the 1:10 model for 3D printing: version 7.1 and the earlier version 6. */
-export const PRINT_MODEL = "https://github.com/orbike-me/orbike-3d-print/tree/v7.1";
-export const PRINT_MODEL_V6 = "https://github.com/orbike-me/orbike-3d-print/tree/b335d1f2c2c024e6b9171c5bd3ff86bc52968955";
-export const PRINT_DOCS = "https://github.com/orbike-me/orbike-3d-print/blob/v7.1/docs/";
+export const PRINT_MODEL = "https://github.com/orbike-me/orbike-3d-print";
+export const PRINT_MODEL_V6 = "https://github.com/orbike-me/orbike-3d-print/tree/v6";
+export const PRINT_DOCS = "https://github.com/orbike-me/orbike-3d-print/blob/main/docs/";
 /** Clickable app prototype. An empty string hides the button and the picture. */
 export const APP_DEMO: string = "/demo/app/";
 /** Folder with the full reports. */
