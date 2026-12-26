@@ -5,6 +5,8 @@ import HeroFilm from "@/components/HeroFilm";
 import Linked from "@/components/Linked";
 import PromptBuilder from "@/components/PromptBuilder";
 import { Footer, Header } from "@/components/Shell";
+import SubmitForm from "@/components/SubmitForm";
+import Withdraw from "@/components/Withdraw";
 import { getDict } from "@/content";
 import { fanFilms, make as t } from "@/content/make";
 import { pageMetadata } from "@/lib/seo";
@@ -26,6 +28,13 @@ export default function Page() {
           </div>
           <HeroFilm {...t.video} from={0} />
         </section>
+
+        <section className="join offer">
+          <div><h2>{t.offer.title}</h2><p>{t.offer.text}</p><p><a className="btn" href="#request">{t.offer.button}</a></p></div>
+          <ul>{t.offer.points.map((p) => <li key={p}><b>{p}</b></li>)}</ul>
+        </section>
+
+        <Withdraw />
 
         <section id="steps" className="light">
           <ol className="steps">
@@ -52,6 +61,7 @@ export default function Page() {
         <section id="share" className="join">
           <div><h2>{t.share.title}</h2><p>{t.share.text}</p><p>{t.share.after}</p></div>
           <ul>{[t.share.discord, t.share.channel, t.share.form].map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.title}</b>{c.text}</a></li>)}</ul>
+          <div className="wide-form"><h3>{t.upload.title}</h3><SubmitForm kind="film" /></div>
         </section>
 
         <section id="rules" className="light">
@@ -83,6 +93,19 @@ export default function Page() {
               {fanFilms.map((f) => <li key={f.url}><a href={f.url} rel="noopener">{f.still && <img src={`/media/${f.still}`} alt="" width={1280} height={720} loading="lazy" decoding="async" />}<b>{f.title}</b></a><p>{t.films.by} {f.by}</p></li>)}
             </ul>
           )}
+        </section>
+
+        <section id="request" className="join request">
+          <div>
+            <h2>{t.request.title}</h2><p>{t.request.text}</p>
+            <h3>{t.request.real}</h3><p>{t.request.proof}</p>
+          </div>
+          <SubmitForm kind="request" />
+        </section>
+
+        <section id="privacy" className="light">
+          <div className="head"><h2>{t.privacy.title}</h2></div>
+          <dl className="privacy">{t.privacy.items.map(([k, v]) => <div key={k}><dt>{k}</dt><dd><Linked text={v} /></dd></div>)}</dl>
         </section>
       </main>
       <Footer locale="en" />
