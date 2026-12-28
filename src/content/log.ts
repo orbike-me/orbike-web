@@ -35,5 +35,5 @@ export const log: LogEntry[] = [ // newest first
   },
 ];
 export const logPath = (e: LogEntry) => `/log/${e.id}/`;
-export const logTitle = (e: LogEntry) => `Build log ${e.id}: ${e.title}`;
-export const logDate = (e: LogEntry) => new Date(e.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+/** pattern comes from involved.log.entry, so that a language can put the words in its own order. */
+export const logTitle = (e: LogEntry, pattern: string) => pattern.replace("{number}", String(e.id)).replace("{title}", () => e.title);

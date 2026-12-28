@@ -1,38 +1,39 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
-import { getDict } from "@/content";
+import { getContent, language, menuLanguages } from "@/content";
 import { CHANNELS, DESIGNER } from "@/content/links";
-import { make } from "@/content/make";
-import { LOCALES, localePath } from "@/i18n/config";
+import { DEFAULT_LOCALE, editTranslation, href } from "@/i18n/config";
 import Menu from "./Menu";
 
 const SECTIONS = ["lab", "how", "versions", "films", "photos", "app", "reports"] as const;
-const languageLinks = (locale: string) => LOCALES.length > 1 && LOCALES.map((l) => (
-  <a key={l.code} href={localePath(l.code)} hrefLang={l.code} lang={l.code} aria-current={l.code === locale ? "page" : undefined}>{l.name}</a>
-));
 
-/** Header shared by all pages. */
-export function Header({ locale, page }: { locale: string; page?: "get-involved" }) {
-  const t = getDict(locale), languages = languageLinks(locale);
+/** Header shared by all pages. path is the address of the page in English, for the links to its other languages. */
+export function Header({ locale, path }: { locale: string; path: string }) {
+  const { home: t } = getContent(locale), now = language(locale);
   const links = (
     <>
-      {SECTIONS.map((id) => <a key={id} href={`${localePath(locale)}#${id}`}>{t.nav[id]}</a>)}
-      <a href="/get-involved/" aria-current={page ? "page" : undefined}>{t.nav.join}</a>
+      {SECTIONS.map((id) => <a key={id} href={`${href(locale, "/")}#${id}`}>{t.nav[id]}</a>)}
+      <a href={href(locale, "/get-involved/")} aria-current={path === "/get-involved/" ? "page" : undefined}>{t.nav.join}</a>
     </>
   );
   return (
     <header className="top">
-      <a className="mark" href={localePath(locale)}><img src="/logo.svg" alt="Orbike" width={152} height={30} /></a>
+      <a className="mark" href={href(locale, "/")}><img src="/logo.svg" alt="Orbike" width={152} height={30} /></a>
       <nav className="wide" aria-label="Orbike">{links}</nav>
-      {languages && <nav className="langs" aria-label={t.language}>{languages}</nav>}
-      <Menu>{links}</Menu>
+      <Menu className="langs" label={<><img src={`/flags/${now.locale}.svg`} alt="" width={28} height={28} /><span className="name">{now.name}</span><span className="hidden">{t.language}</span></>}>
+        <nav aria-label={t.language}>
+          {menuLanguages(locale).map((l) => <a key={l.locale} href={href(l.locale, path)} hrefLang={l.tag} lang={l.tag} dir={l.dir} aria-current={l.locale === locale ? "true" : undefined}><img src={`/flags/${l.locale}.svg`} alt="" width={28} height={28} />{l.name}</a>)}
+          <a className="add" href={href(locale, "/get-involved/#translate")}>{t.addLanguage}</a>
+        </nav>
+      </Menu>
+      <Menu className="menu" label={t.menu}><nav aria-label={t.menu}>{links}</nav></Menu>
     </header>
   );
 }
 
 /** Footer shared by all pages. */
 export function Footer({ locale }: { locale: string }) {
-  const t = getDict(locale);
+  const { home: t, make } = getContent(locale);
   return (
     <footer>
       <span className="mark"><img src="/logo.svg" alt="Orbike" width={152} height={30} /></span>
@@ -40,7 +41,11 @@ export function Footer({ locale }: { locale: string }) {
         <p>{t.footer.status}</p>
         <p>{t.footer.designedBy} <a href={DESIGNER.url} rel="noopener">{DESIGNER.name}</a>. {t.footer.ai}</p>
       </div>
-      <nav aria-label="Links"><a href="/make-a-film/">{make.invite.button}</a>{CHANNELS.map((c) => <a key={c.url} href={c.url} rel="noopener">{c.name}</a>)}{languageLinks(locale)}</nav>
+      <nav aria-label={t.footer.links}>
+        <a href={href(locale, "/make-a-film/")}>{make.invite.button}</a>
+        {CHANNELS.map((c) => <a key={c.url} href={c.url} rel="noopener">{c.name}</a>)}
+        {locale === DEFAULT_LOCALE ? <a href="/get-involved/#translate">{t.addLanguage}</a> : <a href={editTranslation(language(locale).file)} rel="noopener">{t.improve}</a>}
+      </nav>
     </footer>
   );
 }

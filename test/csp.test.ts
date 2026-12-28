@@ -2,22 +2,21 @@
 // SPDX-License-Identifier: GPL-3.0-only
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { headers, policy } from "../scripts/csp.ts";
+import { external, headers } from "../scripts/csp.ts";
 
-test("a page allows only its own inline scripts", () => {
-  const p = policy('<script src="/a.js"></script><script id="x">alert(1)</script>', "/");
-  assert.match(p, /script-src 'self' 'sha256-bhHHL3z2vDgxUt0W3dWQOrprscmda2Y5pLsLg4GF\+pI=';/);
-  assert.doesNotMatch(p, /unsafe/);
+test("the scripts of a page move to one file, in their order", () => {
+  const page = external('<script src="/a.js" async=""></script><script type="application/ld+json">{}</script><script>one()</script><p>x</p><script id="x">two("$&")</script>', "/");
+  assert.equal(page.script, 'one();\ntwo("$&")');
+  assert.equal(page.html, `<script src="/a.js" async=""></script><script type="application/ld+json">{}</script><script src="/_next/static/inline/${page.name}"></script><p>x</p>`);
 });
 
-test("an inline style stops the build", () => {
-  assert.throws(() => policy('<p style="color:red">', "/"), /inline style/);
-  assert.ok(policy('<p style="color:red">', "/demo/app/"));
-});
+test("an inline style stops the build", () => assert.throws(() => external('<p style="color:red">', "/"), /inline style/));
 
-test("every page drops the general policy before it sets its own", () => {
-  const base = "/*\n  X-Frame-Options: DENY\n";
-  assert.match(headers(base, { "/404.html": "", "/": "" }), /^\/\*\n {2}Content-Security-Policy: .+\n {2}X-Frame-Options: DENY\n\/\n {2}! Content-Security-Policy\n {2}Content-Security-Policy: .+\n$/);
-  assert.throws(() => headers(base, { "/404.html": Array.from({ length: 40 }, (_, i) => `<script>${i}</script>`).join("") }), /2000/);
-  assert.throws(() => headers(base + base, { "/404.html": "" }), /exactly one/);
+test("one strict policy covers everything, and only the forms and the prototype drop it first", () => {
+  const base = "/*\n  X-Frame-Options: DENY\n", text = headers(base, " 'sha256-x'");
+  assert.match(text, /^\/\*\n {2}Content-Security-Policy: default-src 'none'; script-src 'self'; .+\n {2}X-Frame-Options: DENY\n/);
+  assert.match(text, /\n\/:language\/make-a-film\/\n {2}! Content-Security-Policy\n {2}Content-Security-Policy: .*script-src 'self' https:\/\/challenges\.cloudflare\.com;/);
+  assert.match(text, /\n\/demo\/app\/\n.+\n.*script-src 'self' 'sha256-x';/);
+  assert.doesNotMatch(text.split("/demo/app/")[0], /unsafe|sha256/);
+  assert.throws(() => headers(base + base), /exactly one/);
 });

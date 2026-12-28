@@ -1,0 +1,2425 @@
+# Texts of https://orbike.me
+# How to translate: https://github.com/orbike-me/orbike-web/tree/main/translations#readme
+msgid ""
+msgstr ""
+"Project-Id-Version: orbike.me\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Home page: https://orbike.me/
+#. Title in the browser tab and in search results
+#: home.meta.title
+msgid "Orbike: you lean like on a bike, the wheels stay flat"
+msgstr "Orbike: Du lehnst dich wie auf dem Rad, die Räder bleiben flach"
+
+#. Home page: https://orbike.me/
+#. Description in search results
+#: home.meta.description
+msgid "A one-person pedal vehicle with electric assist. Four wheels run hidden under two spheres, and LEDs show the rolling, the steering and the lean. Models, films, calculations and discussion."
+msgstr "Ein Pedalfahrzeug für eine Person mit elektrischer Unterstützung. Vier Räder laufen verborgen unter zwei Kugeln, und LEDs zeigen Rollen, Lenken und Neigung. Modelle, Filme, Berechnungen und Diskussion."
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.meta.ogAlt
+msgid "Orbike version 6: a rider sitting upright above two black spheres covered in glowing LEDs"
+msgstr "Orbike Version 6: Eine Person sitzt aufrecht über zwei schwarzen Kugeln voller leuchtender LEDs"
+
+#. Home page: https://orbike.me/
+#: home.skip
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.menu
+msgid "Menu"
+msgstr "Menü"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.lab
+msgid "Try it"
+msgstr "Ausprobieren"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.how
+msgid "How it works"
+msgstr "So funktioniert es"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.versions
+msgid "Versions"
+msgstr "Versionen"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.films home.films.title
+msgid "Films"
+msgstr "Filme"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.photos
+msgid "Photos"
+msgstr "Fotos"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.app
+msgid "App"
+msgstr "App"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.reports home.reports.title
+msgid "Reports"
+msgstr "Berichte"
+
+#. Home page: https://orbike.me/
+#. Menu item, keep it short
+#: home.nav.join
+msgid "Get involved"
+msgstr "Mitmachen"
+
+#. Home page: https://orbike.me/
+#: home.language
+msgid "Language"
+msgstr "Sprache"
+
+#. Home page: https://orbike.me/
+#: home.addLanguage
+msgid "Add your language"
+msgstr "Deine Sprache hinzufügen"
+
+#. Home page: https://orbike.me/
+#: home.improve
+msgid "Improve this translation"
+msgstr "Diese Übersetzung verbessern"
+
+#. Home page: https://orbike.me/
+#: home.hero.title
+msgid "You lean like on a bike. The wheels stay flat."
+msgstr "Du lehnst dich wie auf dem Rad. Die Räder bleiben flach."
+
+#. Home page: https://orbike.me/
+#: home.hero.text
+msgid "Orbike is a one-person pedal vehicle with electric assist. Four wheels run hidden under two spheres, and the LEDs on the spheres show the rolling, the steering and the lean."
+msgstr "Orbike ist ein Pedalfahrzeug für eine Person mit elektrischer Unterstützung. Vier Räder laufen verborgen unter zwei Kugeln, und die LEDs auf den Kugeln zeigen Rollen, Lenken und Neigung."
+
+#. Home page: https://orbike.me/
+#: home.hero.lab
+msgid "Lean the Orbike"
+msgstr "Orbike neigen"
+
+#. Home page: https://orbike.me/
+#: home.hero.films
+msgid "Watch the films"
+msgstr "Filme ansehen"
+
+#. Home page: https://orbike.me/
+#: home.hero.status
+msgid "Work in progress. Version 7 of the 3D model is ready; there is no physical prototype yet."
+msgstr "In Arbeit. Version 7 des 3D-Modells ist fertig, einen echten Prototyp gibt es noch nicht."
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.hero.videoAlt
+msgid "Animation of Orbike version 6: light rolls over both spheres"
+msgstr "Animation von Orbike Version 6: Licht rollt über beide Kugeln"
+
+#. Home page: https://orbike.me/
+#: home.hero.pause make.video.pause
+msgid "Pause the animation"
+msgstr "Animation anhalten"
+
+#. Home page: https://orbike.me/
+#: home.hero.play make.video.play
+msgid "Play the animation"
+msgstr "Animation abspielen"
+
+#. Home page: https://orbike.me/
+#: home.lab.title
+msgid "Lean the rider and see what the wheels do"
+msgstr "Neige die Person und sieh, was die Räder tun"
+
+#. Home page: https://orbike.me/
+#: home.lab.text
+msgid "The mechanism is drawn to scale, and the motion and light use the same formulas as the vehicle model and the LED controller."
+msgstr "Der Mechanismus ist maßstäblich gezeichnet. Bewegung und Licht nutzen dieselben Formeln wie das Fahrzeugmodell und die LED-Steuerung."
+
+#. Home page: https://orbike.me/
+#: home.lab.speed
+msgid "Speed"
+msgstr "Geschwindigkeit"
+
+#. Home page: https://orbike.me/
+#: home.lab.lean
+msgid "Rider lean"
+msgstr "Neigung der Person"
+
+#. Home page: https://orbike.me/
+#: home.lab.steer
+msgid "Wheel steering"
+msgstr "Einschlag der Räder"
+
+#. Home page: https://orbike.me/
+#: home.lab.auto
+msgid "follows from the lean"
+msgstr "folgt aus der Neigung"
+
+#. Home page: https://orbike.me/
+#: home.lab.locked
+msgid "locked when parked"
+msgstr "im Stand verriegelt"
+
+#. Home page: https://orbike.me/
+#: home.lab.rear
+msgid "Rear view, rear cover removed"
+msgstr "Rückansicht, hintere Abdeckung entfernt"
+
+#. Home page: https://orbike.me/
+#: home.lab.sphere
+msgid "Front sphere, seen from behind the vehicle"
+msgstr "Vordere Kugel, von hinten gesehen"
+
+#. Home page: https://orbike.me/
+#: home.lab.com
+msgid "centre of mass"
+msgstr "Schwerpunkt"
+
+#. Home page: https://orbike.me/
+#: home.lab.road
+msgid "907 mm from the road, always the same"
+msgstr "907 mm über der Straße, immer gleich"
+
+#. Home page: https://orbike.me/
+#: home.lab.lift
+msgid "The cam lifts the seat by"
+msgstr "Die Kurvenscheibe hebt den Sitz um"
+
+#. Home page: https://orbike.me/
+#: home.lab.radius home.how.specs.7.0
+msgid "Turn radius"
+msgstr "Kurvenradius"
+
+#. Home page: https://orbike.me/
+#: home.lab.force
+msgid "Sideways acceleration"
+msgstr "Querbeschleunigung"
+
+#. Home page: https://orbike.me/
+#: home.lab.straight
+msgid "straight"
+msgstr "geradeaus"
+
+#. Home page: https://orbike.me/
+#: home.lab.parked
+msgid "When parked, the seat is locked upright. The handlebar still works and turns the picture on the front sphere."
+msgstr "Im Stand ist der Sitz aufrecht verriegelt. Der Lenker funktioniert weiter und dreht das Bild auf der vorderen Kugel."
+
+#. Home page: https://orbike.me/
+#: home.lab.riding
+msgid "The rider leans and the wheels stay flat. The steering matches the lean and the speed, just like on a bike."
+msgstr "Die Person lehnt sich, die Räder bleiben flach. Die Lenkung passt zu Neigung und Geschwindigkeit, genau wie auf dem Rad."
+
+#. Home page: https://orbike.me/
+#: home.lab.tooTight
+msgid "Too slow for that much lean. The turn would have to be tighter than 4.1 m, and the wheels cannot steer that far."
+msgstr "Zu langsam für so viel Neigung. Die Kurve müsste enger als 4,1 m sein, und so weit lassen sich die Räder nicht einschlagen."
+
+#. Home page: https://orbike.me/
+#: home.how.title
+msgid "A person keeps the balance, not electronics"
+msgstr "Das Gleichgewicht hält ein Mensch, keine Elektronik"
+
+#. Home page: https://orbike.me/
+#: home.how.points.0.title
+msgid "A seat on a shaft"
+msgstr "Ein Sitz auf einer Welle"
+
+#. Home page: https://orbike.me/
+#: home.how.points.0.text
+msgid "The seat, cranks and handlebar form one cradle. It turns on a shaft 14 cm above the road, and a cam lifts it as if the pivot lay on the road itself. That is where a bike touches the tarmac."
+msgstr "Sitz, Kurbeln und Lenker bilden einen gemeinsamen Träger. Er dreht sich auf einer Welle 14 cm über der Straße, und eine Kurvenscheibe hebt ihn so an, als läge der Drehpunkt auf der Straße selbst. Genau dort berührt ein Fahrrad den Asphalt."
+
+#. Home page: https://orbike.me/
+#: home.how.points.1.title
+msgid "Four wheels side by side"
+msgstr "Vier Räder nebeneinander"
+
+#. Home page: https://orbike.me/
+#: home.how.points.1.text
+msgid "Each axle has two wide wheels 24 cm apart. The front ones steer and all of them stay upright. When parked, the seat can be locked and the vehicle stands by itself."
+msgstr "Jede Achse hat zwei breite Räder im Abstand von 24 cm. Die vorderen lenken, und alle bleiben aufrecht. Im Stand lässt sich der Sitz verriegeln, dann steht das Fahrzeug von allein."
+
+#. Home page: https://orbike.me/
+#: home.how.points.2.title
+msgid "The spheres do not spin"
+msgstr "Die Kugeln drehen sich nicht"
+
+#. Home page: https://orbike.me/
+#: home.how.points.2.text
+msgid "They are fixed covers. Light imitates the rolling, and its axis follows the steering and the rider's lean. Under braking the rear sphere glows red."
+msgstr "Sie sind feste Abdeckungen. Licht ahmt das Rollen nach, und seine Achse folgt der Lenkung und der Neigung. Beim Bremsen leuchtet die hintere Kugel rot."
+
+#. Home page: https://orbike.me/
+#: home.how.loads.title
+msgid "In a corner, the inner wheels still press on the road"
+msgstr "In der Kurve drücken auch die inneren Räder auf die Straße"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.text
+msgid "Wheel load at 0.3 g of sideways acceleration, in newtons."
+msgstr "Radlast bei 0,3 g Querbeschleunigung, in Newton."
+
+#. Home page: https://orbike.me/
+#: home.how.loads.inner
+msgid "inner"
+msgstr "innen"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.outer
+msgid "outer"
+msgstr "außen"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.rows.0.name
+msgid "Fixed seat"
+msgstr "Fester Sitz"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.rows.0.note
+msgid "tips over"
+msgstr "kippt um"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.rows.1.name
+msgid "Hinge only"
+msgstr "Nur Gelenk"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.rows.2.name
+msgid "Hinge and cam, as in Orbike"
+msgstr "Gelenk und Kurvenscheibe, wie bei Orbike"
+
+#. Home page: https://orbike.me/
+#: home.how.specsTitle
+msgid "Version 7 in numbers"
+msgstr "Version 7 in Zahlen"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.0.0
+msgid "Length"
+msgstr "Länge"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.1.0 home.versions.items.0.facts.0.0 home.versions.items.1.facts.0.0 home.versions.items.2.facts.0.0 home.versions.items.3.facts.0.0 home.versions.items.4.facts.0.0 home.versions.items.5.facts.0.0 home.versions.items.6.facts.0.0
+msgid "Width"
+msgstr "Breite"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.2.0
+msgid "Height with rider"
+msgstr "Höhe mit Person"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.3.0
+msgid "Seat height"
+msgstr "Sitzhöhe"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.4.0
+msgid "Wheelbase"
+msgstr "Radstand"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.5.0
+msgid "Wheel diameter"
+msgstr "Raddurchmesser"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.6.0
+msgid "Lean"
+msgstr "Neigung"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.6.1
+msgid "up to 35°"
+msgstr "bis 35°"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.8.0
+msgid "Motor"
+msgstr "Motor"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.9.0
+msgid "Assist"
+msgstr "Unterstützung"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.9.1
+msgid "up to 25 km/h"
+msgstr "bis 25 km/h"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.10.0 home.versions.items.0.facts.2.0 home.versions.items.1.facts.2.0 home.versions.items.2.facts.2.0 home.versions.items.3.facts.2.0 home.versions.items.4.facts.2.0 home.versions.items.5.facts.2.0 home.versions.items.6.facts.2.0
+msgid "LEDs"
+msgstr "LEDs"
+
+#. Home page: https://orbike.me/
+#: home.how.specs.11.0
+msgid "Drive ratio"
+msgstr "Übersetzung"
+
+#. Home page: https://orbike.me/
+#. Translate the words in [ ], keep the address in ( )
+#: home.how.specsNote
+msgid "Dimensions and tests come from the 3D model, version 7.1. There is no physical prototype, and nobody has calculated the strength of the frame or the drive yet. The front tyres of version 6 did not have enough room, see [build log 1](/log/1/). In version 7.1 they clear the covers and the springs by at least 5 mm at full steering. You can [download the Blender model](https://github.com/orbike-me/docs/tree/main/model) or [3D print a 1:10 model](/get-involved/#model), which nobody has tried yet."
+msgstr "Maße und Tests stammen aus dem 3D-Modell, Version 7.1. Es gibt keinen echten Prototyp, und die Festigkeit von Rahmen und Antrieb hat noch niemand berechnet. Die Vorderreifen von Version 6 hatten nicht genug Platz, siehe [Bautagebuch 1](/log/1/). In Version 7.1 bleiben sie bei vollem Einschlag mindestens 5 mm von Abdeckungen und Federn entfernt. Du kannst [das Blender-Modell herunterladen](https://github.com/orbike-me/docs/tree/main/model) oder [ein 1:10-Modell in 3D drucken](/get-involved/#model), was noch niemand versucht hat."
+
+#. Home page: https://orbike.me/
+#: home.versions.title
+msgid "From blocks to version 7"
+msgstr "Von Blöcken zu Version 7"
+
+#. Home page: https://orbike.me/
+#: home.versions.text
+msgid "Every version stays in the archive, so we can always go back to it."
+msgstr "Jede Version bleibt im Archiv, so können wir jederzeit zu ihr zurück."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.0.title
+msgid "Two spheres and a cradle"
+msgstr "Zwei Kugeln und ein Träger"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.0.alt
+msgid "Orbike v1: two large spheres densely covered in LEDs, a tall handlebar with a wide fairing"
+msgstr "Orbike v1: zwei große Kugeln, dicht mit LEDs besetzt, ein hoher Lenker mit breiter Verkleidung"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.0.text
+msgid "The first complete model. The rider leans on curved rails, and four 20-inch wheels hide inside spheres one metre across."
+msgstr "Das erste vollständige Modell. Die Person lehnt sich auf gebogenen Schienen, und vier 20-Zoll-Räder verstecken sich in Kugeln mit einem Meter Durchmesser."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.0.facts.1.0 home.versions.items.2.facts.1.0 home.versions.items.3.facts.1.0 home.versions.items.4.facts.1.0 home.versions.items.5.facts.1.0
+msgid "Seat"
+msgstr "Sitz"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.1.title
+msgid "Narrower, on quad-style wheels"
+msgstr "Schmaler, mit Rädern wie beim Quad"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.1.alt
+msgid "Orbike v2: smaller spheres with seven rings of LED strip"
+msgstr "Orbike v2: kleinere Kugeln mit sieben Ringen aus LED-Streifen"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.1.text
+msgid "The vehicle now fits the width allowed for a bicycle in Poland. Solid rims that resist side forces replaced the spoked wheels, and the LEDs moved into rings of strip."
+msgstr "Das Fahrzeug hält nun die Breite ein, die in Polen für ein Fahrrad erlaubt ist. Volle Felgen, die Seitenkräfte aushalten, ersetzen die Speichenräder, und die LEDs sitzen auf Ringen aus Streifen."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.1.facts.1.0
+msgid "Track"
+msgstr "Spurweite"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.2.title
+msgid "A picture that turns on three axes"
+msgstr "Ein Bild, das sich um drei Achsen dreht"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.2.alt
+msgid "Orbike v3: spheres with an LED grid, a mudguard with a headlight and a bicycle handlebar"
+msgstr "Orbike v3: Kugeln mit einem LED-Raster, ein Schutzblech mit Scheinwerfer und ein Fahrradlenker"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.2.text
+msgid "The LEDs moved to a grid of triangles, like a geodesic dome. Mudguards arrived, and so did a handlebar that turns like on a bike."
+msgstr "Die LEDs sind auf ein Raster aus Dreiecken gewandert, wie bei einer geodätischen Kuppel. Dazu kamen Schutzbleche und ein Lenker, der sich wie beim Fahrrad dreht."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.3.title
+msgid "A sporty shape"
+msgstr "Eine sportliche Form"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.3.alt
+msgid "Orbike v4 from the side: a helmeted rider leaning low over two black spheres"
+msgstr "Orbike v4 von der Seite: Eine Person mit Helm beugt sich tief über zwei schwarze Kugeln"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.3.text
+msgid "A new model from scratch. A low riding position, the handlebar above the front sphere and a new support: a shaft with a cam instead of curved rails."
+msgstr "Ein ganz neues Modell. Eine niedrige Sitzposition, der Lenker über der vorderen Kugel und eine neue Lagerung: eine Welle mit Kurvenscheibe statt gebogener Schienen."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.4.title
+msgid "Light that follows the rider"
+msgstr "Licht, das der Person folgt"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.4.alt
+msgid "Orbike v5 without a rider, lights on: white rims and hubs drawn by LEDs on two black spheres, a tablet in the handlebar"
+msgstr "Orbike v5 ohne Person, Licht an: weiße Felgen und Naben aus LEDs auf zwei schwarzen Kugeln, ein Tablet im Lenker"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.4.text
+msgid "The shape stays as in version 4. The LEDs sit on a grid of triangles with no rows that would give away a fixed axle, and a tablet with a place for the phone turns together with the handlebar."
+msgstr "Die Form bleibt wie in Version 4. Die LEDs sitzen auf einem Raster aus Dreiecken ohne Reihen, die eine feste Achse verraten würden, und ein Tablet mit Platz für das Telefon dreht sich mit dem Lenker."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.5.title
+msgid "Smooth spheres, a natural position"
+msgstr "Glatte Kugeln, eine natürliche Haltung"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.5.alt
+msgid "Orbike v6: a helmeted rider sitting upright, both spheres covered in LEDs right up to the top"
+msgstr "Orbike v6: Eine Person mit Helm sitzt aufrecht, beide Kugeln sind bis ganz oben mit LEDs besetzt"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.5.text
+msgid "The fixed mudguards are gone, so the grid of LEDs now covers the top of each sphere too. The rider sits more upright, with the knees below the chest. The mechanics stay the same and the cam is fitted to the higher centre of mass."
+msgstr "Die festen Schutzbleche sind weg, so bedeckt das LED-Raster jetzt auch die Oberseite der Kugeln. Die Person sitzt aufrechter, die Knie liegen tiefer als die Brust. Die Mechanik bleibt gleich, und die Kurvenscheibe ist an den höheren Schwerpunkt angepasst."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.6.title
+msgid "Pedals that turn the wheels"
+msgstr "Pedale, die die Räder drehen"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.versions.items.6.alt
+msgid "Orbike v7: a helmeted rider sitting upright above two black spheres covered in glowing LEDs"
+msgstr "Orbike v7: Eine Person mit Helm sitzt aufrecht über zwei schwarzen Kugeln voller leuchtender LEDs"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.6.text
+msgid "In version 6 the pedals only drove a generator. Now a chain and a shaft carry the pedal power to both rear wheels, through the hollow joint around which the rider leans, and a 250 W motor assists. The front tyres no longer touch the covers or the springs. The strength of the drive has not been calculated, and there is no physical prototype."
+msgstr "In Version 6 trieben die Pedale nur einen Generator an. Jetzt übertragen eine Kette und eine Welle die Pedalkraft auf beide Hinterräder, durch das hohle Gelenk, um das sich die Person neigt, und ein 250-W-Motor hilft mit. Die Vorderreifen berühren weder Abdeckungen noch Federn. Die Festigkeit des Antriebs ist nicht berechnet, und es gibt keinen echten Prototyp."
+
+#. Home page: https://orbike.me/
+#: home.versions.items.6.facts.1.0
+msgid "Drive"
+msgstr "Antrieb"
+
+#. Home page: https://orbike.me/
+#: home.versions.items.6.facts.1.1
+msgid "chain and shaft"
+msgstr "Kette und Welle"
+
+#. Home page: https://orbike.me/
+#: home.versions.next
+msgid "Pictures will follow when the model is ready."
+msgstr "Bilder folgen, sobald das Modell fertig ist."
+
+#. Home page: https://orbike.me/
+#: home.films.text
+msgid "The studio animations come from the model: lean, steering and the turning light all follow from the same route. The concept films show the idea, no vehicle has been built yet."
+msgstr "Die Studioanimationen kommen aus dem Modell: Neigung, Lenkung und das drehende Licht folgen alle aus derselben Strecke. Die Konzeptfilme zeigen die Idee, gebaut wurde noch kein Fahrzeug."
+
+#. Home page: https://orbike.me/
+#: home.films.play make.test.play
+msgid "Play"
+msgstr "Abspielen"
+
+#. Home page: https://orbike.me/
+#: home.films.more
+msgid "More on YouTube"
+msgstr "Mehr auf YouTube"
+
+#. Home page: https://orbike.me/
+#: home.films.items.0.title
+msgid "Into the City, v6"
+msgstr "In die Stadt, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.0.text
+msgid "20 s. Concept film of version 6, with smooth light spheres and a more upright riding position."
+msgstr "20 s. Konzeptfilm zu Version 6, mit glatten Lichtkugeln und aufrechterer Haltung."
+
+#. Home page: https://orbike.me/
+#: home.films.items.1.title
+msgid "Sunset ride in the city, v7"
+msgstr "Stadtfahrt bei Sonnenuntergang, v7"
+
+#. Home page: https://orbike.me/
+#: home.films.items.1.text
+msgid "21 s. Concept film of version 7, which starts from its pedals."
+msgstr "21 s. Konzeptfilm zu Version 7, die mit ihren Pedalen anfährt."
+
+#. Home page: https://orbike.me/
+#: home.films.items.2.title
+msgid "How the pedal drive works, v7"
+msgstr "So funktioniert der Pedalantrieb, v7"
+
+#. Home page: https://orbike.me/
+#: home.films.items.2.text
+msgid "10 s. The shaft runs through the hollow lean joint, so the drive works at up to 35° of lean."
+msgstr "10 s. Die Welle läuft durch das hohle Gelenk, deshalb funktioniert der Antrieb bis 35° Neigung."
+
+#. Home page: https://orbike.me/
+#: home.films.items.3.title
+msgid "Ride, v7"
+msgstr "Unterwegs, v7"
+
+#. Home page: https://orbike.me/
+#: home.films.items.3.text
+msgid "10 s. The pedals drive both rear wheels and a 250 W motor assists. The spheres do not turn. Their LEDs follow speed, steering and lean."
+msgstr "10 s. Die Pedale treiben beide Hinterräder an, ein 250-W-Motor hilft mit. Die Kugeln drehen sich nicht. Ihre LEDs folgen Geschwindigkeit, Lenkung und Neigung."
+
+#. Home page: https://orbike.me/
+#: home.films.items.4.title
+msgid "Sunday Best, v7"
+msgstr "Sonntagsstaat, v7"
+
+#. Home page: https://orbike.me/
+#: home.films.items.4.text
+msgid "30 s. Concept film of version 7.3. Some machines ask you to dress for the future. This one does not mind tweed."
+msgstr "30 s. Konzeptfilm zu Version 7.3. Manche Maschinen verlangen Kleidung aus der Zukunft. Diese hat nichts gegen Tweed."
+
+#. Home page: https://orbike.me/
+#: home.films.items.5.title
+msgid "Into the city, v5"
+msgstr "In die Stadt, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.5.text
+msgid "20 s. Concept film of version 5, unlocked with the phone."
+msgstr "20 s. Konzeptfilm zu Version 5, entriegelt mit dem Telefon."
+
+#. Home page: https://orbike.me/
+#: home.films.items.6.title
+msgid "A ride from four cameras, v6"
+msgstr "Eine Fahrt aus vier Kameras, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.6.text
+msgid "10 s, up to 22 km/h, with the new riding position"
+msgstr "10 s, bis 22 km/h, mit der neuen Sitzposition"
+
+#. Home page: https://orbike.me/
+#: home.films.items.7.title
+msgid "Light on the spheres, v6"
+msgstr "Licht auf den Kugeln, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.7.text
+msgid "14 s, light all over both spheres, now without mudguards"
+msgstr "14 s, Licht auf der ganzen Oberfläche beider Kugeln, jetzt ohne Schutzbleche"
+
+#. Home page: https://orbike.me/
+#: home.films.items.8.title
+msgid "Through the corner, v6"
+msgstr "Durch die Kurve, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.9.title
+msgid "From the side, v6"
+msgstr "Von der Seite, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.10.title
+msgid "Chase camera, v6"
+msgstr "Verfolgerkamera, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.10.text
+msgid "10 s, the rear light moves with the leaning seat"
+msgstr "10 s, das Rücklicht bewegt sich mit dem Sitz"
+
+#. Home page: https://orbike.me/
+#: home.films.items.11.title
+msgid "From above, v6"
+msgstr "Von oben, v6"
+
+#. Home page: https://orbike.me/
+#: home.films.items.12.title
+msgid "A ride from four cameras, v5"
+msgstr "Eine Fahrt aus vier Kameras, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.12.text
+msgid "10 s, up to 22 km/h. The white hubs and rims show where the axle points"
+msgstr "10 s, bis 22 km/h. Die weißen Naben und Felgen zeigen, wohin die Achse weist"
+
+#. Home page: https://orbike.me/
+#: home.films.items.13.title
+msgid "Light on the spheres, v5"
+msgstr "Licht auf den Kugeln, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.13.text
+msgid "14 s: switching on, riding, steering, leaning, the rolling-ball mode, then parked with the handlebar turning"
+msgstr "14 s: Einschalten, Fahren, Lenken, Neigen, der Modus „rollende Kugel“, dann im Stand mit drehendem Lenker"
+
+#. Home page: https://orbike.me/
+#: home.films.items.14.title
+msgid "Through the corner, v5"
+msgstr "Durch die Kurve, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.15.title
+msgid "From the side, v5"
+msgstr "Von der Seite, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.16.title
+msgid "Chase camera, v5"
+msgstr "Verfolgerkamera, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.17.title
+msgid "From above, v5"
+msgstr "Von oben, v5"
+
+#. Home page: https://orbike.me/
+#: home.films.items.18.title
+msgid "A ride from four cameras, v4"
+msgstr "Eine Fahrt aus vier Kameras, v4"
+
+#. Home page: https://orbike.me/
+#: home.films.items.18.text
+msgid "10 s, 54 m at 22 km/h, leaning up to 27.5°"
+msgstr "10 s, 54 m bei 22 km/h, Neigung bis 27,5°"
+
+#. Home page: https://orbike.me/
+#: home.films.items.19.title
+msgid "Light on the spheres, v4"
+msgstr "Licht auf den Kugeln, v4"
+
+#. Home page: https://orbike.me/
+#: home.films.items.19.text
+msgid "10 s, straight ahead, steering, leaning and the rolling-ball mode"
+msgstr "10 s, geradeaus, Lenken, Neigen und der Modus „rollende Kugel“"
+
+#. Home page: https://orbike.me/
+#: home.films.items.20.title
+msgid "Orbike on wet tarmac"
+msgstr "Orbike auf nassem Asphalt"
+
+#. Home page: https://orbike.me/
+#: home.films.items.20.text
+msgid "5 s, a concept film that shows the style, not the mechanics"
+msgstr "5 s, ein Konzeptfilm, der den Stil zeigt, nicht die Mechanik"
+
+#. Home page: https://orbike.me/
+#: home.films.items.21.title
+msgid "A ride from four cameras, v3"
+msgstr "Eine Fahrt aus vier Kameras, v3"
+
+#. Home page: https://orbike.me/
+#: home.films.items.22.title
+msgid "Chase camera, v2"
+msgstr "Verfolgerkamera, v2"
+
+#. Home page: https://orbike.me/
+#: home.films.items.23.title
+msgid "First light test, v1"
+msgstr "Erster Lichttest, v1"
+
+#. Home page: https://orbike.me/
+#: home.films.items.23.text
+msgid "5 s, accelerating, a left-hand curve and braking"
+msgstr "5 s, Beschleunigen, eine Linkskurve und Bremsen"
+
+#. Home page: https://orbike.me/
+#: home.films.next
+msgid "Every new version of the model brings new films here."
+msgstr "Jede neue Version des Modells bringt hier neue Filme."
+
+#. Home page: https://orbike.me/
+#: home.photos.title
+msgid "Photos and mechanisms"
+msgstr "Fotos und Mechanik"
+
+#. Home page: https://orbike.me/
+#: home.photos.open
+msgid "Enlarge"
+msgstr "Vergrößern"
+
+#. Home page: https://orbike.me/
+#: home.photos.close
+msgid "Close"
+msgstr "Schließen"
+
+#. Home page: https://orbike.me/
+#: home.photos.prev
+msgid "Previous"
+msgstr "Zurück"
+
+#. Home page: https://orbike.me/
+#: home.photos.nextPhoto
+msgid "Next"
+msgstr "Weiter"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.0.alt
+msgid "Version 7: a chain, two shafts and the hollow lean joint carry the pedal power to the rear wheels"
+msgstr "Version 7: Eine Kette, zwei Wellen und das hohle Gelenk bringen die Pedalkraft zu den Hinterrädern"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.1.alt
+msgid "Version 7 from the side; the blue shafts of the drive run low between the spheres"
+msgstr "Version 7 von der Seite; die blauen Antriebswellen laufen tief zwischen den Kugeln"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.2.alt
+msgid "Version 7: the rider leans 20° and the wheels stay flat on the road"
+msgstr "Version 7: Die Person neigt sich um 20°, die Räder bleiben flach auf der Straße"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.3.alt
+msgid "Version 7: the same 20° of lean from behind"
+msgstr "Version 7: dieselbe Neigung von 20° von hinten"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.4.alt
+msgid "Version 7 from behind"
+msgstr "Version 7 von hinten"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.5.alt
+msgid "Version 7: cranks and front gearbox, a chain and then bevel gears"
+msgstr "Version 7: Kurbeln und vorderes Getriebe, erst eine Kette, dann Kegelräder"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.6.alt
+msgid "Version 7: the hollow lean joint, with the drive shaft spinning inside the pivot tube"
+msgstr "Version 7: das hohle Gelenk, in dessen Rohr sich die Antriebswelle dreht"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.7.alt
+msgid "Version 7: the same joint at 35° of lean, the shaft stays in place"
+msgstr "Version 7: dasselbe Gelenk bei 35° Neigung, die Welle bleibt an ihrem Platz"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.8.alt
+msgid "Version 7: the rear axle, where the pedals and the motor drive the same gear"
+msgstr "Version 7: die Hinterachse, an der Pedale und Motor dasselbe Zahnrad antreiben"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.9.alt
+msgid "Version 6 from the side: the rider's knees are lower than the chest"
+msgstr "Version 6 von der Seite: Die Knie liegen tiefer als die Brust"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.10.alt
+msgid "Version 6 from above: smooth spheres with LEDs all over, no mudguards"
+msgstr "Version 6 von oben: glatte Kugeln, überall LEDs, keine Schutzbleche"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.11.alt
+msgid "Version 6 from behind, rider leaning 20°, wheels flat on the ground"
+msgstr "Version 6 von hinten, Neigung 20°, Räder flach am Boden"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.12.alt
+msgid "Version 6: the cockpit when parked, with the phone in its holder"
+msgstr "Version 6: das Cockpit im Stand, mit dem Telefon in der Halterung"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.13.alt
+msgid "Version 6: the seat support to scale at 0°, 20° and 35°"
+msgstr "Version 6: die Sitzlagerung im Maßstab bei 0°, 20° und 35°"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.14.alt
+msgid "Version 5: the cockpit when parked, a tablet in the handlebar with the phone in its holder"
+msgstr "Version 5: das Cockpit im Stand, ein Tablet im Lenker und das Telefon in der Halterung"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.15.alt
+msgid "Version 5 from behind, seat leaning 20°, wheels flat on the ground"
+msgstr "Version 5 von hinten, Sitz um 20° geneigt, Räder flach am Boden"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.16.alt
+msgid "Version 5 with the lights off"
+msgstr "Version 5 mit ausgeschaltetem Licht"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.17.alt
+msgid "Version 4: rider leaning 33°, wheels flat on the ground"
+msgstr "Version 4: Neigung 33°, Räder flach am Boden"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.18.alt
+msgid "Version 4: the seat support to scale at 0°, 20° and 35°"
+msgstr "Version 4: die Sitzlagerung im Maßstab bei 0°, 20° und 35°"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.19.alt
+msgid "Version 4 from the front"
+msgstr "Version 4 von vorn"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.20.alt
+msgid "Version 3 without spheres: wheels, suspension and steering cables"
+msgstr "Version 3 ohne Kugeln: Räder, Federung und Lenkseile"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.21.alt
+msgid "Version 3 without spheres, from the side"
+msgstr "Version 3 ohne Kugeln, von der Seite"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.22.alt
+msgid "Version 2: wheels with solid rims"
+msgstr "Version 2: Räder mit vollen Felgen"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.23.alt
+msgid "Version 1 from behind"
+msgstr "Version 1 von hinten"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.24.alt
+msgid "The first block model, checking proportions"
+msgstr "Das erste Blockmodell, um die Proportionen zu prüfen"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.photos.items.25.alt
+msgid "The first block model leaning 30°"
+msgstr "Das erste Blockmodell mit 30° Neigung"
+
+#. Home page: https://orbike.me/
+#: home.app.title
+msgid "The phone unlocks, it does not drive"
+msgstr "Das Telefon entriegelt, es fährt nicht"
+
+#. Home page: https://orbike.me/
+#: home.app.text
+msgid "Electronics handle the light and the access. Steering, brakes and lean are mechanical and work without them. This is a design tested on a computer; the hardware has not been built yet."
+msgstr "Die Elektronik kümmert sich um Licht und Zugang. Lenkung, Bremsen und Neigung sind mechanisch und funktionieren ohne sie. Das ist ein am Computer getesteter Entwurf, die Hardware ist noch nicht gebaut."
+
+#. Home page: https://orbike.me/
+#: home.app.points.0.title
+msgid "Put the phone on the cockpit"
+msgstr "Leg das Telefon auf das Cockpit"
+
+#. Home page: https://orbike.me/
+#: home.app.points.0.text
+msgid "The vehicle recognises it over NFC once the rider is seated. Then it releases the parking lock and switches the assist on."
+msgstr "Das Fahrzeug erkennt es per NFC, sobald jemand sitzt. Dann löst es die Parksperre und schaltet die Unterstützung ein."
+
+#. Home page: https://orbike.me/
+#: home.app.points.1.title
+msgid "Nothing locks while you ride"
+msgstr "Während der Fahrt verriegelt nichts"
+
+#. Home page: https://orbike.me/
+#: home.app.points.1.text
+msgid "Permission to ride changes only when parked. If the phone falls off or runs flat, you keep going."
+msgstr "Die Fahrerlaubnis ändert sich nur im Stand. Fällt das Telefon herunter oder ist der Akku leer, fährst du weiter."
+
+#. Home page: https://orbike.me/
+#: home.app.points.2.title
+msgid "The app shows the vehicle live"
+msgstr "Die App zeigt das Fahrzeug live"
+
+#. Home page: https://orbike.me/
+#: home.app.points.2.text
+msgid "Speed, lean, steering, battery and the look of the lights."
+msgstr "Geschwindigkeit, Neigung, Lenkung, Akku und Aussehen der Lichter."
+
+#. Home page: https://orbike.me/
+#: home.app.open
+msgid "Open the clickable prototype"
+msgstr "Klickbaren Prototyp öffnen"
+
+#. Home page: https://orbike.me/
+#. Description of a picture for people who cannot see it
+#: home.app.alt
+msgid "App prototype: a model of the vehicle with glowing spheres and a phone screen"
+msgstr "App-Prototyp: ein Modell des Fahrzeugs mit leuchtenden Kugeln und ein Telefonbildschirm"
+
+#. Home page: https://orbike.me/
+#: home.reports.text
+msgid "Every stage ends with a report of calculations and tests. These are the main findings, including the ones that turned out wrong."
+msgstr "Jede Etappe endet mit einem Bericht über Berechnungen und Tests. Hier sind die wichtigsten Ergebnisse, auch die, die sich als falsch erwiesen."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.0.title
+msgid "Mechanics and plan"
+msgstr "Mechanik und Plan"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.0.text
+msgid "Bikes, cars and narrow tilting vehicles compared. The first plan used an actuator to tilt the rider and was dropped."
+msgstr "Fahrräder, Autos und schmale Neigefahrzeuge im Vergleich. Der erste Plan neigte die Person mit einem Stellantrieb und wurde verworfen."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.1.title
+msgid "The rider balances like on a bike"
+msgstr "Gleichgewicht wie auf dem Fahrrad"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.1.text
+msgid "The lean axis has to lie at road level. Then the track width does not decide the balance."
+msgstr "Die Neigeachse muss auf Höhe der Straße liegen. Dann entscheidet die Spurweite nicht über das Gleichgewicht."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.2.title
+msgid "Block model"
+msgstr "Blockmodell"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.2.text
+msgid "First proportions and a collision test in 15 positions."
+msgstr "Erste Proportionen und ein Kollisionstest in 15 Positionen."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.3.title involved.roles.items.0.title
+msgid "Mechanics"
+msgstr "Mechanik"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.3.text
+msgid "Suspension, steering geometry, brakes, drive and lean lock. 0 collisions after fixes."
+msgstr "Federung, Lenkgeometrie, Bremsen, Antrieb und Neigesperre. 0 Kollisionen nach den Korrekturen."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.4.title
+msgid "Version 1"
+msgstr "Version 1"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.4.text
+msgid "Bodywork, lights and the first animation. At 25 km/h and 15.5° of lean the turn has a radius of 17.7 m."
+msgstr "Karosserie, Lichter und die erste Animation. Bei 25 km/h und 15,5° Neigung hat die Kurve einen Radius von 17,7 m."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.5.title
+msgid "Version 2"
+msgstr "Version 2"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.5.text
+msgid "0.88 m wide, quad-style wheels and 89% fewer LEDs."
+msgstr "0,88 m breit, Räder wie beim Quad und 89 % weniger LEDs."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.6.title
+msgid "Version 3"
+msgstr "Version 3"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.6.text
+msgid "A geodesic grid, mudguards and cable steering."
+msgstr "Ein geodätisches Raster, Schutzbleche und Seilzuglenkung."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.7.title
+msgid "Version 4"
+msgstr "Version 4"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.7.text
+msgid "A shaft with a cam instead of rails. Where the sphere meets the road, the light differs from the vehicle speed by 0.15%."
+msgstr "Eine Welle mit Kurvenscheibe statt Schienen. Wo die Kugel die Straße trifft, weicht das Licht um 0,15 % von der Geschwindigkeit des Fahrzeugs ab."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.8.title
+msgid "Version 5"
+msgstr "Version 5"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.8.text
+msgid "LEDs on a grid of triangles, a tablet cockpit and a parked mode. Where the sphere meets the road, the light slips by 0.18%, and 87 positions gave no collisions."
+msgstr "LEDs auf einem Dreiecksraster, ein Tablet-Cockpit und ein Parkmodus. Wo die Kugel die Straße trifft, rutscht das Licht um 0,18 %, und 87 Positionen ergaben keine Kollision."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.9.title
+msgid "LED controller, access and app"
+msgstr "LED-Steuerung, Zugang und App"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.9.text
+msgid "Proposal: three ESP32-S3 boards and a separate chip guarding access. In a simulation of 5 million random steps the permission to ride never changed while moving."
+msgstr "Vorschlag: drei ESP32-S3-Platinen und ein eigener Chip, der den Zugang bewacht. In einer Simulation mit 5 Millionen Zufallsschritten änderte sich die Fahrerlaubnis nie während der Fahrt."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.10.title
+msgid "Version 6"
+msgstr "Version 6"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.10.text
+msgid "Smooth spheres and a natural riding position. 87 positions of steering, lean and pedals gave no collisions, but they missed a clearance problem at the front tyres, described in build log 1 and fixed in version 7.1. 35° of lean matches a 0.58 g turn. Splash protection and comfort on a real person have not been checked."
+msgstr "Glatte Kugeln und eine natürliche Haltung. 87 Positionen von Lenkung, Neigung und Pedalen ergaben keine Kollision, übersahen aber ein Platzproblem an den Vorderreifen, beschrieben im Bautagebuch 1 und behoben in Version 7.1. 35° Neigung entsprechen einer Kurve mit 0,58 g. Spritzschutz und Komfort für eine echte Person sind nicht geprüft."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.11.title
+msgid "Drive for version 7"
+msgstr "Antrieb für Version 7"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.11.text
+msgid "Two ways to get pedal power past a leaning joint. A shaft through the joint should pass on 82–89% of it by our estimate, against 58–75% in published figures for a generator and a motor, and it works with a flat battery. The shaft also pulls the rider slightly sideways: about 0.2° of lean at a steady 100 W."
+msgstr "Zwei Wege, die Pedalkraft durch ein Gelenk zu bringen, das sich neigt. Eine durchgehende Welle dürfte nach unserer Schätzung 82–89 % davon übertragen, gegenüber 58–75 % in veröffentlichten Werten für Generator und Motor, und sie funktioniert auch mit leerem Akku. Die Welle zieht die Person auch leicht zur Seite: etwa 0,2° Neigung bei konstant 100 W."
+
+#. Home page: https://orbike.me/
+#: home.reports.items.12.title
+msgid "Version 7"
+msgstr "Version 7"
+
+#. Home page: https://orbike.me/
+#: home.reports.items.12.text
+msgid "The drive built into the model: no unintended collisions of the new parts in 56 positions, and the wheels follow the pedals at every lean we tried. Version 7.1 gives the front tyres room, with 6 mm to the cover and 5 mm to the spring at full steering. Not calculated: the strength of the frame, the joint, the bearings and the gears. The report also says what a version 8 with full spheres would have to pass before we build on it."
+msgstr "Der Antrieb im Modell: keine ungewollten Kollisionen der neuen Teile in 56 Positionen, und die Räder folgen den Pedalen bei jeder getesteten Neigung. Version 7.1 gibt den Vorderreifen Platz, mit 6 mm zur Abdeckung und 5 mm zur Feder bei vollem Einschlag. Nicht berechnet: die Festigkeit von Rahmen, Gelenk, Lagern und Zahnrädern. Der Bericht sagt auch, was eine Version 8 mit vollen Kugeln bestehen müsste, bevor wir darauf aufbauen."
+
+#. Home page: https://orbike.me/
+#: home.join.title
+msgid "Join the discussion"
+msgstr "Diskutier mit"
+
+#. Home page: https://orbike.me/
+#: home.join.text
+msgid "Do you know mechanics or electronics, or ride something unusual? Tell us what you would change."
+msgstr "Kennst du dich mit Mechanik oder Elektronik aus, oder fährst du etwas Ungewöhnliches? Sag uns, was du ändern würdest."
+
+#. Home page: https://orbike.me/
+#: home.join.more
+msgid "See how you can help"
+msgstr "So kannst du helfen"
+
+#. Home page: https://orbike.me/
+#: home.footer.status
+msgid "Orbike is a project at the model stage. It is not a product yet and cannot be bought."
+msgstr "Orbike ist ein Projekt im Modellstadium. Es ist noch kein Produkt und kann nicht gekauft werden."
+
+#. Home page: https://orbike.me/
+#: home.footer.designedBy
+msgid "Designed by"
+msgstr "Entworfen von"
+
+#. Home page: https://orbike.me/
+#: home.footer.ai
+msgid "This project is generated and assisted by AI."
+msgstr "Dieses Projekt wird mit KI erzeugt und unterstützt."
+
+#. Home page: https://orbike.me/
+#: home.footer.links
+msgid "Links"
+msgstr "Links"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Title in the browser tab and in search results
+#: involved.meta.title
+msgid "Get involved in Orbike"
+msgstr "Bei Orbike mitmachen"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Description in search results
+#: involved.meta.description
+msgid "Orbike needs mechanics, electronics engineers, programmers and people with a 3D printer. See the open questions and the plan."
+msgstr "Orbike braucht Leute aus Mechanik, Elektronik und Programmierung und Menschen mit 3D-Drucker. Sieh dir die offenen Fragen und den Plan an."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.title
+msgid "Help build the first Orbike"
+msgstr "Hilf mit, das erste Orbike zu bauen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.text
+msgid "Orbike exists as a 3D model, calculations, schematics and code that passes its tests on a computer. Nothing has been built yet, so changing our minds is still cheap. You do not have to join anything: one good answer helps."
+msgstr "Orbike gibt es als 3D-Modell, Berechnungen, Schaltpläne und Code, der seine Tests am Computer besteht. Gebaut ist noch nichts, deshalb kostet es wenig, die Meinung zu ändern. Du musst nirgends beitreten: Eine gute Antwort hilft schon."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.ask
+msgid "Ask on Discord"
+msgstr "Auf Discord fragen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.tasks
+msgid "See open tasks"
+msgstr "Offene Aufgaben ansehen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.title
+msgid "Pick what you know"
+msgstr "Such dir aus, was du kannst"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.0.text
+msgid "A seat that leans on a shaft and a cam, above four wheels that stay flat."
+msgstr "Ein Sitz, der sich auf einer Welle und einer Kurvenscheibe neigt, über vier Rädern, die flach bleiben."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.0.ask
+msgid "Where would the frame, the shaft or the cam fail first? How would you keep out water and dirt?"
+msgstr "Wo würden Rahmen, Welle oder Kurvenscheibe zuerst versagen? Wie würdest du Wasser und Schmutz fernhalten?"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.0.link.label
+msgid "Discuss mechanics on Discord"
+msgstr "Auf Discord über Mechanik reden"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.1.title
+msgid "Electronics"
+msgstr "Elektronik"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.1.text
+msgid "Three ESP32-S3 boards, a separate guard for ride permission, and 3,924 LEDs."
+msgstr "Drei ESP32-S3-Platinen, ein eigener Wächter für die Fahrerlaubnis und 3.924 LEDs."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.1.ask
+msgid "Can one board draw 1,965 LEDs 250 times a second? Which 12 V LEDs do not flicker on camera?"
+msgstr "Kann eine Platine 1.965 LEDs 250-mal pro Sekunde ansteuern? Welche 12-V-LEDs flackern nicht vor der Kamera?"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.1.link.label
+msgid "Read the ten questions on Discord"
+msgstr "Die zehn Fragen auf Discord lesen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.2.title
+msgid "Software"
+msgstr "Software"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.2.text
+msgid "Firmware for the boards, and a phone app with Bluetooth and NFC."
+msgstr "Firmware für die Platinen und eine Telefon-App mit Bluetooth und NFC."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.2.ask
+msgid "Try the app prototype and tell us what confuses you. Which Bluetooth library would you trust today?"
+msgstr "Probier den App-Prototyp aus und sag uns, was dich verwirrt. Welcher Bluetooth-Bibliothek würdest du heute vertrauen?"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.2.link.label
+msgid "Open the app prototype"
+msgstr "App-Prototyp öffnen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.3.title
+msgid "3D printing"
+msgstr "3D-Druck"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.3.text
+msgid "A 1:10 model of version 7.1 with a leaning seat, working steering, and pedals that turn the rear wheels."
+msgstr "Ein 1:10-Modell von Version 7.1 mit neigbarem Sitz, funktionierender Lenkung und Pedalen, die die Hinterräder drehen."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.3.ask
+msgid "Nobody has printed the model yet. Would you like to be the first and tell us which parts do not fit?"
+msgstr "Noch hat niemand das Modell gedruckt. Möchtest du es zuerst tun und uns sagen, welche Teile nicht passen?"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.roles.items.3.link.label
+msgid "Get the model on GitHub"
+msgstr "Modell auf GitHub holen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.title
+msgid "The plan, one test at a time"
+msgstr "Der Plan, ein Test nach dem anderen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.text
+msgid "There are no dates here, because each stage depends on the result of the one before."
+msgstr "Hier stehen keine Termine, denn jede Etappe hängt vom Ergebnis der vorigen ab."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.next
+msgid "Up next"
+msgstr "Als Nächstes"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.result
+msgid "Done when"
+msgstr "Fertig, wenn"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.0.title
+msgid "Electronics on a table"
+msgstr "Elektronik auf dem Tisch"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.0.text
+msgid "One board, 128 LEDs, a steering sensor and a gyroscope."
+msgstr "Eine Platine, 128 LEDs, ein Lenksensor und ein Gyroskop."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.0.result
+msgid "we know how fast the board draws one picture and how much power it takes, and a phone video shows no flicker."
+msgstr "wir wissen, wie schnell die Platine ein Bild zeichnet und wie viel Strom sie braucht, und ein Telefonvideo kein Flackern zeigt."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.1.title
+msgid "Boards talking to each other"
+msgstr "Platinen, die miteinander reden"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.1.text
+msgid "Two boards on one cable, and the guard with its relay. Still no motor."
+msgstr "Zwei Platinen an einem Kabel und der Wächter mit seinem Relais. Noch ohne Motor."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.1.result
+msgid "the picture follows the steering, and permission to ride changes only when parked."
+msgstr "das Bild der Lenkung folgt und die Fahrerlaubnis sich nur im Stand ändert."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.2.title
+msgid "A phone as the key"
+msgstr "Ein Telefon als Schlüssel"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.2.text
+msgid "The app with real Bluetooth and NFC instead of a simulator."
+msgstr "Die App mit echtem Bluetooth und NFC statt eines Simulators."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.2.result
+msgid "a phone unlocks the guard without the internet."
+msgstr "ein Telefon den Wächter ohne Internet entriegelt."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.3.title
+msgid "Into the vehicle"
+msgstr "Ab ins Fahrzeug"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.3.text
+msgid "Circuit boards, housings and cables, then fitting them into a full-size prototype."
+msgstr "Platinen, Gehäuse und Kabel, dann der Einbau in einen Prototyp in voller Größe."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.plan.stages.3.result
+msgid "someone has ridden it."
+msgstr "jemand damit gefahren ist."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.title
+msgid "Print Orbike 7.1 at 1:10"
+msgstr "Drucke Orbike 7.1 im Maßstab 1:10"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.text
+msgid "The seat leans, the handlebar steers the front wheels, and the pedals turn the rear wheels through a shaft inside the lean joint. It has 102 parts on eight plates, for a printer with a 175 × 175 × 165 mm bed, and takes about 54 hours and 366 g by the slicer's estimate."
+msgstr "Der Sitz neigt sich, der Lenker lenkt die Vorderräder, und die Pedale drehen die Hinterräder über eine Welle im Gelenk. Das Modell hat 102 Teile auf acht Druckplatten, für einen Drucker mit 175 × 175 × 165 mm Bauraum, und braucht laut Slicer etwa 54 Stunden und 366 g."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.warning
+msgid "Nobody has printed it yet. On the computer nothing collides and every file slices, but the fits on real plastic are untested. Start with the three fit test files and tell us what happened."
+msgstr "Gedruckt hat es noch niemand. Am Computer stößt nichts zusammen und jede Datei lässt sich slicen, aber die Passungen in echtem Kunststoff sind ungetestet. Beginne mit den drei Dateien für den Passungstest und erzähl uns, was passiert ist."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.link.label
+msgid "Get the files on GitHub"
+msgstr "Dateien auf GitHub holen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.docs.0.label
+msgid "Assembly guide"
+msgstr "Bauanleitung"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.docs.1.label
+msgid "Parts list"
+msgstr "Teileliste"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.docs.2.label
+msgid "Report R21"
+msgstr "Bericht R21"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Description of a picture for people who cannot see it
+#: involved.model.images.0.alt
+msgid "Render of the printed model: a grey rider in a helmet above two black spheres with white dots"
+msgstr "Rendering des gedruckten Modells: eine graue Person mit Helm über zwei schwarzen Kugeln mit weißen Punkten"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.images.0.text
+msgid "The assembled model, a render"
+msgstr "Das zusammengebaute Modell, ein Rendering"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Description of a picture for people who cannot see it
+#: involved.model.images.1.alt
+msgid "Render of the model cut open along the middle, with gears and shafts in orange running from the cranks to the rear axle"
+msgstr "Rendering des längs aufgeschnittenen Modells, mit Zahnrädern und Wellen in Orange von den Kurbeln bis zur Hinterachse"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.images.1.text
+msgid "The drive in orange, with the near halves of the spheres and body removed"
+msgstr "Der Antrieb in Orange, ohne die vorderen Hälften der Kugeln und des Körpers"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.earlier.title
+msgid "Earlier model: version 6"
+msgstr "Früheres Modell: Version 6"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.earlier.text
+msgid "88 parts on seven plates with a simpler drive: one shaft, no freewheel, and 1.43 wheel turns per pedal turn instead of 4.11. The pedals should need less force. Nobody has printed this one either."
+msgstr "88 Teile auf sieben Druckplatten mit einfacherem Antrieb: eine Welle, kein Freilauf und 1,43 Radumdrehungen pro Pedalumdrehung statt 4,11. Die Pedale sollten weniger Kraft brauchen. Auch dieses hat noch niemand gedruckt."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.model.earlier.link.label
+msgid "Get version 6 on GitHub"
+msgstr "Version 6 auf GitHub holen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.log.title
+msgid "Build log"
+msgstr "Bautagebuch"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.log.text
+msgid "What changed, every two weeks, including what went wrong."
+msgstr "Was sich geändert hat, alle zwei Wochen, auch was schiefging."
+
+#. Get involved: https://orbike.me/get-involved/
+#. Keep the words in { }
+#: involved.log.entry
+msgid "Build log {number}: {title}"
+msgstr "Bautagebuch {number}: {title}"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.log.all
+msgid "All build logs"
+msgstr "Alle Bautagebücher"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.title
+msgid "Translate this site"
+msgstr "Übersetze diese Seite"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.text
+msgid "One file holds every text of the site. Translate it into your language, add it on GitHub, and a test site in your language opens without any further work."
+msgstr "Eine einzige Datei enthält alle Texte der Seite. Übersetze sie in deine Sprache, lege sie auf GitHub ab, und eine Testseite in deiner Sprache öffnet sich ohne weitere Arbeit."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.steps.0.title
+msgid "Take the file"
+msgstr "Hol dir die Datei"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Translate the words in [ ], keep the address in ( )
+#: involved.translate.steps.0.text
+msgid "Download the list of texts and open it in [Poedit](https://poedit.net), a free program, or in any text editor."
+msgstr "Lade die Liste der Texte herunter und öffne sie in [Poedit](https://poedit.net), einem kostenlosen Programm, oder in einem beliebigen Texteditor."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.steps.1.title
+msgid "Translate"
+msgstr "Übersetze"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.steps.1.text
+msgid "Write your text under the English one. You do not have to finish: whatever is missing stays in English."
+msgstr "Schreib deinen Text unter den englischen. Du musst nicht fertig werden: Was fehlt, bleibt auf Englisch."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.steps.2.title
+msgid "Send it"
+msgstr "Schick sie ab"
+
+#. Get involved: https://orbike.me/get-involved/
+#. Translate the words in [ ], keep the address in ( )
+#: involved.translate.steps.2.text
+msgid "Drop the file into the translations folder on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)."
+msgstr "Zieh die Datei in den Ordner mit den Übersetzungen auf GitHub. Ein Kommentar nennt dir dort die Adresse der Testseite und zeigt, was zu korrigieren ist. Ohne GitHub-Konto schickst du die Datei auf [Discord](https://discord.gg/kVjJN4uqZz)."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.download
+msgid "Download the texts"
+msgstr "Texte herunterladen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.guide
+msgid "Read the guide"
+msgstr "Anleitung lesen"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.check
+msgid "Read it in your language"
+msgstr "Lies sie in deiner Sprache"
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.translate.checkText
+msgid "The first versions were written with the help of AI. If you speak one of these languages, tell us what sounds wrong."
+msgstr "Die ersten Fassungen entstanden mit Hilfe von KI. Wenn du eine dieser Sprachen sprichst, sag uns, was falsch klingt."
+
+#. Get involved: https://orbike.me/get-involved/
+#: involved.author.title
+msgid "Who is behind Orbike"
+msgstr "Wer hinter Orbike steht"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Title in the browser tab and in search results
+#: make.meta.title
+msgid "Put yourself on an Orbike: make your own film"
+msgstr "Setz dich auf ein Orbike: Mach deinen eigenen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Description in search results
+#: make.meta.description
+msgid "Add your photo, add our pictures and write your own scene. Three steps in Higgsfield, or send us your photo and scene and we make the film for you."
+msgstr "Füge dein Foto und unsere Bilder hinzu und schreib deine eigene Szene. Drei Schritte in Higgsfield, oder schick uns Foto und Szene, und wir machen den Film für dich."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.title make.invite.title
+msgid "Put yourself on an Orbike"
+msgstr "Setz dich auf ein Orbike"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.text
+msgid "Make a short film with your own photo, our pictures and your own story. It takes three steps in Higgsfield, an AI video tool. Send us the film or its link and, once approved, it appears here with your name."
+msgstr "Mach einen kurzen Film mit deinem Foto, unseren Bildern und deiner Geschichte. Es sind drei Schritte in Higgsfield, einem KI-Videowerkzeug. Schick uns den Film oder den Link, und nach der Freigabe erscheint er hier mit deinem Namen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.start
+msgid "Start with step 1"
+msgstr "Mit Schritt 1 beginnen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.send
+msgid "Send us your film"
+msgstr "Schick uns deinen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Description of a picture for people who cannot see it
+#: make.video.alt
+msgid "Animation of the three steps: add your photo, add our pictures, write your scene. Then publish the film with #Orbike."
+msgstr "Animation der drei Schritte: Foto hinzufügen, unsere Bilder hinzufügen, Szene schreiben. Dann den Film mit #Orbike veröffentlichen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.title
+msgid "No Higgsfield account? We make the film for you"
+msgstr "Kein Higgsfield-Konto? Wir machen den Film für dich"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.text
+msgid "Send us your photo, your scene and a link to your social media profile. You pay nothing. We choose which films we make, and we write to you either way."
+msgstr "Schick uns dein Foto, deine Szene und einen Link zu deinem Profil in einem sozialen Netzwerk. Du zahlst nichts. Wir wählen aus, welche Filme wir machen, und schreiben dir in jedem Fall."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.button
+msgid "Send your photo and scene"
+msgstr "Foto und Szene schicken"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.points.0
+msgid "One to three photos of you"
+msgstr "Ein bis drei Fotos von dir"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.points.1
+msgid "A scene in your own words"
+msgstr "Eine Szene in deinen eigenen Worten"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.offer.points.2
+msgid "Your real profile, so we know that it is you"
+msgstr "Dein echtes Profil, damit wir wissen, dass du es bist"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.title
+msgid "We make your film"
+msgstr "Wir machen deinen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.text
+msgid "Tell us where you ride and what happens. We make the film in Higgsfield and send it to you before anyone else sees it."
+msgstr "Sag uns, wo du fährst und was passiert. Wir machen den Film in Higgsfield und schicken ihn dir, bevor ihn sonst jemand sieht."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.real
+msgid "Real people only"
+msgstr "Nur echte Menschen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.proof
+msgid "We do not make films with invented characters or with photos of someone else. After sending you get a short code. Put it into the description of your profile, and leave it there until we write to you. That shows us that the profile is yours."
+msgstr "Wir machen keine Filme mit erfundenen Figuren oder mit Fotos von anderen. Nach dem Absenden bekommst du einen kurzen Code. Setz ihn in die Beschreibung deines Profils und lass ihn dort, bis wir dir schreiben. So sehen wir, dass das Profil dir gehört."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.photos
+msgid "Your photos"
+msgstr "Deine Fotos"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.photosHint
+msgid "One to three: only you, sharp, well lit, face to the camera, no sunglasses. The first one matters most. JPEG or PNG."
+msgstr "Ein bis drei: nur du, scharf, gut beleuchtet, Gesicht zur Kamera, ohne Sonnenbrille. Das erste ist am wichtigsten. JPEG oder PNG."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.scene make.steps.scene.label
+msgid "Your scene"
+msgstr "Deine Szene"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.sceneHint
+msgid "Where are you, what happens, what does the camera do? 40 to 2,000 characters."
+msgstr "Wo bist du, was passiert, was macht die Kamera? 40 bis 2.000 Zeichen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.profile
+msgid "Link to your profile"
+msgstr "Link zu deinem Profil"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.profileHint
+msgid "Public profile on Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn or Bluesky, with photos that show you."
+msgstr "Öffentliches Profil auf Instagram, Facebook, TikTok, YouTube, X, Threads, LinkedIn oder Bluesky, mit Fotos, auf denen du zu sehen bist."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.agree
+msgid "I am 18 or older, the photos show only me and the profile is mine. You may make the film with them and, once I have approved it, show it here, on Discord, YouTube and Higgsfield with the name I gave."
+msgstr "Ich bin mindestens 18, auf den Fotos bin nur ich zu sehen und das Profil gehört mir. Ihr dürft damit den Film machen und ihn, sobald ich ihn freigegeben habe, hier, auf Discord, YouTube und Higgsfield mit dem angegebenen Namen zeigen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.send
+msgid "Send the request"
+msgstr "Anfrage senden"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.thanks
+msgid "We have your request"
+msgstr "Wir haben deine Anfrage"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.request.next
+msgid "One more step: put this code into the description of your profile and leave it there until we write to you. Without it we cannot start."
+msgstr "Noch ein Schritt: Setz diesen Code in die Beschreibung deines Profils und lass ihn dort, bis wir dir schreiben. Ohne ihn können wir nicht anfangen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.title
+msgid "Send the film here"
+msgstr "Schick den Film hier"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.fileHint
+msgid "MP4, MOV or WebM, up to 200 MB."
+msgstr "MP4, MOV oder WebM, bis 200 MB."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.name
+msgid "Title of the film"
+msgstr "Titel des Films"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.agree
+msgid "I am 18 or older and I made this film. Everyone who can be recognised in it is an adult and agreed. You may show it here, on Discord, and on your YouTube and Higgsfield pages with the name I gave."
+msgstr "Ich bin mindestens 18 und habe diesen Film gemacht. Alle erkennbaren Personen sind erwachsen und einverstanden. Ihr dürft ihn hier, auf Discord und auf euren Seiten bei YouTube und Higgsfield mit dem angegebenen Namen zeigen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.send
+msgid "Send the film"
+msgstr "Film senden"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.thanks
+msgid "We have your film"
+msgstr "Wir haben deinen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.next
+msgid "We watch it and write to you before we show it."
+msgstr "Wir sehen ihn uns an und schreiben dir, bevor wir ihn zeigen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.name
+msgid "Name to show with the film"
+msgstr "Name, der beim Film steht"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.nameHint
+msgid "Your name or a nickname."
+msgstr "Dein Name oder ein Spitzname."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.email
+msgid "Your email"
+msgstr "Deine E-Mail-Adresse"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.emailHint
+msgid "Only for our answer. We do not publish it."
+msgstr "Nur für unsere Antwort. Wir veröffentlichen sie nicht."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.captcha
+msgid "The security check did not load. Turn off your ad blocker for this page and try again."
+msgstr "Die Sicherheitsprüfung wurde nicht geladen. Schalte den Werbeblocker für diese Seite aus und versuch es noch einmal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.preparing
+msgid "Preparing the files"
+msgstr "Dateien werden vorbereitet"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.sending
+msgid "Sending"
+msgstr "Wird gesendet"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.copy
+msgid "Copy the code"
+msgstr "Code kopieren"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.copied make.steps.scene.copied
+msgid "Copied"
+msgstr "Kopiert"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.withdraw
+msgid "Changed your mind? This private link deletes everything you sent. Keep it, we cannot show it again."
+msgstr "Hast du es dir anders überlegt? Dieser private Link löscht alles, was du geschickt hast. Bewahre ihn auf, wir können ihn nicht noch einmal zeigen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.number
+msgid "Number of your submission"
+msgstr "Nummer deiner Einsendung"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.name
+msgid "Please write a name of up to 80 characters."
+msgstr "Bitte gib einen Namen mit höchstens 80 Zeichen an."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.email
+msgid "Please check the email address."
+msgstr "Bitte prüfe die E-Mail-Adresse."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.profile
+msgid "Please give the full link to your profile on one of the networks listed, not only its start page."
+msgstr "Bitte gib den vollständigen Link zu deinem Profil in einem der genannten Netzwerke an, nicht nur die Startseite."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.title
+msgid "Please give the film a title of up to 80 characters."
+msgstr "Bitte gib dem Film einen Titel mit höchstens 80 Zeichen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.scene
+msgid "Please describe the scene in 40 to 2,000 characters."
+msgstr "Bitte beschreib die Szene mit 40 bis 2.000 Zeichen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.agreed
+msgid "Please confirm the last point."
+msgstr "Bitte bestätige den letzten Punkt."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.files
+msgid "Please check the file: photos as JPEG or PNG, films as MP4, MOV or WebM up to 200 MB."
+msgstr "Bitte prüfe die Datei: Fotos als JPEG oder PNG, Filme als MP4, MOV oder WebM bis 200 MB."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.small
+msgid "This photo is too small. The shorter side needs at least 600 pixels."
+msgstr "Dieses Foto ist zu klein. Die kürzere Seite braucht mindestens 600 Pixel."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.photo
+msgid "Your browser cannot open this photo. Save it as JPEG or PNG and choose it again."
+msgstr "Dein Browser kann dieses Foto nicht öffnen. Speichere es als JPEG oder PNG und wähle es noch einmal aus."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.captcha
+msgid "The security check did not pass. Please try again."
+msgstr "Die Sicherheitsprüfung ist fehlgeschlagen. Bitte versuch es noch einmal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.often
+msgid "You can send three submissions a day. Please come back tomorrow."
+msgstr "Du kannst drei Einsendungen pro Tag schicken. Bitte komm morgen wieder."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.full
+msgid "We have received a lot today and cannot take more. Please come back tomorrow."
+msgstr "Wir haben heute viel bekommen und können nichts mehr annehmen. Bitte komm morgen wieder."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.closed
+msgid "The form is closed at the moment. Please send us your film or question on Discord."
+msgstr "Das Formular ist im Moment geschlossen. Bitte schick uns Film oder Frage auf Discord."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.form.wrong.upload
+msgid "The connection broke off. Please send it again."
+msgstr "Die Verbindung ist abgebrochen. Bitte sende es noch einmal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.title
+msgid "Delete what you sent"
+msgstr "Deine Einsendung löschen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.text
+msgid "This deletes your files and your details from our storage at once. It cannot be undone."
+msgstr "Damit werden deine Dateien und Angaben sofort aus unserem Speicher gelöscht. Das lässt sich nicht rückgängig machen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.button
+msgid "Delete everything"
+msgstr "Alles löschen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.busy
+msgid "Deleting"
+msgstr "Wird gelöscht"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.done
+msgid "Deleted. We no longer have your files or your details."
+msgstr "Gelöscht. Wir haben deine Dateien und Angaben nicht mehr."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.remove.gone
+msgid "There is nothing under this link. It may be deleted already."
+msgstr "Unter diesem Link gibt es nichts. Vielleicht ist es schon gelöscht."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.title
+msgid "What happens with your photos and details"
+msgstr "Was mit deinen Fotos und Angaben passiert"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.0.0
+msgid "Why we need them"
+msgstr "Warum wir sie brauchen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.0.1
+msgid "To check who you are, make or review the film and write to you. Nothing else, and no advertising."
+msgstr "Um zu prüfen, wer du bist, den Film zu machen oder anzusehen und dir zu schreiben. Für nichts anderes, und ohne Werbung."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.1.0
+msgid "Who sees them"
+msgstr "Wer sie sieht"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Translate the words in [ ], keep the address in ( )
+#: make.privacy.items.1.1
+msgid "Only the people who run Orbike. The files are in private storage at Cloudflare in the European Union. To make a film we upload your photos and your scene to Higgsfield, where its own [privacy policy](https://higgsfield.ai/privacy-policy) applies."
+msgstr "Nur die Menschen, die Orbike betreiben. Die Dateien liegen in einem privaten Speicher bei Cloudflare in der Europäischen Union. Für einen Film laden wir deine Fotos und deine Szene zu Higgsfield hoch, wo eine eigene [Datenschutzerklärung](https://higgsfield.ai/privacy-policy) gilt."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.2.0
+msgid "How long we keep them"
+msgstr "Wie lange wir sie behalten"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.2.1
+msgid "90 days, then our storage deletes them automatically. A film that is already published stays until you ask us to take it down."
+msgstr "90 Tage, dann löscht unser Speicher sie automatisch. Ein bereits veröffentlichter Film bleibt, bis du uns bittest, ihn zu entfernen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.3.0
+msgid "How to delete them sooner"
+msgstr "Wie du sie früher löschst"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Translate the words in [ ], keep the address in ( )
+#: make.privacy.items.3.1
+msgid "After sending you get a private link that deletes everything at once. If you lost it, or want a copy or a correction, write to us on [Discord](https://discord.gg/kVjJN4uqZz)."
+msgstr "Nach dem Absenden bekommst du einen privaten Link, der alles auf einmal löscht. Wenn du ihn verloren hast oder eine Kopie oder Korrektur möchtest, schreib uns auf [Discord](https://discord.gg/kVjJN4uqZz)."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.4.0
+msgid "Who is responsible"
+msgstr "Wer verantwortlich ist"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Translate the words in [ ], keep the address in ( )
+#: make.privacy.items.4.1
+msgid "Orbike, run by [Visaroy](https://visaroy.com). You send your details because you agree to this, and you can take that back at any time. You can also complain to the data protection authority of your country."
+msgstr "Orbike, betrieben von [Visaroy](https://visaroy.com). Du schickst deine Angaben, weil du einwilligst, und kannst das jederzeit widerrufen. Du kannst dich auch bei der Datenschutzbehörde deines Landes beschweren."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.5.0
+msgid "Security check"
+msgstr "Sicherheitsprüfung"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.privacy.items.5.1
+msgid "The form uses Cloudflare Turnstile against spam. It loads when you start to fill in the form."
+msgstr "Das Formular nutzt Cloudflare Turnstile gegen Spam. Es lädt, sobald du das Formular ausfüllst."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.photo.title
+msgid "Add your photo"
+msgstr "Füge dein Foto hinzu"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Translate the words in [ ], keep the address in ( )
+#: make.steps.photo.text
+msgid "Open [Higgsfield](https://higgsfield.ai), choose Video and the model Seedance 2.0 Fast. Upload one sharp, well-lit photo of yourself, with your face to the camera and no sunglasses. It has to be the first picture."
+msgstr "Öffne [Higgsfield](https://higgsfield.ai), wähle Video und das Modell Seedance 2.0 Fast. Lade ein scharfes, gut beleuchtetes Foto von dir hoch, Gesicht zur Kamera und ohne Sonnenbrille. Es muss das erste Bild sein."
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Description of a picture for people who cannot see it
+#: make.steps.photo.alt
+msgid "Example photo: a woman in an orange jacket in front of a plain wall"
+msgstr "Beispielfoto: eine Frau in orangefarbener Jacke vor einer schlichten Wand"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.photo.note
+msgid "Our example. This person does not exist; the picture was made with AI."
+msgstr "Unser Beispiel. Diese Person gibt es nicht, das Bild wurde mit KI gemacht."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.pictures.title
+msgid "Add our pictures"
+msgstr "Füge unsere Bilder hinzu"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.pictures.text
+msgid "Download the pack, unpack it and add all five pictures after your photo, in the order of their numbers. The text in step 3 counts on that order."
+msgstr "Lade das Paket herunter, entpacke es und füge alle fünf Bilder nach deinem Foto hinzu, in der Reihenfolge ihrer Nummern. Der Text in Schritt 3 verlässt sich auf diese Reihenfolge."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.pictures.button
+msgid "Download the pictures (zip, 1.4 MB)"
+msgstr "Bilder herunterladen (zip, 1,4 MB)"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.title
+msgid "Write your own scene"
+msgstr "Schreib deine eigene Szene"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.text
+msgid "Say where you are, what happens and what the camera does. We add the description of the Orbike around it. Copy the whole text into Higgsfield, set 7 seconds and 720p, and generate."
+msgstr "Sag, wo du bist, was passiert und was die Kamera macht. Wir ergänzen drumherum die Beschreibung des Orbike. Kopiere den ganzen Text zu Higgsfield, stell 7 Sekunden und 720p ein und starte die Erzeugung."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.hint
+msgid "Start from an example:"
+msgstr "Beginne mit einem Beispiel:"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.copy
+msgid "Copy the whole prompt"
+msgstr "Ganzen Prompt kopieren"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.failed
+msgid "Copying did not work. Select the text below and copy it."
+msgstr "Das Kopieren hat nicht geklappt. Markiere den Text unten und kopiere ihn."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.steps.scene.full
+msgid "Show the whole prompt"
+msgstr "Ganzen Prompt zeigen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.test.title
+msgid "Our own test"
+msgstr "Unser eigener Test"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.test.text
+msgid "The example photo, the five pictures and the text for the coast at sunrise. This is the first try, unedited. It is not perfect: the front ball has a white lamp that should not be there."
+msgstr "Das Beispielfoto, die fünf Bilder und der Text zur Küste bei Sonnenaufgang. Das ist der erste Versuch, unbearbeitet. Er ist nicht perfekt: Die vordere Kugel hat eine weiße Lampe, die dort nicht hingehört."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.test.film.title scenes.0
+msgid "Coast at sunrise"
+msgstr "Küste bei Sonnenaufgang"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.test.film.text
+msgid "7 seconds, Seedance 2.0 Fast, 17.5 credits"
+msgstr "7 Sekunden, Seedance 2.0 Fast, 17,5 Credits"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.pack.0.name
+msgid "Front"
+msgstr "Vorn"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.pack.1.name
+msgid "Rear, leaning"
+msgstr "Hinten, geneigt"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.pack.2.name
+msgid "From above"
+msgstr "Von oben"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.pack.3.name
+msgid "Cockpit"
+msgstr "Cockpit"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.pack.4.name
+msgid "Riding position"
+msgstr "Sitzposition"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.title
+msgid "What it costs"
+msgstr "Was es kostet"
+
+#. Make a film: https://orbike.me/make-a-film/
+#. Translate the words in [ ], keep the address in ( )
+#: make.cost.text
+msgid "Higgsfield is a separate, paid service. We are not connected with it, and our links to it are not referral links. These are its prices on 23 December 2026; check the [current ones](https://higgsfield.ai/pricing)."
+msgstr "Higgsfield ist ein eigener, kostenpflichtiger Dienst. Wir haben keine Verbindung zu ihm, und unsere Links dorthin sind keine Empfehlungslinks. Das sind die Preise vom 23. Dezember 2026; sieh dir die [aktuellen](https://higgsfield.ai/pricing) an."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.0.0
+msgid "Free plan"
+msgstr "Kostenloser Tarif"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.0.1
+msgid "No monthly credits. Seedance 2.0 needs credits, so the free plan alone is not enough for this film."
+msgstr "Keine monatlichen Credits. Seedance 2.0 braucht Credits, der kostenlose Tarif allein reicht für diesen Film also nicht."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.1.0
+msgid "Starter, $19 a month"
+msgstr "Starter, 19 $ im Monat"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.1.1
+msgid "270 credits and Seedance 2.0 Fast, which is what this recipe uses."
+msgstr "270 Credits und Seedance 2.0 Fast, das dieses Rezept verwendet."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.2.0
+msgid "One film, 7 seconds"
+msgstr "Ein Film, 7 Sekunden"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.cost.rows.2.1
+msgid "17.5 credits at 720p, or 7 credits at 480p. Try 480p first: AI films rarely work the first time."
+msgstr "17,5 Credits bei 720p oder 7 Credits bei 480p. Versuch zuerst 480p: KI-Filme gelingen selten beim ersten Mal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.title
+msgid "New to this? Start here"
+msgstr "Neu für dich? Fang hier an"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.0.kind
+msgid "Course"
+msgstr "Kurs"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.0.text
+msgid "Higgsfield's own beginner course. Free to watch; the exercises use credits."
+msgstr "Der Einsteigerkurs von Higgsfield. Ansehen ist kostenlos, die Übungen verbrauchen Credits."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.1.kind make.tutorials.items.2.kind
+msgid "Guide"
+msgstr "Anleitung"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.1.text
+msgid "By Higgsfield. The order of a good prompt, and how to spend fewer credits on tries."
+msgstr "Von Higgsfield. Der Aufbau eines guten Prompts und wie man bei Versuchen weniger Credits ausgibt."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.2.text
+msgid "By Higgsfield. A library of example prompts."
+msgstr "Von Higgsfield. Eine Sammlung von Beispiel-Prompts."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.3.kind
+msgid "Video"
+msgstr "Video"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.3.text
+msgid "18 minutes on YouTube, by Toolysto. An independent channel; its description has a referral link."
+msgstr "18 Minuten auf YouTube, von Toolysto. Ein unabhängiger Kanal; seine Beschreibung enthält einen Empfehlungslink."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.4.kind make.tutorials.items.5.kind
+msgid "Videos"
+msgstr "Videos"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.4.text
+msgid "The official channel."
+msgstr "Der offizielle Kanal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.5.text
+msgid "Our own films. \"Into the City\" was made the same way: a photo, these pictures and a written scene."
+msgstr "Unsere eigenen Filme. „Into the City“ entstand genauso: ein Foto, diese Bilder und eine geschriebene Szene."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.6.kind
+msgid "Films and pictures"
+msgstr "Filme und Bilder"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.tutorials.items.6.text
+msgid "Our public project: our films, the pictures from the pack and the example from this page."
+msgstr "Unser öffentliches Projekt: unsere Filme, die Bilder aus dem Paket und das Beispiel von dieser Seite."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.title
+msgid "When something looks wrong"
+msgstr "Wenn etwas falsch aussieht"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.0.0
+msgid "The vehicle turns around or swaps ends"
+msgstr "Das Fahrzeug dreht sich um oder vertauscht vorn und hinten"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.0.1
+msgid "Say in every shot on which side of the frame the headlight is, and which way you ride."
+msgstr "Sag in jeder Einstellung, auf welcher Bildseite der Scheinwerfer ist und in welche Richtung du fährst."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.1.0
+msgid "The face is not yours"
+msgstr "Das Gesicht ist nicht deins"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.1.1
+msgid "Use a sharper photo without a hat or sunglasses, and keep the camera close in one shot."
+msgstr "Nimm ein schärferes Foto ohne Hut oder Sonnenbrille und lass die Kamera in einer Einstellung nah heran."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.2.0
+msgid "The balls lean or grow fenders"
+msgstr "Die Kugeln neigen sich oder bekommen Schutzbleche"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.2.1
+msgid "Check that all five pictures are there and in order. Then generate again; the same text gives a different result each time."
+msgstr "Prüfe, ob alle fünf Bilder da sind und in der richtigen Reihenfolge. Dann erzeuge noch einmal; derselbe Text ergibt jedes Mal etwas anderes."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.3.0
+msgid "Lettering is garbled"
+msgstr "Schrift ist verstümmelt"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.fixes.items.3.1
+msgid "AI cannot spell small text yet. Leave signs and logos out of the scene."
+msgstr "KI kann kleine Schrift noch nicht richtig schreiben. Lass Schilder und Logos aus der Szene weg."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.title
+msgid "Show us your film"
+msgstr "Zeig uns deinen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.text
+msgid "Publish it on your own YouTube or any public page with #Orbike, and say that it was made with AI. Then send us the link, or send the file with the form."
+msgstr "Veröffentliche ihn auf deinem YouTube-Kanal oder einer öffentlichen Seite mit #Orbike und sag dazu, dass er mit KI gemacht wurde. Dann schick uns den Link oder die Datei mit dem Formular."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.form.title
+msgid "GitHub form"
+msgstr "GitHub-Formular"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.form.text
+msgid "Four short questions, needs a free GitHub account"
+msgstr "Vier kurze Fragen, braucht ein kostenloses GitHub-Konto"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.discord.text
+msgid "Join our server, paste the link in #your-films and say which name to show"
+msgstr "Komm auf unseren Server, füge den Link in #your-films ein und sag, welchen Namen wir zeigen sollen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.channel.text
+msgid "Straight to the channel, if you are on our server already"
+msgstr "Direkt zum Kanal, wenn du schon auf unserem Server bist"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.share.after
+msgid "We watch every film before we show it. Approved ones go to this page, to Discord and to our YouTube channel."
+msgstr "Wir sehen uns jeden Film an, bevor wir ihn zeigen. Freigegebene kommen auf diese Seite, zu Discord und auf unseren YouTube-Kanal."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.title
+msgid "A few rules"
+msgstr "Ein paar Regeln"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.0
+msgid "You are 18 or older. Nobody under 18 can be recognised in the film or in the photos you used."
+msgstr "Du bist mindestens 18. Niemand unter 18 ist im Film oder auf den verwendeten Fotos zu erkennen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.1
+msgid "The photo shows you, or everyone who can be recognised agreed to the film being made and published. No celebrities."
+msgstr "Das Foto zeigt dich, oder alle erkennbaren Personen haben zugestimmt, dass der Film gemacht und veröffentlicht wird. Keine Prominenten."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.2
+msgid "The film says that it was made with AI. On YouTube, answer Yes when it asks about AI or altered content."
+msgstr "Der Film sagt, dass er mit KI gemacht wurde. Antworte auf YouTube mit Ja, wenn nach KI oder veränderten Inhalten gefragt wird."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.3
+msgid "By sending a link or a film you let us show it with the name you give, here, on Discord and on YouTube."
+msgstr "Mit dem Senden eines Links oder Films erlaubst du uns, ihn mit dem angegebenen Namen hier, auf Discord und auf YouTube zu zeigen."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.4
+msgid "When we make the film for you, the photos show only you, a real person with a real profile. No invented characters."
+msgstr "Wenn wir den Film für dich machen, zeigen die Fotos nur dich, einen echten Menschen mit echtem Profil. Keine erfundenen Figuren."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.5
+msgid "The film stays yours. Write to us on Discord and we take it down."
+msgstr "Der Film bleibt deiner. Schreib uns auf Discord, und wir nehmen ihn herunter."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.6
+msgid "Nothing hateful, sexual, violent or dangerous. Orbike has not been built yet, so do not present it as a product for sale."
+msgstr "Nichts Hasserfülltes, Sexuelles, Gewalttätiges oder Gefährliches. Orbike ist noch nicht gebaut, stell es also nicht als Produkt zum Verkauf dar."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.7
+msgid "You may use our pictures in your own Orbike films. Mention orbike.me in the description."
+msgstr "Du darfst unsere Bilder in deinen eigenen Orbike-Filmen verwenden. Nenne orbike.me in der Beschreibung."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.rules.items.8
+msgid "There are no prizes and no payment. This is not a contest."
+msgstr "Es gibt keine Preise und keine Bezahlung. Das ist kein Wettbewerb."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.films.title
+msgid "Your films"
+msgstr "Eure Filme"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.films.empty
+msgid "No films yet. The first one can be yours."
+msgstr "Noch keine Filme. Der erste kann deiner sein."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.films.by
+msgid "by"
+msgstr "von"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.invite.text
+msgid "Your photo, our pictures, your story: make your own film in three steps. No Higgsfield account? We make it for you."
+msgstr "Dein Foto, unsere Bilder, deine Geschichte: Mach deinen eigenen Film in drei Schritten. Kein Higgsfield-Konto? Wir machen ihn für dich."
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.invite.button
+msgid "Make your film"
+msgstr "Mach deinen Film"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: scenes.1
+msgid "City in the rain"
+msgstr "Stadt im Regen"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: scenes.2
+msgid "Forest path"
+msgstr "Waldweg"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.title
+msgid "six models, no vehicle yet"
+msgstr "sechs Modelle, noch kein Fahrzeug"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.summary
+msgid "What six versions of the 3D model taught us, a fault our collision check missed, and the first real hardware we want to test."
+msgstr "Was uns sechs Versionen des 3D-Modells gelehrt haben, ein Fehler, den unser Kollisionstest übersah, und die erste echte Hardware, die wir testen wollen."
+
+#. Build log: https://orbike.me/log/1/
+#. Description of a picture for people who cannot see it
+#: log.0.image.alt
+msgid "Orbike version 6 from the side, with the rider"
+msgstr "Orbike Version 6 von der Seite, mit Person"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.image.caption
+msgid "Version 6 from the side. This is a render of the 3D model, not a photo."
+msgstr "Version 6 von der Seite. Das ist ein Rendering des 3D-Modells, kein Foto."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.0.p
+msgid "Orbike is a one-person pedal vehicle with electric assist. You lean into a corner like on a bike, while four small wheels stay flat on the road under two covers shaped like spheres. LEDs on the covers show the rolling, the steering and the lean."
+msgstr "Orbike ist ein Pedalfahrzeug für eine Person mit elektrischer Unterstützung. In der Kurve lehnst du dich wie auf dem Rad, während vier kleine Räder unter zwei kugelförmigen Abdeckungen flach auf der Straße bleiben. LEDs auf den Abdeckungen zeigen Rollen, Lenken und Neigung."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.1.p
+msgid "So far it exists only on a computer. There is no physical prototype, and nothing below has been measured on real hardware. This log will say what changed every two weeks, including what went wrong."
+msgstr "Bisher existiert es nur am Computer. Es gibt keinen echten Prototyp, und nichts von dem, was folgt, wurde an echter Hardware gemessen. Dieses Tagebuch sagt alle zwei Wochen, was sich geändert hat, auch was schiefging."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.2.h
+msgid "What we did"
+msgstr "Was wir gemacht haben"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.0.0
+msgid "Six versions of the 3D model."
+msgstr "Sechs Versionen des 3D-Modells."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.0.1
+msgid "The first was finished on 23 November, version 6 on 22 December. The vehicle went from 1.00 m wide to 0.70 m."
+msgstr "Die erste war am 23. November fertig, Version 6 am 22. Dezember. Die Breite sank von 1,00 m auf 0,70 m."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.1.0
+msgid "A simpler way to lean."
+msgstr "Eine einfachere Art, sich zu neigen."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.1.1
+msgid "The first models carried the seat on curved rails. Since version 4 it turns on a shaft 14 cm above the road, and a cam lifts it as it leans. The rider moves as if the pivot lay on the road itself, where a bike touches the tarmac."
+msgstr "Die ersten Modelle trugen den Sitz auf gebogenen Schienen. Seit Version 4 dreht er sich auf einer Welle 14 cm über der Straße, und eine Kurvenscheibe hebt ihn beim Neigen an. Die Person bewegt sich, als läge der Drehpunkt auf der Straße selbst, dort, wo ein Fahrrad den Asphalt berührt."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.2.0
+msgid "Electronics on paper."
+msgstr "Elektronik auf dem Papier."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.2.1
+msgid "The schematics, the messages between the boards and the core algorithms are ready in a first version. The logic that allows or refuses motor assist went through 5 million random steps on a computer without one forbidden change."
+msgstr "Schaltpläne, Nachrichten zwischen den Platinen und die wichtigsten Algorithmen liegen in einer ersten Fassung vor. Die Logik, die die Motorunterstützung erlaubt oder verweigert, lief am Computer durch 5 Millionen Zufallsschritte ohne eine einzige verbotene Änderung."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.3.0
+msgid "A 1:10 model for 3D printing."
+msgstr "Ein 1:10-Modell für den 3D-Druck."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.3.list.3.1
+msgid "It has 88 parts on 7 plates and takes about 54 hours to print, by the slicer's estimate. The seat leans, the front wheels steer and the pedals turn the rear wheels. Nobody has printed it yet."
+msgstr "Es hat 88 Teile auf 7 Druckplatten und braucht laut Slicer etwa 54 Stunden. Der Sitz neigt sich, die Vorderräder lenken und die Pedale drehen die Hinterräder. Gedruckt hat es noch niemand."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.4.h
+msgid "What did not work"
+msgstr "Was nicht geklappt hat"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.5.p
+msgid "In version 6 the front tyres do not have enough room. When the wheels are turned and a front wheel drops, for example into a pothole, the tyre touches the lower edge of the cover. Beyond 15° of steering it also cuts into the suspension spring, by up to 7 mm."
+msgstr "In Version 6 haben die Vorderreifen nicht genug Platz. Wenn die Räder eingeschlagen sind und ein Vorderrad absinkt, zum Beispiel in ein Schlagloch, berührt der Reifen die Unterkante der Abdeckung. Ab 15° Einschlag schneidet er außerdem in die Feder, um bis zu 7 mm."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.6.p
+msgid "Our earlier check of 87 positions reported no collisions. It covered steering, lean and pedals, but it never moved the front suspension, and it missed the spring as well. Version 6 stays in the archive with this fault. The fix goes into the next version."
+msgstr "Unser früherer Test mit 87 Positionen meldete keine Kollisionen. Er umfasste Lenkung, Neigung und Pedale, bewegte aber nie die vordere Federung, und auch die Feder übersah er. Version 6 bleibt mit diesem Fehler im Archiv. Die Korrektur kommt in die nächste Version."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.7.h
+msgid "What comes next"
+msgstr "Was als Nächstes kommt"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.8.p
+msgid "The first real hardware: one controller board, 128 LEDs, an angle sensor and a gyroscope on a table. We want to know how long one frame takes to calculate, how much current the LEDs draw and whether they flicker on a phone camera. We will show the result either way."
+msgstr "Die erste echte Hardware: eine Steuerplatine, 128 LEDs, ein Winkelsensor und ein Gyroskop auf einem Tisch. Wir wollen wissen, wie lange die Berechnung eines Bildes dauert, wie viel Strom die LEDs ziehen und ob sie vor einer Telefonkamera flackern. Das Ergebnis zeigen wir auf jeden Fall."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.9.h
+msgid "One question for you"
+msgstr "Eine Frage an dich"
+
+#. Build log: https://orbike.me/log/1/
+#. Translate the words in [ ], keep the address in ( )
+#: log.0.body.10.p
+msgid "Each sphere has up to 1,965 LEDs, and one ESP32-S3 has to work out their colours 250 times a second. That leaves about 490 processor cycles per LED. Is that realistic with ordinary floating-point maths, or would you go straight to fixed point? Tell us in #electronics-controllers on [Discord](https://discord.gg/kVjJN4uqZz)."
+msgstr "Jede Kugel hat bis zu 1.965 LEDs, und ein einziger ESP32-S3 muss ihre Farben 250-mal pro Sekunde berechnen. Das lässt etwa 490 Prozessorzyklen pro LED. Ist das mit normaler Gleitkommarechnung realistisch, oder würdest du gleich Festkomma nehmen? Sag es uns in #electronics-controllers auf [Discord](https://discord.gg/kVjJN4uqZz)."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.11.h
+msgid "Thank you"
+msgstr "Danke"
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.body.12.p
+msgid "From the next post on, this is where we name the people who helped, by the name or nickname they choose. If you want to be here, start with a question or a correction."
+msgstr "Ab dem nächsten Beitrag nennen wir hier die Menschen, die geholfen haben, mit dem Namen oder Spitznamen ihrer Wahl. Wenn du hier stehen möchtest, beginne mit einer Frage oder einer Korrektur."
+
+#. Build log: https://orbike.me/log/1/
+#: log.0.sign
+msgid "Designed by Visaroy. The project and this log are made with the help of AI."
+msgstr "Entworfen von Visaroy. Das Projekt und dieses Tagebuch entstehen mit Hilfe von KI."
+
+#. Links at the end of the home page: https://orbike.me/#join
+#: channels.Discord
+msgid "Questions, ideas and work in progress"
+msgstr "Fragen, Ideen und laufende Arbeit"
+
+#. Links at the end of the home page: https://orbike.me/#join
+#: channels.Google Chat
+msgid "Project room, needs a Google account"
+msgstr "Projektraum, braucht ein Google-Konto"
+
+#. Links at the end of the home page: https://orbike.me/#join
+#: channels.YouTube
+msgid "Films, animations and short clips"
+msgstr "Filme, Animationen und kurze Clips"
+
+#. Links at the end of the home page: https://orbike.me/#join
+#: channels.GitHub
+msgid "Source code and documentation"
+msgstr "Quellcode und Dokumentation"

@@ -5,6 +5,7 @@
 import { useEffect, useRef, useState } from "react";
 import { COM_HEIGHT, MAX_LEAN, MAX_STEER, SHAFT_HEIGHT, WHEELBASE, balancedSteer, camLift, comAngle, geodesic, orientation, rollRate, sideForce, turnRadius, wheelColour } from "@/lib/physics";
 import type { Dict } from "@/content/types";
+import { measure, number } from "@/i18n/translate";
 
 const DEG = Math.PI / 180;
 const MM = 1000;
@@ -156,7 +157,7 @@ export default function LeanLab({ t, locale }: { t: Dict["lab"]; locale: string 
     };
   }, []);
 
-  const num = (n: number, digits = 0) => n.toLocaleString(locale, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+  const num = (n: number, digits = 0) => number(locale, n, digits);
   const radius = Math.max(4.1, parked ? WHEELBASE / Math.abs(Math.tan(delta)) : turnRadius(v, phi));
   const steerShown = Math.round(-delta / DEG);
   return (
@@ -175,22 +176,22 @@ export default function LeanLab({ t, locale }: { t: Dict["lab"]; locale: string 
       <div className="desk">
         <div className="sliders">
           <label htmlFor="lab-speed">
-            <span>{t.speed}</span><output>{speed} km/h</output>
+            <span>{t.speed}</span><output>{measure(locale, speed, "km/h")}</output>
             <input id="lab-speed" type="range" min={0} max={25} value={speed} onChange={(e) => setSpeed(+e.target.value)} />
           </label>
           <label htmlFor="lab-lean" className={parked ? "off" : ""}>
-            <span>{t.lean}{parked && <small> {t.locked}</small>}</span><output>{Math.round(phi / DEG)}°</output>
+            <span>{t.lean}{parked && <small> {t.locked}</small>}</span><output><bdi>{num(Math.round(phi / DEG))}°</bdi></output>
             <input id="lab-lean" type="range" min={-35} max={35} value={parked ? 0 : lean} disabled={parked} onChange={(e) => setLean(+e.target.value)} />
           </label>
           <label htmlFor="lab-steer" className={parked ? "" : "off"}>
-            <span>{t.steer}{!parked && <small> {t.auto}</small>}</span><output>{num(steerShown)}°</output>
+            <span>{t.steer}{!parked && <small> {t.auto}</small>}</span><output><bdi>{num(steerShown)}°</bdi></output>
             <input id="lab-steer" type="range" min={-22} max={22} value={steerShown} disabled={!parked} onChange={(e) => setBar(+e.target.value)} />
           </label>
         </div>
         <dl>
-          <div><dt>{t.lift}</dt><dd>{num(camLift(phi) * MM, 1)} mm</dd></div>
-          <div><dt>{t.radius}</dt><dd>{delta === 0 ? t.straight : tooTight ? "< 4,1 m".replace(",", locale === "pl" ? "," : ".") : `${num(radius, 1)} m`}</dd></div>
-          <div><dt>{t.force}</dt><dd>{num(parked ? 0 : sideForce(phi), 2)} g</dd></div>
+          <div><dt>{t.lift}</dt><dd>{measure(locale, camLift(phi) * MM, "mm", 1)}</dd></div>
+          <div><dt>{t.radius}</dt><dd>{delta === 0 ? t.straight : tooTight ? <bdi>&lt; {measure(locale, 4.1, "m", 1)}</bdi> : measure(locale, radius, "m", 1)}</dd></div>
+          <div><dt>{t.force}</dt><dd><bdi>{num(parked ? 0 : sideForce(phi), 2)} g</bdi></dd></div>
         </dl>
         <p aria-live="polite" className={tooTight ? "warn" : ""}>{parked ? t.parked : tooTight ? t.tooTight : t.riding}</p>
       </div>

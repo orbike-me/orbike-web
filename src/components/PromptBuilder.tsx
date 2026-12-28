@@ -3,11 +3,10 @@
 "use client";
 
 import { useState } from "react";
-import { SCENES, buildPrompt, make } from "@/content/make";
+import { type Make, SCENES, buildPrompt } from "@/content/make";
 
-const t = make.steps.scene;
 /** The visitor writes a scene and copies it together with the fixed description of the Orbike. Nothing is sent anywhere. */
-export default function PromptBuilder() {
+export default function PromptBuilder({ t, names }: { t: Make["steps"]["scene"]; names: string[] }) {
   const [scene, setScene] = useState(SCENES[0].text);
   const [status, setStatus] = useState("");
   const [open, setOpen] = useState(false);
@@ -17,12 +16,12 @@ export default function PromptBuilder() {
     <div className="builder">
       <p id="examples">{t.hint}</p>
       <ul className="chips" aria-labelledby="examples">
-        {SCENES.map((s) => <li key={s.name}><button type="button" aria-pressed={scene === s.text} onClick={() => write(s.text)}>{s.name}</button></li>)}
+        {SCENES.map((s, i) => <li key={s.name}><button type="button" aria-pressed={scene === s.text} onClick={() => write(s.text)}>{names[i]}</button></li>)}
       </ul>
       <label htmlFor="scene">{t.label}</label>
-      <textarea id="scene" rows={7} value={scene} onChange={(e) => write(e.target.value)} />
+      <textarea id="scene" dir="auto" rows={7} value={scene} onChange={(e) => write(e.target.value)} />
       <p className="go"><button type="button" className="btn" onClick={copy}>{t.copy}</button><span role="status">{status}</span></p>
-      <details open={open} onToggle={(e) => setOpen(e.currentTarget.open)}><summary>{t.full}</summary><pre>{buildPrompt(scene)}</pre></details>
+      <details open={open} onToggle={(e) => setOpen(e.currentTarget.open)}><summary>{t.full}</summary><pre lang="en" dir="ltr">{buildPrompt(scene)}</pre></details>
     </div>
   );
 }
