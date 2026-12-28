@@ -73,7 +73,7 @@ export const make = {
   },
   upload: {
     title: "Send the film here",
-    file: "Your film", fileHint: "MP4, MOV or WebM, up to 200 MB.",
+    film: "Your film", fileHint: "MP4, MOV or WebM, up to 200 MB.",
     name: "Title of the film",
     agree: "I am 18 or older and I made this film. Everyone who can be recognised in it is an adult and agreed. You may show it here, on Discord, and on your YouTube and Higgsfield pages with the name I gave.",
     send: "Send the film",

@@ -22,6 +22,7 @@ h1 { font-size: clamp(36px, 4.4vw, 64px); }
 h2 { font-size: clamp(29px, 3.5vw, 48px); }
 h3 { font-size: 21px; font-weight: 600; line-height: 1.2; text-wrap: balance; }
 h1, h2, h3, dt, .btn { overflow-wrap: break-word; hyphens: manual; }
+[data-script="Hans"] :is(h1, h2, h3), [data-script="Hant"] :is(h1, h2, h3) { word-break: keep-all; overflow-wrap: anywhere; line-height: 1.2; }
 [data-script="Arab"] :is(h1, h2, h3) { line-height: 1.3; letter-spacing: 0; }
 ol, ul, menu { list-style: none; }
 img, video, canvas, svg { display: block; max-width: 100%; height: auto; }
@@ -135,6 +136,7 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .sliders small { color: var(--dim); }
 .sliders output { font-family: var(--display); font-weight: 600; font-size: 21px; font-variant-numeric: tabular-nums; }
 .sliders input { direction: ltr; grid-column: 1 / -1; width: 100%; height: 44px; margin: 0; accent-color: var(--lean); cursor: pointer; }
+@media (max-width: 920px) { .sliders { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
 .sliders .off input { accent-color: #71838c; cursor: default; }
 .desk dt { color: var(--dim); font-size: 15px; }
 .desk dd { font-size: 26px; font-weight: 600; font-variant-numeric: tabular-nums; }
@@ -146,7 +148,6 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
   .night canvas { max-width: 300px; }
   .lab figcaption { padding: 0 16px 14px; }
   .desk { padding: 18px 16px 22px; gap: 16px; }
-  .sliders { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .desk dl { gap: 12px; }
   .desk dt { font-size: 14px; line-height: 1.3; }
   .desk dl div { display: flex; flex-direction: column; justify-content: space-between; }
@@ -322,6 +323,7 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
 .light .btn.ghost:hover { border-color: var(--graphite); }
 .example { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 18px; align-items: end; font-size: 15px; color: var(--slate); }
 .example img { border-radius: 10px; }
+@media (max-width: 460px) { .example { grid-template-columns: minmax(0, 260px); } }
 .trial { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 28px clamp(28px, 4vw, 64px); align-items: center; }
 .trial .film { grid-column: auto; grid-row: auto; }
 .trial > div > p { margin-top: 14px; color: var(--dim); }

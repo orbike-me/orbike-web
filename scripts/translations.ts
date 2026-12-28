@@ -21,6 +21,7 @@ export function nameProblem(file: string): string | null {
   const code = /^([a-z]{2,3}(?:[-_][a-z]{4})?(?:[-_][a-z]{2})?)\.po$/i.exec(file)?.[1];
   if (!code) return `${file}: name the file after the language, for example pt.po or pt-BR.po`;
   const { locale, name } = describe(code);
+  if (locale === "log") return `${file}: /log/ is already a page of the site`;
   if (locale === DEFAULT_LOCALE) return `${file}: English is the source, its texts are in src/content`;
   return name.toLowerCase() === locale ? `${file}: "${code}" is not a known language code, see https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes` : null;
 }

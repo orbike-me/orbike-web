@@ -11,18 +11,21 @@ const WATT: Record<string, string> = { ru: "Вт", uk: "Вт", be: "Вт" };
 export const number = (locale: string, n: number, digits = 0) => n.toLocaleString(locale === "en" ? "en-GB" : locale, { minimumFractionDigits: digits, maximumFractionDigits: digits, numberingSystem: "latn" });
 export function measure(locale: string, n: number, unit: keyof typeof UNITS | "W", digits = 0): string {
   if (locale === "en" || unit === "W") return `${number(locale, n, digits)} ${unit === "W" ? WATT[locale] ?? unit : unit}`;
-  return n.toLocaleString(locale, { style: "unit", unit: UNITS[unit], unitDisplay: "short", minimumFractionDigits: digits, maximumFractionDigits: digits, numberingSystem: "latn" });
+  const short = n.toLocaleString(locale, { style: "unit", unit: UNITS[unit], unitDisplay: "narrow", minimumFractionDigits: digits, maximumFractionDigits: digits, numberingSystem: "latn" });
+  return short.replace(/(?<=\d)(?=\p{Script=Latin})/u, "\u00a0"); // "narrow" keeps the number in every language ("short" says only "metre" for 1 in Arabic) but drops the space
 }
 export const longDate = (locale: string, iso: string) => new Date(iso).toLocaleDateString(locale === "en" ? "en-GB" : locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC", numberingSystem: "latn" });
 
 const plain = (s: string) => ({ n: Number(s.replaceAll(",", "")), digits: s.split(".")[1]?.length ?? 0 });
+/** Keeps "250 W" and "1 : 4.11" in this order between words written from right to left. */
+const ordered = (s: string, locale: string) => (/^(ar|he|fa|ur|ckb|ps|sd|ug|yi|dv)\b/.test(locale) && !/[\u0590-\u08ff]/.test(s) ? `\u2066${s}\u2069` : s);
 /** "3,924" or "1.66 m": written by a rule, so nobody has to translate it. */
 function numeric(s: string, locale: string): string | null {
-  if (RATIO.test(s)) return s.replace(/[\d.,]+/g, (x) => number(locale, plain(x).n, plain(x).digits));
+  if (RATIO.test(s)) return ordered(s.replace(/[\d.,]+/g, (x) => number(locale, plain(x).n, plain(x).digits)), locale);
   const m = MEASURE.exec(s);
   if (!m) return null;
   const { n, digits } = plain(m[1]);
-  return m[2] ? measure(locale, n, m[2] as keyof typeof UNITS | "W", digits) : number(locale, n, digits);
+  return m[2] ? ordered(measure(locale, n, m[2] as keyof typeof UNITS | "W", digits), locale) : number(locale, n, digits);
 }
 
 function walk(value: unknown, key: string, path: string, text: (s: string, path: string) => string): unknown {

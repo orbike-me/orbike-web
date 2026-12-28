@@ -1,0 +1,115 @@
+# Builds a test site for every pull request that adds or changes a translation (translations/*.po) and puts its address and a report into a comment.
+# Works for pull requests from forks too. Only the .po files are taken from them, as text; the code always comes from main, and the job that builds has no secrets.
+# The schedule is for first-time contributors, whose own checks wait for approval and start nothing. See docs/HOSTING.md.
+name: Translation preview
+on:
+  workflow_run:
+    workflows: [Build and deploy]
+    types: [completed]
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      number:
+        description: Number of the pull request, empty for all that wait
+permissions: {}
+concurrency:
+  group: translation-preview
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  find:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      pulls: ${{ steps.find.outputs.pulls }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - id: find
+        env:
+          NUMBER: ${{ inputs.number }}
+        run: node scripts/translation-preview.ts find "$NUMBER"
+  build:
+    needs: find
+    if: needs.find.outputs.pulls != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      pull-requests: read
+    strategy:
+      fail-fast: false
+      matrix:
+        pull: ${{ fromJSON(needs.find.outputs.pulls) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - id: fetch
+        run: node scripts/translation-preview.ts fetch ${{ matrix.pull.number }}
+      - if: steps.fetch.outputs.build == 'true'
+        run: npm run build
+      - run: mkdir -p out && mv report.json out/translation-report.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site-${{ matrix.pull.number }}
+          path: out
+          include-hidden-files: true
+          retention-days: 1
+  deploy:
+    needs: [find, build]
+    if: ${{ !cancelled() && needs.find.result == 'success' && needs.find.outputs.pulls != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write # the comment
+    strategy:
+      fail-fast: false
+      matrix:
+        pull: ${{ fromJSON(needs.find.outputs.pulls) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+      - uses: actions/download-artifact@v8
+        with:
+          name: site-${{ matrix.pull.number }}
+          path: out
+      - id: site
+        run: |
+          mv out/translation-report.json report.json
+          if [ -f out/index.html ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; fi
+      - name: Deploy
+        id: deploy
+        if: steps.site.outputs.ready == 'true'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name=orbike --branch=translation-pr-${{ matrix.pull.number }}
+      - name: Comment # also after a failure, so that the schedule does not try the same file again and again
+        if: ${{ !cancelled() }}
+        env:
+          SITE: ${{ steps.deploy.outcome }}
+        run: node scripts/translation-preview.ts comment ${{ matrix.pull.number }} ${{ matrix.pull.sha }}

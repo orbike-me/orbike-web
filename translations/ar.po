@@ -307,6 +307,11 @@ msgid "Hinge and cam, as in Orbike"
 msgstr "مفصل وكامة، كما في Orbike"
 
 #. Home page: https://orbike.me/
+#: home.how.loads.basis
+msgid "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates."
+msgstr "حُسبت للإصدار 4 في التقرير R09: الراكب 78 كغ، المهد 12 كغ، الهيكل 48 كغ. كتل المركبة تقديرية."
+
+#. Home page: https://orbike.me/
 #: home.how.specsTitle
 msgid "Version 7 in numbers"
 msgstr "الإصدار 7 بالأرقام"
@@ -1640,6 +1645,11 @@ msgstr "خطوة أخرى: ضع هذا الرمز في وصف ملفك الشخ�
 #: make.upload.title
 msgid "Send the film here"
 msgstr "أرسل الفيلم هنا"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.film
+msgid "Your film"
+msgstr "فيلمك"
 
 #. Make a film: https://orbike.me/make-a-film/
 #: make.upload.fileHint

@@ -18,8 +18,9 @@ export const template = (content: unknown) => writePo(HEAD, "", messages(content
 export function update(old: Po, language: string, content: unknown): string {
   const all = messages(content), current = new Set(all.map((m) => m.id));
   const known = new Map(old.entries.map((e) => [e.id, e])), gone = new Map(old.entries.filter((e) => !current.has(e.id) && e.text).flatMap((e) => e.refs.map((r) => [r, e] as const)));
-  return writePo(old.head.length ? old.head : HEAD, language, all.map((m) => {
+  const head = old.head.map((c) => c.replace(/\s*<?[^\s<>]+@[^\s<>]+>?/g, "")); // no e-mail addresses in a public file
+  return writePo(head.length ? head : HEAD, language, all.map((m) => {
     const same = known.get(m.id), was = same ? undefined : m.refs.map((r) => gone.get(r)).find(Boolean);
-    return { ...m, notes: notes(m.id, m.refs[0]), text: (same ?? was)?.text ?? "", fuzzy: same ? same.fuzzy : !!was, before: was?.id };
+    return { ...m, notes: notes(m.id, m.refs[0]), text: (same ?? was)?.text ?? "", fuzzy: same ? same.fuzzy : !!was, before: same ? same.before : was?.id };
   }));
 }

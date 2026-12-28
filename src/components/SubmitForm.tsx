@@ -131,7 +131,7 @@ export default function SubmitForm({ t, privacy, locale, ...form }: Own & { t: M
     <form className="builder submit" noValidate onSubmit={send} onFocus={prepare}>
       {form.kind === "film"
         ? <>
-          {field("files", form.own.file, form.own.fileHint, (p) => <input {...p} type="file" accept=".mp4,.mov,.webm,video/mp4,video/quicktime,video/webm" />)}
+          {field("files", form.own.film, form.own.fileHint, (p) => <input {...p} type="file" accept=".mp4,.mov,.webm,video/mp4,video/quicktime,video/webm" />)}
           {field("title", form.own.name, "", (p) => <input {...p} type="text" maxLength={LIMITS.text} />)}
         </>
         : <>

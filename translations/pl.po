@@ -307,6 +307,11 @@ msgid "Hinge and cam, as in Orbike"
 msgstr "Zawias i krzywka, jak w Orbike"
 
 #. Home page: https://orbike.me/
+#: home.how.loads.basis
+msgid "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates."
+msgstr "Obliczono dla wersji 4 w raporcie R09: kierowca 78 kg, kołyska 12 kg, podwozie 48 kg. Masy pojazdu są szacunkowe."
+
+#. Home page: https://orbike.me/
 #: home.how.specsTitle
 msgid "Version 7 in numbers"
 msgstr "Wersja 7 w liczbach"
@@ -1640,6 +1645,11 @@ msgstr "Jeszcze jeden krok: wpisz ten kod w opis swojego profilu i zostaw go tam
 #: make.upload.title
 msgid "Send the film here"
 msgstr "Wyślij film tutaj"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.film
+msgid "Your film"
+msgstr "Twój film"
 
 #. Make a film: https://orbike.me/make-a-film/
 #: make.upload.fileHint

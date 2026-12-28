@@ -3,6 +3,7 @@
 // Finds the languages of the site: English and one for every file in translations/. Name, direction and country come from the language code. Runs only while the site is built.
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
+import { problems } from "./check.ts";
 import { DEFAULT_LOCALE, LISTED_FROM } from "./config.ts";
 import { parsePo } from "./po.ts";
 
@@ -17,7 +18,9 @@ export function describe(file: string): Language {
 
 const FOLDER = join(process.cwd(), "translations");
 export const poFiles = () => readdirSync(FOLDER).filter((f) => f.endsWith(".po")).sort();
-export const readTexts = (language: Language) => new Map(parsePo(readFileSync(join(FOLDER, `${language.file}.po`), "utf8")).entries.filter((e) => e.text && !e.fuzzy).map((e) => [e.id, e.text]));
+/** The texts of a file that can be shown. A broken or outdated translation is left out, so English stays in its place; scripts/translations.ts says why. */
+export const usable = (source: string) => new Map(parsePo(source).entries.filter((e) => e.text && !e.fuzzy && !problems(e.id, e.text).length).map((e) => [e.id, e.text]));
+export const readTexts = (language: Language) => usable(readFileSync(join(FOLDER, `${language.file}.po`), "utf8"));
 /** All languages except English, by name. */
 export const translations = () => poFiles().map((f) => describe(f.slice(0, -3))).sort((a, b) => a.locale.localeCompare(b.locale));
 export const isListed = (share: number) => share >= LISTED_FROM;

@@ -62,7 +62,7 @@ export const en: Dict = {
         { name: "Hinge only", inner: 363, outer: 990 },
         { name: "Hinge and cam, as in Orbike", inner: 518, outer: 836 },
       ],
-      source: "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates.",
+      basis: "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates.",
     },
     specsTitle: "Version 7 in numbers",
     specs: [

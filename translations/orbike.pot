@@ -307,6 +307,11 @@ msgid "Hinge and cam, as in Orbike"
 msgstr ""
 
 #. Home page: https://orbike.me/
+#: home.how.loads.basis
+msgid "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates."
+msgstr ""
+
+#. Home page: https://orbike.me/
 #: home.how.specsTitle
 msgid "Version 7 in numbers"
 msgstr ""
@@ -1639,6 +1644,11 @@ msgstr ""
 #. Make a film: https://orbike.me/make-a-film/
 #: make.upload.title
 msgid "Send the film here"
+msgstr ""
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.film
+msgid "Your film"
 msgstr ""
 
 #. Make a film: https://orbike.me/make-a-film/

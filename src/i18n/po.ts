@@ -23,7 +23,8 @@ export function parsePo(source: string): Po {
       if (line.startsWith("#,")) now.fuzzy = /\bfuzzy\b/.test(line);
       else if (line.startsWith("#:")) now.refs.push(...line.slice(2).trim().split(/\s+/));
       else if (line.startsWith("#.")) now.notes.push(line.slice(2).trim());
-      else if (!line.startsWith("#|")) now.comments.push(line.slice(1).trim());
+      else if (line.startsWith("#|")) { try { now.before = JSON.parse(line.replace(/^#\|\s*msgid\s*/, "")) as string; } catch { /* only a help for translators */ } }
+      else now.comments.push(line.slice(1).trim());
       return;
     }
     const m = /^(?:(msgid|msgstr)\s+)?(".*")$/.exec(line);

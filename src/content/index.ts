@@ -3,7 +3,6 @@
 import { DEFAULT_LOCALE } from "../i18n/config.ts";
 import { type Language, describe, isListed, readTexts, translations } from "../i18n/languages.ts";
 import { messages, translate } from "../i18n/translate.ts";
-import { problems } from "../i18n/check.ts";
 import { en } from "./en.ts";
 import { involved } from "./involved.ts";
 import { CHANNELS } from "./links.ts";
@@ -19,7 +18,6 @@ function load(locale: string) {
   const known = process.env.NODE_ENV === "production" && cache.get(locale);
   if (known) return known;
   const all = messages(english), language = translations().find((l) => l.locale === locale), texts = language ? readTexts(language) : new Map<string, string>();
-  for (const [id, text] of texts) if (problems(id, text).length) texts.delete(id); // a broken translation shows English, the check says why
   const entry = { content: locale === DEFAULT_LOCALE ? english : translate(english, locale, texts), share: locale === DEFAULT_LOCALE ? 1 : all.filter((m) => texts.has(m.id)).length / all.length };
   cache.set(locale, entry);
   return entry;

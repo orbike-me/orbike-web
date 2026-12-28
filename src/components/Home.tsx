@@ -58,7 +58,7 @@ export default function Home({ locale }: { locale: string }) {
                   <p><i className="inner" />{t.how.loads.inner} <b><bdi>{number(locale, r.inner).replace("-", "−")}</bdi></b><i className="outer" />{t.how.loads.outer} <b>{number(locale, r.outer)}</b>{r.note && <strong>{r.note}</strong>}</p>
                 </div>
               ))}
-              <small>{t.how.loads.source}</small>
+              <small>{t.how.loads.basis}</small>
             </div>
             <div className="specs">
               <h3>{t.how.specsTitle}</h3>

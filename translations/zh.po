@@ -12,7 +12,7 @@ msgstr ""
 #. Title in the browser tab and in search results
 #: home.meta.title
 msgid "Orbike: you lean like on a bike, the wheels stay flat"
-msgstr "Orbike：像骑自行车一样倾斜，车轮始终平贴路面"
+msgstr "Orbike：像骑车一样倾斜，车轮始终贴地"
 
 #. Home page: https://orbike.me/
 #. Description in search results
@@ -103,7 +103,7 @@ msgstr "改进这份翻译"
 #. Home page: https://orbike.me/
 #: home.hero.title
 msgid "You lean like on a bike. The wheels stay flat."
-msgstr "像骑自行车一样倾斜，车轮始终平贴路面。"
+msgstr "像骑车一样倾斜，车轮始终贴地。"
 
 #. Home page: https://orbike.me/
 #: home.hero.text
@@ -305,6 +305,11 @@ msgstr "只有铰链"
 #: home.how.loads.rows.2.name
 msgid "Hinge and cam, as in Orbike"
 msgstr "铰链加凸轮，即 Orbike 的方案"
+
+#. Home page: https://orbike.me/
+#: home.how.loads.basis
+msgid "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates."
+msgstr "根据报告 R09 为第 4 版计算：骑手 78 kg，摇架 12 kg，底盘 48 kg。车辆质量为估计值。"
 
 #. Home page: https://orbike.me/
 #: home.how.specsTitle
@@ -1640,6 +1645,11 @@ msgstr "还有一步：把这个代码写进你的主页简介，并保留到我
 #: make.upload.title
 msgid "Send the film here"
 msgstr "在这里发送影片"
+
+#. Make a film: https://orbike.me/make-a-film/
+#: make.upload.film
+msgid "Your film"
+msgstr "你的影片"
 
 #. Make a film: https://orbike.me/make-a-film/
 #: make.upload.fileHint

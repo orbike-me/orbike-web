@@ -17,7 +17,7 @@ export interface Dict {
   };
   how: {
     title: string; points: { title: string; text: string }[];
-    loads: { title: string; text: string; inner: string; outer: string; rows: { name: string; inner: number; outer: number; note?: string }[]; source: string };
+    loads: { title: string; text: string; inner: string; outer: string; rows: { name: string; inner: number; outer: number; note?: string }[]; basis: string };
     specsTitle: string; specs: [string, string][]; specsNote: string;
   };
   versions: { title: string; text: string; items: Version[]; next: string };

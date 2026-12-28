@@ -10,7 +10,7 @@ on:
   pull_request:
   workflow_dispatch:
 permissions:
-  contents: write # moves the tag "announced", which marks what Discord already knows
+  contents: write # moves the tag "announced", which marks what Discord already knows, and saves the updated translation files
 concurrency:
   group: cloudflare-${{ github.ref }}
   cancel-in-progress: true
@@ -60,3 +60,14 @@ jobs:
             echo "No tag yet: marking the current content as announced, posting nothing."
           fi
           git tag -f announced && git push -f origin refs/tags/announced
+      - name: Bring the translation files in line with the English texts
+        if: github.ref == 'refs/heads/main'
+        run: |
+          node scripts/translations.ts update
+          git add translations
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "🌍 chore(i18n): follow the English texts"
+          git pull --rebase origin main
+          git push origin HEAD:main
