@@ -309,7 +309,7 @@ msgstr "Шарнир и кулачок, как в Orbike"
 #. Home page: https://orbike.me/
 #: home.how.loads.basis
 msgid "Calculated for version 4 in report R09: rider 78 kg, cradle 12 kg, chassis 48 kg. The vehicle masses are estimates."
-msgstr "Рассчитано для версии 4 в отчёте R09: водитель 78 кг, люлька 12 кг, шасси 48 кг. Массы машины оценочные."
+msgstr "Рассчитано для версии 4 в отчёте R09: водитель 78 кг, люлька 12 кг, шасси 48 кг. Массы аппарата оценочные."
 
 #. Home page: https://orbike.me/
 #: home.how.specsTitle

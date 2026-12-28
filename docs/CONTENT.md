@@ -2,7 +2,9 @@
 
 Do not describe what anyone can see: no names of cities or countries, no "generated with AI", no remarks about the format. Write "city" and "concept film". Say what the picture does not show, for example that nothing has been built yet.
 
-Write everything in English: texts in `src/content/en.ts`, and also words on pictures and in films.
+Write everything in English: texts in `src/content/`, and also words on pictures and in films. Do not write other languages there. They live in `translations/`, one file per language, and follow by themselves: after every deployment the workflow adds new texts to all files and marks translations of changed texts for review. Until someone translates a text, every language shows it in English. The rules: [translations/README.md](../translations/README.md).
+
+A field that holds a file name, an address or a foreign title is not translated. Their names are in `FIXED` in `src/i18n/translate.ts`; do not use one of these names for a text. Single numbers with a unit ("1.66 m") are written by a rule in every language.
 
 - **Photo:** a WebP file up to 1600 px wide in `public/media/`, and an entry in `photos.items` (name without the extension, size, description).
 - **Film:** added automatically, see [FILMS.md](FILMS.md).
