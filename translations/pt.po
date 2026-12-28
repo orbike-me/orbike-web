@@ -1155,7 +1155,7 @@ msgstr ""
 #. Title in the browser tab and in search results
 #: involved.meta.title
 msgid "Get involved in Orbike"
-msgstr "Veja exemplo.com"
+msgstr "Participa no Orbike"
 
 #. Get involved: https://orbike.me/get-involved/
 #. Description in search results
