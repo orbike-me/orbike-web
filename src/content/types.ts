@@ -6,9 +6,9 @@ export interface Photo { file: string; w: number; h: number; alt: string }
 export interface Report { id: string; date: string; title: string; text: string; file?: string } // file: the full report in orbike-me/docs
 export interface Dict {
   meta: { title: string; description: string; ogAlt: string };
-  skip: string;
+  skip: string; menu: string;
   nav: { lab: string; how: string; versions: string; films: string; photos: string; app: string; reports: string; join: string };
-  language: string;
+  language: string; addLanguage: string; improve: string;
   hero: { title: string; text: string; lab: string; films: string; status: string; videoAlt: string; pause: string; play: string };
   lab: {
     title: string; text: string; speed: string; lean: string; steer: string; auto: string; locked: string;
@@ -17,7 +17,7 @@ export interface Dict {
   };
   how: {
     title: string; points: { title: string; text: string }[];
-    loads: { title: string; text: string; inner: string; outer: string; rows: { name: string; inner: number; outer: number; note?: string }[]; source: string };
+    loads: { title: string; text: string; inner: string; outer: string; rows: { name: string; inner: number; outer: number; note?: string }[]; basis: string };
     specsTitle: string; specs: [string, string][]; specsNote: string;
   };
   versions: { title: string; text: string; items: Version[]; next: string };
@@ -26,5 +26,5 @@ export interface Dict {
   app: { title: string; text: string; points: { title: string; text: string }[]; open: string; alt: string };
   reports: { title: string; text: string; items: Report[] };
   join: { title: string; text: string; more?: string };
-  footer: { status: string; designedBy: string; ai: string };
+  footer: { status: string; designedBy: string; ai: string; links: string };
 }

@@ -73,7 +73,7 @@ export const make = {
   },
   upload: {
     title: "Send the film here",
-    file: "Your film", fileHint: "MP4, MOV or WebM, up to 200 MB.",
+    film: "Your film", fileHint: "MP4, MOV or WebM, up to 200 MB.",
     name: "Title of the film",
     agree: "I am 18 or older and I made this film. Everyone who can be recognised in it is an adult and agreed. You may show it here, on Discord, and on your YouTube and Higgsfield pages with the name I gave.",
     send: "Send the film",
@@ -127,7 +127,7 @@ export const make = {
     scene: { title: "Write your own scene", text: "Say where you are, what happens and what the camera does. We add the description of the Orbike around it. Copy the whole text into Higgsfield, set 7 seconds and 720p, and generate.", label: "Your scene", hint: "Start from an example:", copy: "Copy the whole prompt", copied: "Copied", failed: "Copying did not work. Select the text below and copy it.", full: "Show the whole prompt" },
   },
   test: { title: "Our own test", text: "The example photo, the five pictures and the text for the coast at sunrise. This is the first try, unedited. It is not perfect: the front ball has a white lamp that should not be there.", film: { file: "make-a-film-test", title: "Coast at sunrise", text: "7 seconds, Seedance 2.0 Fast, 17.5 credits" }, play: "Play" },
-  pack: [["2-front", "Front"], ["3-rear", "Rear, leaning"], ["4-top", "From above"], ["5-cockpit", "Cockpit"], ["6-riding-position", "Riding position"]] as const,
+  pack: [{ file: "2-front", name: "Front" }, { file: "3-rear", name: "Rear, leaning" }, { file: "4-top", name: "From above" }, { file: "5-cockpit", name: "Cockpit" }, { file: "6-riding-position", name: "Riding position" }],
   cost: {
     title: "What it costs",
     text: "Higgsfield is a separate, paid service. We are not connected with it, and our links to it are not referral links. These are its prices on 23 December 2026; check the [current ones](https://higgsfield.ai/pricing).",
@@ -140,13 +140,13 @@ export const make = {
   tutorials: {
     title: "New to this? Start here",
     items: [
-      { kind: "Course", title: "AI Creation: First Steps", url: "https://higgsfield.ai/academy/courses/ai-creation", text: "Higgsfield's own beginner course. Free to watch; the exercises use credits." },
-      { kind: "Guide", title: "Generating with Seedance 2.0", url: "https://higgsfield.ai/blog/generating-with-seedance-2-0", text: "By Higgsfield. The order of a good prompt, and how to spend fewer credits on tries." },
-      { kind: "Guide", title: "Seedance prompting guide", url: "https://higgsfield.ai/blog/seedance-prompting-guide", text: "By Higgsfield. A library of example prompts." },
-      { kind: "Video", title: "How to Use Seedance 2.0 in Higgsfield", url: "https://www.youtube.com/watch?v=ZH9x7gLC2Lw", text: "18 minutes on YouTube, by Toolysto. An independent channel; its description has a referral link." },
-      { kind: "Videos", title: "Higgsfield on YouTube", url: "https://www.youtube.com/@HiggsfieldAI", text: "The official channel." },
-      { kind: "Videos", title: "Orbike on YouTube", url: YOUTUBE, text: "Our own films. \"Into the City\" was made the same way: a photo, these pictures and a written scene." },
-      { kind: "Films and pictures", title: "Orbike on Higgsfield", url: HIGGSFIELD_PROJECT, text: "Our public project: our films, the pictures from the pack and the example from this page." },
+      { kind: "Course", original: "AI Creation: First Steps", url: "https://higgsfield.ai/academy/courses/ai-creation", text: "Higgsfield's own beginner course. Free to watch; the exercises use credits." },
+      { kind: "Guide", original: "Generating with Seedance 2.0", url: "https://higgsfield.ai/blog/generating-with-seedance-2-0", text: "By Higgsfield. The order of a good prompt, and how to spend fewer credits on tries." },
+      { kind: "Guide", original: "Seedance prompting guide", url: "https://higgsfield.ai/blog/seedance-prompting-guide", text: "By Higgsfield. A library of example prompts." },
+      { kind: "Video", original: "How to Use Seedance 2.0 in Higgsfield", url: "https://www.youtube.com/watch?v=ZH9x7gLC2Lw", text: "18 minutes on YouTube, by Toolysto. An independent channel; its description has a referral link." },
+      { kind: "Videos", original: "Higgsfield on YouTube", url: "https://www.youtube.com/@HiggsfieldAI", text: "The official channel." },
+      { kind: "Videos", original: "Orbike on YouTube", url: YOUTUBE, text: "Our own films. \"Into the City\" was made the same way: a photo, these pictures and a written scene." },
+      { kind: "Films and pictures", original: "Orbike on Higgsfield", url: HIGGSFIELD_PROJECT, text: "Our public project: our films, the pictures from the pack and the example from this page." },
     ],
   },
   fixes: {
@@ -183,3 +183,4 @@ export const make = {
   films: { title: "Your films", empty: "No films yet. The first one can be yours.", by: "by" },
   invite: { title: "Put yourself on an Orbike", text: "Your photo, our pictures, your story: make your own film in three steps. No Higgsfield account? We make it for you.", button: "Make your film" },
 };
+export type Make = typeof make;

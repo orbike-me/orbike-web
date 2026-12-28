@@ -11,7 +11,7 @@ export const metadata: Metadata = { metadataBase: new URL(SITE_URL), title: "Pag
 export default function NotFound() {
   return (
     <RootHtml locale="en">
-      <Header locale="en" />
+      <Header locale="en" path="/" />
       <main>
         <section className="dark">
           <div className="head"><h1>This page does not exist</h1><p>The address may have changed. The start page has the films, the versions and the reports.</p></div>

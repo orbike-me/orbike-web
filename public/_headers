@@ -10,3 +10,7 @@
   Cache-Control: public, max-age=31536000, immutable
 /media/*
   Cache-Control: public, max-age=604800
+/orbike.pot
+  ! Content-Type
+  Content-Type: text/plain; charset=utf-8
+  Content-Disposition: attachment

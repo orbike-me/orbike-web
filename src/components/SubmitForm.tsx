@@ -3,12 +3,12 @@
 "use client";
 
 import { type FormEvent, type ReactNode, useEffect, useId, useRef, useState } from "react";
-import { make } from "@/content/make";
-import { type Details, FILM_TYPES, type Kind, LIMITS, partCount, partSize, problem } from "@/lib/submissions";
+import type { Make } from "@/content/make";
+import { number } from "@/i18n/translate";
+import { type Details, FILM_TYPES, LIMITS, partCount, partSize, problem } from "@/lib/submissions";
 
 const SITE_KEY = "0x4AAAAAAHB3QYU1mfDE2oTJ"; // public by design; the secret half is in the settings of the Pages project
 const API = "/api/submissions";
-const t = make.form;
 interface Turnstile { render(el: HTMLElement, o: Record<string, unknown>): string; reset(id: string): void; remove(id: string): void }
 const turnstile = () => (window as { turnstile?: Turnstile }).turnstile;
 class Wrong extends Error {}
@@ -57,8 +57,9 @@ async function call(method: string, path: string, body?: Blob | object, token?: 
   }
 }
 
-export default function SubmitForm({ kind }: { kind: Kind }) {
-  const own = kind === "film" ? make.upload : make.request, film = kind === "film";
+type Own = { kind: "film"; own: Make["upload"] } | { kind: "request"; own: Make["request"] };
+export default function SubmitForm({ t, privacy, locale, ...form }: Own & { t: Make["form"]; privacy: string; locale: string }) {
+  const { kind, own } = form, film = kind === "film";
   const box = useRef<HTMLDivElement>(null), widget = useRef<string>(undefined), captcha = useRef(""), result = useRef<HTMLDivElement>(null);
   const [status, setStatus] = useState(""), [error, setError] = useState(""), [copied, setCopied] = useState(false);
   const [sent, setSent] = useState<{ id: string; token: string; code?: string }>();
@@ -68,7 +69,7 @@ export default function SubmitForm({ kind }: { kind: Kind }) {
     if (widget.current !== undefined) return;
     widget.current = "";
     loadCaptcha().then(() => {
-      widget.current = turnstile()!.render(box.current!, { sitekey: SITE_KEY, theme: "light", callback: (v: string) => { captcha.current = v; }, "expired-callback": () => { captcha.current = ""; } });
+      widget.current = turnstile()!.render(box.current!, { sitekey: SITE_KEY, theme: "light", language: locale, callback: (v: string) => { captcha.current = v; }, "expired-callback": () => { captcha.current = ""; } });
     }, () => { widget.current = undefined; setError(t.captcha); });
   };
   useEffect(() => () => { if (widget.current) turnstile()?.remove(widget.current); }, []);
@@ -82,13 +83,13 @@ export default function SubmitForm({ kind }: { kind: Kind }) {
 
   const send = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const form = e.currentTarget, data = new FormData(form), text = (k: string) => String(data.get(k) ?? "");
+    const el = e.currentTarget, data = new FormData(el), text = (k: string) => String(data.get(k) ?? "");
     setError("");
     try {
       const chosen = (data.getAll("files") as File[]).filter((f) => f.size);
       const details: Details = { kind, name: text("name"), email: text("email"), profile: text("profile"), title: text("title"), scene: text("scene"), agreed: data.has("agreed"), files: chosen.map((f) => ({ type: film ? filmType(f) : "image/jpeg", size: film ? f.size : 1 })) };
       const first = problem(details);
-      if (first) { (form.elements.namedItem(first) as HTMLElement | null)?.focus(); throw new Wrong(first); }
+      if (first) { (el.elements.namedItem(first) as HTMLElement | null)?.focus(); throw new Wrong(first); }
       if (!captcha.current) { prepare(); throw new Wrong("captcha"); }
       setStatus(`${t.preparing}…`);
       const blobs: Blob[] = film ? chosen : [];
@@ -100,7 +101,7 @@ export default function SubmitForm({ kind }: { kind: Kind }) {
       if (film) {
         const size = blobs[0].size, parts = partCount(size);
         for (let n = 1, at = 0; n <= parts; at += partSize(size, n++)) {
-          setStatus(`${t.sending}: ${Math.round(at / size * 100)}%`);
+          setStatus(`${t.sending}: ${number(locale, Math.round(at / size * 100))}%`);
           etags.push((await call("PUT", `/${id}/${n}`, blobs[0].slice(at, at + partSize(size, n)), token)).etag);
         }
       } else for (const [i, b] of blobs.entries()) await call("PUT", `/${id}/${i + 1}`, b, token);
@@ -116,10 +117,10 @@ export default function SubmitForm({ kind }: { kind: Kind }) {
     <div className="builder sent" ref={result} tabIndex={-1} role="status">
       <h3>{own.thanks}</h3>
       <p>{own.next}</p>
-      {sent.code && <p className="code"><output>{sent.code}</output><button type="button" className="btn" onClick={() => navigator.clipboard.writeText(sent.code!).then(() => setCopied(true), () => null)}>{copied ? t.copied : t.copy}</button></p>}
+      {sent.code && <p className="code"><output dir="ltr">{sent.code}</output><button type="button" className="btn" onClick={() => navigator.clipboard.writeText(sent.code!).then(() => setCopied(true), () => null)}>{copied ? t.copied : t.copy}</button></p>}
       <p>{t.number}: <b>{sent.id}</b></p>
       <p>{t.withdraw}</p>
-      <p className="secret">{`${location.origin}${location.pathname}#delete=${sent.id}.${sent.token}`}</p>
+      <p className="secret" dir="ltr">{`${location.origin}${location.pathname}#delete=${sent.id}.${sent.token}`}</p>
     </div>
   );
 
@@ -128,19 +129,19 @@ export default function SubmitForm({ kind }: { kind: Kind }) {
   );
   return (
     <form className="builder submit" noValidate onSubmit={send} onFocus={prepare}>
-      {film
+      {form.kind === "film"
         ? <>
-          {field("files", make.upload.file, make.upload.fileHint, (p) => <input {...p} type="file" accept=".mp4,.mov,.webm,video/mp4,video/quicktime,video/webm" />)}
-          {field("title", make.upload.name, "", (p) => <input {...p} type="text" maxLength={LIMITS.text} />)}
+          {field("files", form.own.film, form.own.fileHint, (p) => <input {...p} type="file" accept=".mp4,.mov,.webm,video/mp4,video/quicktime,video/webm" />)}
+          {field("title", form.own.name, "", (p) => <input {...p} type="text" maxLength={LIMITS.text} />)}
         </>
         : <>
-          {field("files", make.request.photos, make.request.photosHint, (p) => <input {...p} type="file" accept="image/*" multiple />)}
-          {field("scene", make.request.scene, make.request.sceneHint, (p) => <textarea {...p} rows={6} maxLength={LIMITS.scene[1]} />)}
-          {field("profile", make.request.profile, make.request.profileHint, (p) => <input {...p} type="text" inputMode="url" autoCapitalize="none" spellCheck={false} maxLength={LIMITS.link} placeholder="instagram.com/yourname" />)}
+          {field("files", form.own.photos, form.own.photosHint, (p) => <input {...p} type="file" accept="image/*" multiple />)}
+          {field("scene", form.own.scene, form.own.sceneHint, (p) => <textarea {...p} rows={6} maxLength={LIMITS.scene[1]} />)}
+          {field("profile", form.own.profile, form.own.profileHint, (p) => <input {...p} type="text" inputMode="url" autoCapitalize="none" spellCheck={false} maxLength={LIMITS.link} placeholder="instagram.com/yourname" />)}
         </>}
       {field("name", t.name, t.nameHint, (p) => <input {...p} type="text" autoComplete="nickname" maxLength={LIMITS.text} />)}
       {field("email", t.email, t.emailHint, (p) => <input {...p} type="email" autoComplete="email" maxLength={LIMITS.email} />)}
-      <label className="agree"><input type="checkbox" name="agreed" required /><span>{own.agree} <a href="#privacy">{make.privacy.title}</a></span></label>
+      <label className="agree"><input type="checkbox" name="agreed" required /><span>{own.agree} <a href="#privacy">{privacy}</a></span></label>
       <div ref={box} className="captcha" />
       <p className="go"><button type="submit" className="btn" disabled={!!status}>{own.send}</button><span role="status">{status}</span></p>
       <p className="wrong" role="alert">{error}</p>

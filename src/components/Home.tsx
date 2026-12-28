@@ -1,8 +1,10 @@
 // SPDX-FileCopyrightText: 2026 Visaroy
 // SPDX-License-Identifier: GPL-3.0-only
-import { getDict } from "@/content";
+import { getContent } from "@/content";
 import { APP_DEMO, CHANNELS, REPORTS, YOUTUBE } from "@/content/links";
-import { make } from "@/content/make";
+import { en } from "@/content/en";
+import { href } from "@/i18n/config";
+import { longDate, number } from "@/i18n/translate";
 import { jsonLd } from "@/lib/seo";
 import FilmCard from "./FilmCard";
 import Gallery from "./Gallery";
@@ -14,14 +16,13 @@ import { Footer, Header } from "./Shell";
 const FULL_LOAD = 1752; // N, the widest bar in the wheel-load chart (inner + outer)
 
 export default function Home({ locale }: { locale: string }) {
-  const t = getDict(locale);
-  const hero = t.films.items.find((f) => f.title.startsWith("Light on the spheres")) ?? t.films.items[0]; // the newest version comes first
-  const lang = locale === "pl" ? "pl" : "en";
+  const { home: t, make, channels } = getContent(locale), film = href(locale, "/make-a-film/");
+  const hero = en.films.items.find((f) => f.title.startsWith("Light on the spheres")) ?? en.films.items[0]; // the newest version comes first
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd(locale)) }} />
       <a className="skip" href="#main">{t.skip}</a>
-      <Header locale={locale} />
+      <Header locale={locale} path="/" />
       <main id="main">
         <section className="hero">
           <HeroFilm file={hero.file} alt={t.hero.videoAlt} pause={t.hero.pause} play={t.hero.play} />
@@ -54,15 +55,15 @@ export default function Home({ locale }: { locale: string }) {
                     {r.inner > 0 && <rect className="inner" width={`${(r.inner / FULL_LOAD) * 100}%`} height="34" />}
                     <rect className="outer" x={`${(Math.max(r.inner, 0) / FULL_LOAD) * 100}%`} width={`${(r.outer / FULL_LOAD) * 100}%`} height="34" />
                   </svg>
-                  <p><i className="inner" />{t.how.loads.inner} <b>{String(r.inner).replace("-", "−")}</b><i className="outer" />{t.how.loads.outer} <b>{r.outer}</b>{r.note && <strong>{r.note}</strong>}</p>
+                  <p><i className="inner" />{t.how.loads.inner} <b><bdi>{number(locale, r.inner).replace("-", "−")}</bdi></b><i className="outer" />{t.how.loads.outer} <b>{number(locale, r.outer)}</b>{r.note && <strong>{r.note}</strong>}</p>
                 </div>
               ))}
-              <small>{t.how.loads.source}</small>
+              <small>{t.how.loads.basis}</small>
             </div>
             <div className="specs">
               <h3>{t.how.specsTitle}</h3>
               <dl>{t.how.specs.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
-              <small><Linked text={t.how.specsNote} /></small>
+              <small><Linked text={t.how.specsNote} locale={locale} /></small>
             </div>
           </div>
         </section>
@@ -78,7 +79,7 @@ export default function Home({ locale }: { locale: string }) {
                 <div className="about">
                   <span className="tag">{v.id}</span>
                   <h3>{v.title}</h3>
-                  <time>{v.date}</time>
+                  <time dateTime={v.date}>{longDate(locale, v.date)}</time>
                   <p>{v.text}</p>
                   {v.facts.length > 0 && <dl>{v.facts.map(([k, n]) => <div key={k}><dt>{k}</dt><dd>{n}</dd></div>)}</dl>}
                 </div>
@@ -98,8 +99,8 @@ export default function Home({ locale }: { locale: string }) {
           <div className="films">{t.films.items.map((f) => <FilmCard key={f.file} film={f} play={t.films.play} />)}</div>
           <p className="soon">{t.films.next}</p>
           <aside className="invite">
-            <a href="/make-a-film/" aria-hidden="true" tabIndex={-1}><img src="/media/make-a-film-test.jpg" alt="" width={1280} height={720} loading="lazy" decoding="async" /></a>
-            <div><h3>{make.invite.title}</h3><p>{make.invite.text}</p><p><a className="btn" href="/make-a-film/">{make.invite.button}</a></p></div>
+            <a href={film} aria-hidden="true" tabIndex={-1}><img src="/media/make-a-film-test.jpg" alt="" width={1280} height={720} loading="lazy" decoding="async" /></a>
+            <div><h3>{make.invite.title}</h3><p>{make.invite.text}</p><p><a className="btn" href={film}>{make.invite.button}</a></p></div>
           </aside>
         </section>
 
@@ -128,8 +129,8 @@ export default function Home({ locale }: { locale: string }) {
         </section>
 
         <section id="join" className="join">
-          <div><h2>{t.join.title}</h2><p>{t.join.text}</p>{t.join.more && <p><a className="btn" href="/get-involved/">{t.join.more}</a></p>}</div>
-          <ul>{CHANNELS.map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.name}</b>{c.note[lang]}</a></li>)}</ul>
+          <div><h2>{t.join.title}</h2><p>{t.join.text}</p>{t.join.more && <p><a className="btn" href={href(locale, "/get-involved/")}>{t.join.more}</a></p>}</div>
+          <ul>{CHANNELS.map((c) => <li key={c.url}><a href={c.url} rel="noopener"><b>{c.name}</b>{channels[c.name]}</a></li>)}</ul>
         </section>
       </main>
       <Footer locale={locale} />

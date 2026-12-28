@@ -29,9 +29,9 @@ test("the prompt keeps the visitor's scene as written and says what every pictur
 
 test("the reference pack holds the same pictures and prompt as the page, without metadata", () => {
   const files = unzip(PACK);
-  assert.deepEqual([...files.keys()], ["1-read-me-and-prompt.txt", ...make.pack.map(([f]) => `${f}.jpg`)]);
+  assert.deepEqual([...files.keys()], ["1-read-me-and-prompt.txt", ...make.pack.map((p) => `${p.file}.jpg`)]);
   assert.equal(files.get("1-read-me-and-prompt.txt")!.toString(), execFileSync("node", ["scripts/reference-pack.ts"], { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }));
-  for (const [f] of make.pack) {
+  for (const { file: f } of make.pack) {
     assert.ok(existsSync(`public/make-a-film/${f}.webp`), f);
     for (const tag of ["Exif", "http://ns.adobe.com", "/Users/"]) assert.ok(!files.get(`${f}.jpg`)!.includes(tag), `${f}: ${tag}`);
   }

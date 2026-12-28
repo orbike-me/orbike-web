@@ -6,7 +6,7 @@ export interface Role { title: string; text: string; ask: string; link: { label:
 export interface Stage { title: string; text: string; result: string; next?: boolean }
 
 const DISCORD = "https://discord.gg/kVjJN4uqZz";
-/** The page /get-involved/. English only, like the rest of the site. */
+/** The page /get-involved/. */
 export const involved = {
   meta: { title: "Get involved in Orbike", description: "Orbike needs mechanics, electronics engineers, programmers and people with a 3D printer. See the open questions and the plan." },
   title: "Help build the first Orbike",
@@ -25,7 +25,7 @@ export const involved = {
   plan: {
     title: "The plan, one test at a time",
     text: "There are no dates here, because each stage depends on the result of the one before.",
-    next: "Next",
+    next: "Up next",
     result: "Done when",
     stages: [
       { title: "Electronics on a table", text: "One board, 128 LEDs, a steering sensor and a gyroscope.", result: "we know how fast the board draws one picture and how much power it takes, and a phone video shows no flicker.", next: true },
@@ -46,6 +46,17 @@ export const involved = {
     ],
     earlier: { title: "Earlier model: version 6", text: "88 parts on seven plates with a simpler drive: one shaft, no freewheel, and 1.43 wheel turns per pedal turn instead of 4.11. The pedals should need less force. Nobody has printed this one either.", link: { label: "Get version 6 on GitHub", url: PRINT_MODEL_V6 } },
   },
-  log: { title: "Build log", text: "What changed, every two weeks, including what went wrong." },
+  log: { title: "Build log", text: "What changed, every two weeks, including what went wrong.", entry: "Build log {number}: {title}", all: "All build logs" },
+  translate: {
+    title: "Translate this site",
+    text: "One file holds every text of the site. Translate it into your language, add it on GitHub, and a test site in your language opens without any further work.",
+    steps: [
+      { title: "Take the file", text: "Download the list of texts and open it in [Poedit](https://poedit.net), a free program, or in any text editor." },
+      { title: "Translate", text: "Write your text under the English one. You do not have to finish: whatever is missing stays in English." },
+      { title: "Send it", text: "Drop the file into the [translations folder](https://github.com/orbike-me/orbike-web/upload/main/translations) on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)." },
+    ],
+    download: "Download the texts", guide: "Read the guide",
+    check: "Read it in your language", checkText: "The first versions were written with the help of AI. If you speak one of these languages, tell us what sounds wrong.",
+  },
   author: { title: "Who is behind Orbike", text: "" }, // hidden while empty; the text needs the author's approval
 };

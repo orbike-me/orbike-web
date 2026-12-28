@@ -14,7 +14,7 @@ It is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; 
 
 These are licensed under [Creative Commons Attribution-ShareAlike 4.0 International](LICENSES/CC-BY-SA-4.0.txt):
 
-- the texts of the page in `src/content/`,
+- the texts of the page in `src/content/` and `translations/`,
 - pictures and films in `public/media/`, `public/discord/` and `public/make-a-film/`,
 - the documentation in `docs/`.
 

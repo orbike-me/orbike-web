@@ -15,7 +15,7 @@ You need Node.js 22.18 or newer.
 ```bash
 npm ci
 npm run dev    # http://localhost:3000
-npm test       # formulas, film list, video requests
+npm test       # formulas, film list, video requests, translations
 npm run lint   # types
 npm run build  # finished site in out/
 ```
@@ -24,14 +24,19 @@ npm run build  # finished site in out/
 
 | What | Where |
 | --- | --- |
-| Texts, versions, photos, reports | `src/content/en.ts` |
+| Texts, versions, photos, reports (English) | `src/content/en.ts` |
+| Other languages | `translations/<language>.po` |
 | Films (filled in automatically) | `src/content/films.json` |
 | Discord, GitHub and other links | `src/content/links.ts` |
 | Address of the site, search engines | `src/i18n/config.ts` |
 | Formulas for lean, steering and the LED picture | `src/lib/physics.ts` |
 | Prototype of the phone app | `public/demo/app/` |
 
-More: [adding content](docs/CONTENT.md), [films and Discord posts](docs/FILMS.md), [hosting](docs/HOSTING.md).
+More: [adding content](docs/CONTENT.md), [translations](translations/README.md), [films and Discord posts](docs/FILMS.md), [hosting](docs/HOSTING.md).
+
+## Translate it into your language
+
+[orbike.me](https://orbike.me) speaks English, Arabic, Chinese, French, German, Italian, Polish, Russian and Spanish. Add one file and it speaks yours: a test site opens by itself, no code needed. **[How to translate](translations/README.md)**
 
 ## Join in
 
@@ -44,6 +49,6 @@ Ideas, corrections and pull requests are welcome. Ask on [Discord](https://disco
 Copyright (C) 2026 [Visaroy](https://visaroy.com). Details: [NOTICE.md](NOTICE.md).
 
 - **Code:** [GPL-3.0](LICENSE), version 3 only.
-- **Content** (texts in `src/content/`, everything in `public/media/` and `public/discord/`, `docs/`): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit it as "Orbike by Visaroy, https://orbike.me".
+- **Content** (texts in `src/content/` and `translations/`, everything in `public/media/` and `public/discord/`, `docs/`): [CC BY-SA 4.0](LICENSES/CC-BY-SA-4.0.txt). Credit it as "Orbike by Visaroy, https://orbike.me".
 
 Designed by [Visaroy™](https://visaroy.com). This project is generated and assisted by AI.

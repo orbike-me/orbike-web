@@ -12,9 +12,15 @@ GitHub Actions builds the site and sends it to Cloudflare Pages. Without the sec
 
 **Forms:** the forms on `/make-a-film/` send files to `functions/api/submissions`, which puts them into the private R2 bucket `orbike-submissions`. `wrangler.toml` connects the bucket; what it sets can no longer be changed in the dashboard. Keys, storage rules and daily work: [SUBMISSIONS.md](SUBMISSIONS.md).
 
+## Test sites for translations
+
+`.github/workflows/translation-preview.yml` builds a test site for every pull request that changes `translations/*.po`, also from a fork, at `translation-pr-<number>.orbike.pages.dev`, and writes one comment with the address and a report. It has no secrets while it works with the file: only the `.po` files are taken from the pull request, through the API and as text, and the code always comes from `main`. A second job with the Cloudflare token only uploads the finished site. It starts after the checks of a pull request, and every half an hour for people who contribute for the first time, because their checks wait for approval. To start it by hand: Actions › Translation preview › Run workflow, with the number of the pull request.
+
+After every deployment "Build and deploy" also saves the updated files in `translations/`, see [the rules](../translations/README.md).
+
 ## Security headers
 
-`public/_headers` holds the fixed headers. `scripts/csp.ts` runs after the build and adds a Content-Security-Policy to every page: only files from this site and the hashes of the scripts Next.js puts into that page. Do not use inline `style` attributes, the build stops on them. A new outside source, such as an embedded player, has to be added in that script; `EXTRA` there lets the captcha load on `/make-a-film/` only. The app prototype has a looser rule for styles and Google Fonts.
+`public/_headers` holds the fixed headers. `scripts/csp.ts` runs after the build. It moves the scripts that Next.js writes into the pages to files and adds one Content-Security-Policy for the whole site: only files from this site. Do not use inline `style` attributes, the build stops on them. A new outside source, such as an embedded player, has to be added in that script. Only two kinds of pages have a rule of their own: `/make-a-film/` in every language, which loads the captcha, and the app prototype, which has a looser rule for styles and Google Fonts. Cloudflare allows 100 rules, so a new language must never need a new one.
 
 HSTS (`Strict-Transport-Security`) grows in steps: one week from 23 December 2026, then one month, then one year. `includeSubDomains` and `preload` are left out on purpose: preload is hard to undo.
 
