@@ -53,7 +53,7 @@ export const involved = {
     steps: [
       { title: "Take the file", text: "Download the list of texts and open it in [Poedit](https://poedit.net), a free program, or in any text editor." },
       { title: "Translate", text: "Write your text under the English one. You do not have to finish: whatever is missing stays in English." },
-      { title: "Send it", text: "Drop the file into the translations folder on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)." },
+      { title: "Send it", text: "Drop the file into the [translations folder](https://github.com/orbike-me/orbike-web/upload/main/translations) on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)." },
     ],
     download: "Download the texts", guide: "Read the guide",
     check: "Read it in your language", checkText: "The first versions were written with the help of AI. If you speak one of these languages, tell us what sounds wrong.",

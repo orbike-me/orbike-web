@@ -1475,8 +1475,8 @@ msgstr "Schick sie ab"
 #. Get involved: https://orbike.me/get-involved/
 #. Translate the words in [ ], keep the address in ( )
 #: involved.translate.steps.2.text
-msgid "Drop the file into the translations folder on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)."
-msgstr "Zieh die Datei in den Ordner mit den Übersetzungen auf GitHub. Ein Kommentar nennt dir dort die Adresse der Testseite und zeigt, was zu korrigieren ist. Ohne GitHub-Konto schickst du die Datei auf [Discord](https://discord.gg/kVjJN4uqZz)."
+msgid "Drop the file into the [translations folder](https://github.com/orbike-me/orbike-web/upload/main/translations) on GitHub. A comment there gives you the address of the test site and shows what to correct. Without a GitHub account, send the file on [Discord](https://discord.gg/kVjJN4uqZz)."
+msgstr "Zieh die Datei in den [Ordner mit den Übersetzungen](https://github.com/orbike-me/orbike-web/upload/main/translations) auf GitHub. Ein Kommentar nennt dir dort die Adresse der Testseite und zeigt, was zu korrigieren ist. Ohne GitHub-Konto schickst du die Datei auf [Discord](https://discord.gg/kVjJN4uqZz)."
 
 #. Get involved: https://orbike.me/get-involved/
 #: involved.translate.download

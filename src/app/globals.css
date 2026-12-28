@@ -74,7 +74,7 @@ section { padding: clamp(64px, 8vw, 120px) var(--gutter); }
   .top { gap: 16px; }
   .langs { position: static; }
   .langs .name { display: none; }
-  .langs nav { inset-inline: var(--gutter); }
+  .langs nav { inset-inline: var(--gutter); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Hero */
