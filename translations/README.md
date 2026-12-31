@@ -20,7 +20,7 @@ Languages so far: Arabic, Chinese, French, German, Italian, Polish, Russian and 
 3. **Name it after the language:** the two-letter code and `.po`, for example `pt.po` for Portuguese or `sv.po` for Swedish ([list of codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)). Add the country only when it matters: `pt-BR.po`.
 4. **Send it.** Open [the upload page](https://github.com/orbike-me/orbike-web/upload/main/translations), drop the file there and choose “Propose changes”, then “Create pull request”. GitHub makes a copy of the project for you on the way.
 
-A comment then appears in your pull request with the address of a **test site in your language** and a list of things to correct. It usually takes a few minutes. For your first contribution to this project it can take up to an hour, because GitHub starts it on a schedule. To change something, upload the file again to the same branch: the test site and the comment follow.
+A comment then appears in your pull request with the address of a **test site in your language** and a list of things to correct. It usually takes a few minutes. If this is your first contribution to the project, write a comment in the pull request, for example the name you want to be listed under: that starts the test site. Without a comment it starts by itself within a few hours. To change something, upload the file again to the same branch: the test site and the comment follow.
 
 No GitHub account? Send the file on [Discord](https://discord.gg/kVjJN4uqZz) and we will add it with your name.
 

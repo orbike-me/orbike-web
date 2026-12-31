@@ -1,11 +1,14 @@
 # Builds a test site for every pull request that adds or changes a translation (translations/*.po) and puts its address and a report into a comment.
 # Works for pull requests from forks too. Only the .po files are taken from them, as text; the code always comes from main, and the job that builds has no secrets.
-# The schedule is for first-time contributors, whose own checks wait for approval and start nothing. See docs/HOSTING.md.
+# First-time contributors' own checks wait for approval and start nothing. For them any comment in the pull request starts it, and the schedule,
+# which GitHub runs only every few hours. See docs/HOSTING.md.
 name: Translation preview
 on:
   workflow_run:
     workflows: [Build and deploy]
     types: [completed]
+  issue_comment:
+    types: [created]
   schedule:
     - cron: "7,37 * * * *"
   workflow_dispatch:
@@ -19,7 +22,7 @@ env:
   GH_TOKEN: ${{ github.token }}
 jobs:
   find:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request'
+    if: (github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request') && (github.event_name != 'issue_comment' || github.event.issue.pull_request)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
